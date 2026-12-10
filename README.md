@@ -55,6 +55,34 @@ decks, 128 hand-written plant cards).
 Skipping `npm run build-decks` still works: the repo ships a preview build of the
 data with no photos, and cards show a written clue instead.
 
+## Put it on your iPhone with TestFlight
+
+The repo is set up for Expo's cloud builds (`eas.json`, bundle id
+`com.brockbarker.botanyprofessor`, build numbers counted up automatically). These steps
+need your own Expo and Apple sign-ins, so you run them:
+
+```bash
+npm install -g eas-cli         # once
+git pull && npm install
+npm run build-decks            # recommended: puts real photos in the build
+eas login                      # your Expo account (free at expo.dev)
+eas init                       # once: links this app to your Expo account; commit the app.json change it makes
+eas build --platform ios --profile production --auto-submit
+```
+
+The build asks you to sign in to your Apple Developer account, makes the signing
+certificates for you, builds in the cloud (about 15 to 30 minutes), then uploads to
+App Store Connect. The first upload creates the app record there. About 10 to 30
+minutes after that the build appears in TestFlight; open App Store Connect, go to
+TestFlight, add yourself as an internal tester, and install it from the TestFlight app.
+
+For later builds, only the last command is needed.
+
+## Web preview
+
+`npm run web-preview` writes `dist-preview/index.html`, a single self-contained file of
+the whole app that opens in any browser (it is what the shared preview page runs).
+
 ## Plant data: the deck builder
 
 `builder/build-decks.mjs` runs ahead of time, never on users' phones, so we stay
