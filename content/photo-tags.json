@@ -1,0 +1,1 @@
+{ "note": "Manual photo picks. Key = scientific name. Each entry: { \"exclude\": [photo ids], \"views\": { \"<photo id>\": \"whole|leaf|bark|flower|fruit\" } }", "species": {} }

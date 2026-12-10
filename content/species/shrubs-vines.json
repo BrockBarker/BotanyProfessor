@@ -1,0 +1,576 @@
+[
+  {
+    "sci": "Morella cerifera",
+    "common": "Wax myrtle",
+    "otherNames": ["Southern bayberry"],
+    "family": "Bayberry family (Myricaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "An evergreen shrub with narrow, spicy-smelling leaves dotted with tiny golden specks.",
+    "desc": {
+      "leaves": "Narrow, 2 to 4 inches, a few teeth near the tip. Hold one to the light to see tiny dots; it smells spicy when crushed.",
+      "bark": "Smooth, light gray.",
+      "fruit": "Small, round, pale blue-gray berries coated in wax, packed along the twigs of female plants.",
+      "size": "10 to 20 feet, many stems.",
+      "habitat": "Pine woods, marsh edges, fence rows, yards. Very common.",
+      "season": "Green all year; berries fall and winter."
+    },
+    "funFact": "Early colonists boiled the waxy berries to make fragrant bayberry candles.",
+    "medicinal": { "summary": "Bark and roots were used in traditional medicine, often for colds and as an astringent.", "hazards": "Can irritate the stomach. Not well studied for safety.", "reviewed": false }
+  },
+  {
+    "sci": "Ilex vomitoria",
+    "common": "Yaupon holly",
+    "otherNames": ["Yaupon"],
+    "family": "Holly family (Aquifoliaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Small, oval, glossy evergreen leaves with tiny round teeth, and shiny red berries.",
+    "desc": {
+      "leaves": "Small (half an inch to 1.5 inches), oval, thick and shiny, with small rounded teeth.",
+      "bark": "Smooth, pale gray, often with white patches.",
+      "fruit": "Small, shiny, bright red berries on female plants.",
+      "size": "10 to 20 feet, shrubby.",
+      "habitat": "Woods, fence rows, cheniers and hedges.",
+      "season": "Green all year; berries in fall and winter."
+    },
+    "funFact": "It is the only plant native to North America with caffeine. Native peoples brewed a strong 'black drink' from it.",
+    "toxic": { "level": "poisonous", "note": "The berries cause vomiting and diarrhea. Do not eat them." },
+    "edible": { "summary": "The dried, roasted leaves make a caffeinated tea that is sold commercially.", "caution": "Only the leaves are used. The berries are not edible.", "reviewed": false }
+  },
+  {
+    "sci": "Callicarpa americana",
+    "common": "American beautyberry",
+    "otherNames": ["French mulberry"],
+    "family": "Mint family (Lamiaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Tight balls of shocking-purple berries ringing the stems in fall.",
+    "desc": {
+      "leaves": "Large, soft, oval, toothed, in pairs.",
+      "flowers": "Small pink-lavender clusters where leaves meet the stem.",
+      "fruit": "Bright magenta-purple berries packed in rings around the stem.",
+      "size": "3 to 6 feet, arching.",
+      "habitat": "Woods edges, pine woods, yards.",
+      "season": "Berries August to November."
+    },
+    "edible": { "summary": "The berries are edible but bland; people make jelly from them.", "caution": "Large amounts may upset the stomach.", "reviewed": false },
+    "medicinal": { "summary": "Crushed leaves were rubbed on skin to keep bugs away. USDA scientists found a natural compound in the leaves that repels mosquitoes.", "hazards": "Test on a small patch of skin first; some people react.", "reviewed": false }
+  },
+  {
+    "sci": "Cephalanthus occidentalis",
+    "common": "Buttonbush",
+    "family": "Coffee family (Rubiaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "White ball-shaped flower heads like pincushions, on shrubs standing in water.",
+    "desc": {
+      "leaves": "Glossy, oval with a pointed tip, in pairs or groups of 3.",
+      "flowers": "Round white balls about 1 inch across, bristling with tiny tube flowers.",
+      "fruit": "Hard brown balls that stay through winter.",
+      "size": "5 to 12 feet.",
+      "habitat": "Swamp edges, ponds, ditches.",
+      "season": "Blooms June to August. Bees and butterflies love it."
+    },
+    "toxic": { "level": "poisonous", "note": "Leaves are poisonous to livestock and people." }
+  },
+  {
+    "sci": "Sambucus canadensis",
+    "common": "American elderberry",
+    "otherNames": ["Elderberry"],
+    "family": "Moschatel family (Adoxaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Big flat-topped clusters of tiny white flowers, then purple-black berries, on a shrub with paired compound leaves.",
+    "desc": {
+      "leaves": "Compound, with 5 to 11 toothed leaflets, set in pairs across from each other.",
+      "bark": "Gray-brown with warty bumps; stems have soft white pith inside.",
+      "flowers": "Flat-topped clusters up to 10 inches wide of tiny creamy-white flowers.",
+      "fruit": "Drooping clusters of small purple-black berries.",
+      "size": "5 to 12 feet.",
+      "habitat": "Ditches, fence rows, wet roadsides.",
+      "season": "Flowers April to June; berries summer."
+    },
+    "toxic": { "level": "poisonous", "note": "Leaves, stems, roots and unripe berries are poisonous. Raw ripe berries can cause nausea." },
+    "edible": { "summary": "Cooked ripe berries are used for jelly, pies and syrup. Flowers are used in fritters and drinks.", "caution": "Always cook the berries. Remove all stems. Never eat leaves, stems or green berries.", "reviewed": false },
+    "medicinal": { "summary": "Elderberry has a long history as a traditional cold and flu remedy.", "hazards": "Raw berries and other plant parts are poisonous. Talk to a doctor before use.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Spotted water hemlock", "sci": "Cicuta maculata", "dangerous": true, "tell": "Water hemlock also has flat white flower clusters but it is a soft herb, not a woody shrub, and its stems are hollow with purple streaks. It is deadly." },
+      { "name": "Pokeweed", "sci": "Phytolacca americana", "dangerous": true, "tell": "Pokeweed berries hang in long single strings, not flat clusters, and the stems are bright magenta. They are poisonous." }
+    ]
+  },
+  {
+    "sci": "Baccharis halimifolia",
+    "common": "Eastern baccharis",
+    "otherNames": ["Groundsel tree", "Sea myrtle"],
+    "family": "Aster family (Asteraceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "In fall, the shrub turns snowy white with silky seed fluff.",
+    "desc": {
+      "leaves": "Gray-green, thick, wedge-shaped with a few coarse teeth near the tip.",
+      "flowers": "Tiny flower heads; female plants become covered in white silky plumes in fall.",
+      "size": "5 to 12 feet.",
+      "habitat": "Marsh edges, ditches, old fields, roadsides.",
+      "season": "White and fluffy October to November."
+    },
+    "toxic": { "level": "poisonous", "note": "Poisonous to livestock if eaten." }
+  },
+  {
+    "sci": "Nandina domestica",
+    "common": "Nandina",
+    "otherNames": ["Heavenly bamboo"],
+    "family": "Barberry family (Berberidaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "Cane-like stems, lacy leaves that blush red, and clusters of bright red berries.",
+    "desc": {
+      "leaves": "Divided into many small, pointed, smooth leaflets; often red-tinged in cold weather.",
+      "flowers": "Upright clusters of small white flowers.",
+      "fruit": "Big clusters of shiny red berries all winter.",
+      "size": "3 to 8 feet, upright canes like bamboo (but not a bamboo).",
+      "habitat": "Planted in yards; escapes into nearby woods.",
+      "season": "Green all year; berries in winter."
+    },
+    "toxic": { "level": "poisonous", "note": "All parts, especially the berries, contain cyanide-forming compounds. The berries can kill birds such as cedar waxwings and are poisonous to pets." }
+  },
+  {
+    "sci": "Rosa bracteata",
+    "common": "Macartney rose",
+    "family": "Rose family (Rosaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "invasive", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A thorny tangle with large single white roses and fuzzy round orange hips.",
+    "desc": {
+      "leaves": "Compound, 5 to 9 small, shiny, dark green leaflets.",
+      "flowers": "Single white roses, 2 to 3 inches, with a yellow center, each sitting on fuzzy leafy bracts.",
+      "fruit": "Round, fuzzy orange-red hips.",
+      "size": "Mounds 10 feet tall and much wider.",
+      "habitat": "Pastures, fence rows, prairies.",
+      "season": "Blooms spring through fall."
+    },
+    "lookalikes": [
+      { "name": "Cherokee rose", "sci": "Rosa laevigata", "dangerous": false, "tell": "Cherokee rose usually has 3 leaflets and bristly (not fuzzy) hips." }
+    ]
+  },
+  {
+    "sci": "Rhus copallinum",
+    "common": "Winged sumac",
+    "otherNames": ["Shining sumac"],
+    "family": "Cashew family (Anacardiaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Compound leaves with a flat green 'wing' along the stem between leaflets, and fuzzy red berry clusters.",
+    "desc": {
+      "leaves": "Shiny leaflets, 9 to 21, with a leafy wing along the central stem. Brilliant red in fall.",
+      "flowers": "Upright clusters of tiny greenish-yellow flowers.",
+      "fruit": "Dense upright clusters of small, fuzzy, dark red berries.",
+      "size": "5 to 15 feet.",
+      "habitat": "Old fields, roadsides, pine woods.",
+      "season": "Red fall color in October."
+    },
+    "edible": { "summary": "The sour red berries can be soaked in cold water to make a lemony drink.", "caution": "Only red-berried sumacs are used. Be sure it is not poison sumac, which has white berries and grows in swamps.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Poison sumac", "sci": "Toxicodendron vernix", "dangerous": true, "tell": "Poison sumac has no wing on the leaf stem, smooth-edged leaflets, and hanging clusters of white or gray berries. It grows in swamps and causes severe rashes." }
+    ]
+  },
+  {
+    "sci": "Prunus angustifolia",
+    "common": "Chickasaw plum",
+    "family": "Rose family (Rosaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Thickets covered in small white flowers in late winter, and small red-yellow plums in early summer.",
+    "desc": {
+      "leaves": "Narrow, shiny, 1 to 2 inches, finely toothed, often folded lengthwise like a trough.",
+      "bark": "Dark red-brown; twigs end in thorny spurs.",
+      "flowers": "Small white five-petaled flowers, crowded on bare twigs.",
+      "fruit": "Small round plums, red to yellow, half an inch to 1 inch.",
+      "size": "4 to 15 feet, forming thickets.",
+      "habitat": "Fence rows, roadsides, old fields.",
+      "season": "Blooms February to March; fruit May to July."
+    },
+    "edible": { "summary": "Ripe plums are sweet-tart and make excellent jelly.", "caution": "Do not eat the pits, leaves or twigs, which contain cyanide-forming compounds.", "reviewed": false }
+  },
+  {
+    "sci": "Lantana camara",
+    "common": "Lantana",
+    "family": "Verbena family (Verbenaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "non-native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Round clusters of small flowers in two or more colors (yellow, orange, pink, red), and rough leaves that smell strong.",
+    "desc": {
+      "leaves": "Rough, toothed, in pairs, with a strong smell when touched.",
+      "flowers": "Flat clusters of tiny tube flowers that change color as they age, often yellow in the center and orange or pink outside.",
+      "fruit": "Small clusters of green berries turning glossy black.",
+      "size": "2 to 6 feet.",
+      "habitat": "Gardens; escapes to roadsides and vacant lots in south Louisiana.",
+      "season": "Blooms spring through frost."
+    },
+    "toxic": { "level": "poisonous", "note": "Green berries are poisonous to people; leaves are poisonous to livestock and pets." }
+  },
+  {
+    "sci": "Citrus trifoliata",
+    "common": "Trifoliate orange",
+    "otherNames": ["Hardy orange"],
+    "family": "Citrus family (Rutaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "non-native", "ease": 2,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "Green zig-zag stems armed with long stiff thorns, leaves of 3 leaflets, and fuzzy little oranges.",
+    "desc": {
+      "leaves": "3 leaflets on a winged stem; dropped in winter.",
+      "bark": "Stems stay green with big, sharp, stiff thorns.",
+      "flowers": "White five-petaled flowers before the leaves in spring.",
+      "fruit": "Golf-ball-sized fuzzy yellow oranges, very sour and seedy.",
+      "size": "8 to 20 feet, dense and thorny.",
+      "habitat": "Fence rows, woods edges, old home sites.",
+      "season": "Fruit ripens in fall."
+    },
+    "edible": { "summary": "The fruit is very sour and bitter but used for marmalade.", "caution": "Large amounts can upset the stomach.", "reviewed": false }
+  },
+  {
+    "sci": "Erythrina herbacea",
+    "common": "Coral bean",
+    "otherNames": ["Cherokee bean", "Mamou"],
+    "family": "Pea family (Fabaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Tall spikes of slim scarlet tube flowers, then black pods holding bright red beans.",
+    "desc": {
+      "leaves": "3 leaflets shaped like arrowheads, on prickly stems.",
+      "flowers": "Spikes of long, narrow, bright red tubular flowers loved by hummingbirds.",
+      "fruit": "Dark pods that split open to show shiny scarlet seeds.",
+      "size": "2 to 6 feet in Louisiana.",
+      "habitat": "Sandy woods, cheniers, woods edges in south Louisiana.",
+      "season": "Blooms April to June."
+    },
+    "funFact": "In Cajun folk medicine it is called 'mamou', and the town of Mamou is named for it.",
+    "toxic": { "level": "poisonous", "note": "The red seeds are highly poisonous. Never eat them, and keep them away from children." }
+  },
+  {
+    "sci": "Sesbania punicea",
+    "common": "Rattlebox",
+    "otherNames": ["Purple sesban", "Red sesbania"],
+    "family": "Pea family (Fabaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Feathery leaves, hanging clusters of red-orange pea flowers, and winged pods that rattle.",
+    "desc": {
+      "leaves": "Long feathery leaves with 12 to 40 small leaflets.",
+      "flowers": "Drooping clusters of orange-red pea-shaped flowers.",
+      "fruit": "Brown pods with 4 papery wings; the seeds rattle inside when dry.",
+      "size": "6 to 12 feet.",
+      "habitat": "Ditches, lake edges, wet disturbed ground.",
+      "season": "Blooms spring through summer."
+    },
+    "toxic": { "level": "poisonous", "note": "All parts, especially the seeds, are poisonous to people, pets, birds and livestock." }
+  },
+  {
+    "sci": "Toxicodendron radicans",
+    "common": "Poison ivy",
+    "family": "Cashew family (Anacardiaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "'Leaves of three, let it be': 3 leaflets, the middle one on a longer stalk. Old vines are hairy ropes on tree trunks.",
+    "desc": {
+      "leaves": "3 leaflets. The middle leaflet has a longer stalk than the side ones. Edges can be smooth, toothed or lobed; shiny or dull. Red in fall.",
+      "bark": "Climbing vines are covered in brown hairy rootlets, like a fuzzy rope.",
+      "flowers": "Small greenish-white clusters in spring.",
+      "fruit": "Clusters of small whitish berries in late summer and winter.",
+      "size": "A ground cover, a shrub, or a vine climbing 50 feet up trees.",
+      "habitat": "Everywhere: woods, yards, fence rows, levees.",
+      "season": "All year; bare vines and roots can still cause a rash in winter."
+    },
+    "funFact": "Birds eat the berries safely and spread the seeds. Only people (and some primates) get the rash.",
+    "toxic": { "level": "skin-irritant", "note": "All parts contain urushiol, an oil that causes an itchy, blistering rash. Wash skin with soap and cool water soon after touching. Never burn it: the smoke can harm your lungs." },
+    "lookalikes": [
+      { "name": "Virginia creeper", "sci": "Parthenocissus quinquefolia", "dangerous": false, "tell": "Virginia creeper has 5 leaflets spreading from one point like a hand, not 3." },
+      { "name": "Box elder seedlings", "sci": "Acer negundo", "dangerous": false, "tell": "Box elder leaves are in pairs across from each other; poison ivy leaves alternate." },
+      { "name": "Dewberry and blackberry", "sci": "Rubus", "dangerous": false, "tell": "Blackberry and dewberry stems have prickles; poison ivy stems never do." }
+    ]
+  },
+  {
+    "sci": "Parthenocissus quinquefolia",
+    "common": "Virginia creeper",
+    "family": "Grape family (Vitaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "A climbing vine with 5 toothed leaflets spreading from one point, like a hand.",
+    "desc": {
+      "leaves": "5 leaflets (sometimes 3 on young plants) fanning out from one point. Bright red in fall.",
+      "bark": "Vines climb with forked tendrils tipped with sticky pads.",
+      "fruit": "Small dark blue berries on red stems.",
+      "size": "Climbs 50 feet or more up trees and walls.",
+      "habitat": "Woods, fences, walls.",
+      "season": "Red in fall; berries late summer."
+    },
+    "toxic": { "level": "poisonous", "note": "The berries are poisonous to people. The sap can irritate sensitive skin." },
+    "lookalikes": [
+      { "name": "Poison ivy", "sci": "Toxicodendron radicans", "dangerous": true, "tell": "Poison ivy has 3 leaflets, not 5, and climbs with hairy rootlets, not tendrils." },
+      { "name": "Muscadine grape", "sci": "Vitis rotundifolia", "dangerous": false, "tell": "Grape leaves are single and round, not split into 5 leaflets. Do not confuse the poisonous creeper berries with grapes." }
+    ]
+  },
+  {
+    "sci": "Vitis rotundifolia",
+    "common": "Muscadine",
+    "otherNames": ["Scuppernong", "Wild grape"],
+    "family": "Grape family (Vitaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "A grape vine with small, round, coarsely toothed leaves and thick-skinned grapes in late summer.",
+    "desc": {
+      "leaves": "Round to heart-shaped, 2 to 4 inches, with big even teeth. Shiny on both sides.",
+      "bark": "Smooth with small bumps on older vines (not shreddy like other grapes).",
+      "fruit": "Large round grapes, dark purple or bronze, in small loose bunches. Thick skin.",
+      "size": "Climbs 60 to 100 feet into trees.",
+      "habitat": "Woods edges, fence rows, yards.",
+      "season": "Fruit ripens August to September."
+    },
+    "edible": { "summary": "Ripe muscadines are sweet and musky, eaten fresh or made into jelly and wine.", "caution": "Be sure of your grape. Several poisonous vines have similar dark berries.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Carolina snailseed", "sci": "Cocculus carolinus", "dangerous": true, "tell": "Snailseed has smooth-edged, heart-shaped leaves (not toothed) and small red berries with a curled seed inside like a snail shell. Do not eat it." },
+      { "name": "Virginia creeper", "sci": "Parthenocissus quinquefolia", "dangerous": true, "tell": "Virginia creeper berries are poisonous; its leaves are split into 5 leaflets." },
+      { "name": "Pepper vine", "sci": "Nekemias arborea", "dangerous": false, "tell": "Pepper vine has leaves divided many times into small leaflets, and its berries are not edible." }
+    ]
+  },
+  {
+    "sci": "Nekemias arborea",
+    "common": "Pepper vine",
+    "family": "Grape family (Vitaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "A bushy vine with leaves divided twice or three times into many small toothed leaflets, and berries that turn from green to pink to black.",
+    "desc": {
+      "leaves": "Large and divided into many small, coarsely toothed leaflets, a bit like a fern or parsley.",
+      "fruit": "Small berries ripening green, then pink-red, then shiny black; often all three colors at once.",
+      "size": "Climbs or sprawls 10 to 30 feet.",
+      "habitat": "Woods edges, fence rows, yards.",
+      "season": "Berries late summer and fall."
+    },
+    "toxic": { "level": "poisonous", "note": "The berries are not edible and may cause illness." }
+  },
+  {
+    "sci": "Campsis radicans",
+    "common": "Trumpet creeper",
+    "otherNames": ["Trumpet vine", "Cow-itch"],
+    "family": "Trumpet-creeper family (Bignoniaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Big orange-red trumpet flowers on a vine with toothed compound leaves.",
+    "desc": {
+      "leaves": "7 to 11 toothed leaflets, set in pairs across from each other.",
+      "flowers": "Orange-red trumpets, about 3 inches long, in clusters. Hummingbirds visit them.",
+      "fruit": "Long, cigar-shaped pods full of papery winged seeds.",
+      "size": "Climbs 30 to 40 feet on trees, poles and fences.",
+      "habitat": "Fence rows, utility poles, woods edges.",
+      "season": "Blooms May to September."
+    },
+    "toxic": { "level": "skin-irritant", "note": "Leaves and flowers can cause skin redness and itching for some people, giving it the name 'cow-itch'." },
+    "lookalikes": [
+      { "name": "Crossvine", "sci": "Bignonia capreolata", "dangerous": false, "tell": "Crossvine leaves have only 2 leaflets plus a tendril, and its trumpets are red outside and yellow inside." }
+    ]
+  },
+  {
+    "sci": "Bignonia capreolata",
+    "common": "Crossvine",
+    "family": "Trumpet-creeper family (Bignoniaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A high-climbing vine with leaves of just 2 leaflets and orange-red trumpets that are yellow inside.",
+    "desc": {
+      "leaves": "Pairs of 2 smooth leaflets with a branched tendril between them. Mostly evergreen.",
+      "flowers": "Trumpet-shaped, red-orange outside and yellow inside, mocha-scented.",
+      "fruit": "Long flat pods.",
+      "size": "Climbs 50 feet into trees.",
+      "habitat": "Rich woods and bottomlands.",
+      "season": "Blooms March to May."
+    },
+    "funFact": "Cut a stem and you will see a cross shape inside, which gives it its name."
+  },
+  {
+    "sci": "Gelsemium sempervirens",
+    "common": "Carolina jessamine",
+    "otherNames": ["Yellow jessamine"],
+    "family": "Jessamine family (Gelsemiaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Bright yellow, sweet-smelling trumpet flowers on a thin evergreen vine in late winter.",
+    "desc": {
+      "leaves": "Narrow, pointed, shiny, smooth-edged, in pairs. Evergreen.",
+      "flowers": "Bright yellow, funnel-shaped, about 1.5 inches, fragrant.",
+      "fruit": "Small flat oval capsules.",
+      "size": "Climbs 10 to 20 feet on fences and shrubs.",
+      "habitat": "Pine woods, fence rows, yards.",
+      "season": "Blooms January to April."
+    },
+    "toxic": { "level": "deadly", "note": "Every part is highly poisonous, including the nectar. Children have been poisoned by sucking the flowers like honeysuckle." },
+    "lookalikes": [
+      { "name": "Japanese honeysuckle", "sci": "Lonicera japonica", "dangerous": false, "tell": "Honeysuckle flowers are white and yellow with long threads sticking out and come in pairs. Never suck nectar from any yellow vine flower unless you are sure it is honeysuckle." }
+    ]
+  },
+  {
+    "sci": "Lonicera japonica",
+    "common": "Japanese honeysuckle",
+    "family": "Honeysuckle family (Caprifoliaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "invasive", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Paired white flowers that age to yellow, with long threads sticking out, and a sweet smell.",
+    "desc": {
+      "leaves": "Oval, in pairs, smooth or slightly hairy; young leaves may be lobed. Mostly evergreen.",
+      "flowers": "In pairs, white turning yellow, with a long tube and a split lip. Very sweet smell.",
+      "fruit": "Small shiny black berries.",
+      "size": "Climbs or sprawls 20 to 30 feet, smothering shrubs.",
+      "habitat": "Fence rows, woods edges, yards. Everywhere.",
+      "season": "Blooms April to June, a few later."
+    },
+    "edible": { "summary": "Kids have long sucked the sweet drop of nectar from the base of the flower.", "caution": "Only the nectar. The berries are mildly poisonous. Be sure it is not Carolina jessamine, which is deadly.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Carolina jessamine", "sci": "Gelsemium sempervirens", "dangerous": true, "tell": "Jessamine flowers are pure bright yellow funnels with no long threads, and they bloom in late winter. All parts are deadly." },
+      { "name": "Coral honeysuckle", "sci": "Lonicera sempervirens", "dangerous": false, "tell": "Coral honeysuckle is a native with red trumpet flowers and paired leaves fused around the stem below the flowers." }
+    ]
+  },
+  {
+    "sci": "Lonicera sempervirens",
+    "common": "Coral honeysuckle",
+    "family": "Honeysuckle family (Caprifoliaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Clusters of slim red trumpet flowers, yellow inside, above a pair of leaves joined into one round disk.",
+    "desc": {
+      "leaves": "Oval, in pairs; the pair just below the flowers is fused into one disk around the stem.",
+      "flowers": "Red-coral tubes about 2 inches long, yellow inside, in clusters at the tips.",
+      "fruit": "Small red berries.",
+      "size": "Climbs 10 to 20 feet.",
+      "habitat": "Woods edges, fences, gardens.",
+      "season": "Blooms mostly March to June."
+    }
+  },
+  {
+    "sci": "Smilax bona-nox",
+    "common": "Saw greenbrier",
+    "otherNames": ["Catbrier"],
+    "family": "Greenbrier family (Smilacaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "A prickly green-stemmed vine with stiff leaves shaped like a fiddle or arrowhead, often with pale blotches.",
+    "desc": {
+      "leaves": "Leathery, often fiddle- or triangle-shaped, with tiny prickles on the edges and often pale mottling.",
+      "bark": "Stems stay green and carry stout prickles.",
+      "fruit": "Small clusters of black berries.",
+      "size": "Climbs and tangles 10 to 20 feet.",
+      "habitat": "Woods edges, fence rows, thickets.",
+      "season": "Green most of the year."
+    },
+    "edible": { "summary": "The tender new shoot tips taste like green beans or asparagus, raw or cooked.", "caution": "Pick only the soft tips that snap easily. Watch for prickles.", "reviewed": false }
+  },
+  {
+    "sci": "Pueraria montana",
+    "common": "Kudzu",
+    "family": "Pea family (Fabaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A vine that blankets everything, with leaves of 3 big hairy leaflets and grape-scented purple flower spikes.",
+    "desc": {
+      "leaves": "3 large leaflets (up to 6 inches), often with 2 to 3 lobes, hairy underneath.",
+      "flowers": "Spikes of purple pea flowers that smell like grape soda.",
+      "fruit": "Flat, very hairy brown pods.",
+      "size": "Grows up to a foot a day in summer and can cover trees and buildings.",
+      "habitat": "Roadsides, woods edges, old fields, mostly north and central Louisiana.",
+      "season": "Dies back with frost."
+    },
+    "edible": { "summary": "Young leaves, shoots and flowers can be cooked, and the root starch is used in Asian cooking.", "caution": "Roadside kudzu is often sprayed with weed killer. Be sure it is not poison ivy (smaller, hairless leaves).", "reviewed": false },
+    "lookalikes": [
+      { "name": "Poison ivy", "sci": "Toxicodendron radicans", "dangerous": true, "tell": "Both have 3 leaflets, but kudzu leaflets are much bigger and hairy, and kudzu stems are fuzzy, not ropy." }
+    ]
+  },
+  {
+    "sci": "Lygodium japonicum",
+    "common": "Japanese climbing fern",
+    "family": "Climbing fern family (Lygodiaceae)",
+    "group": "fern", "woody": false, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf"],
+    "spotIt": "A fern that climbs like a vine, with lacy, triangular leaflets on thin wiry stems.",
+    "desc": {
+      "leaves": "Lacy, divided, triangular leaflets on thin wiry stems that twine up shrubs and trees. Leaflets with spores have fringed edges.",
+      "size": "Climbs 30 to 90 feet, smothering plants.",
+      "habitat": "Pine woods, woods edges, ditches. Spreads on pine straw and equipment.",
+      "season": "Turns brown in winter but the dead mats stay."
+    }
+  },
+  {
+    "sci": "Rubus trivialis",
+    "common": "Southern dewberry",
+    "otherNames": ["Dewberry"],
+    "family": "Rose family (Rosaceae)",
+    "group": "vine", "woody": true, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A low trailing bramble with prickly stems, white flowers in early spring, and blackberries.",
+    "desc": {
+      "leaves": "3 to 5 toothed leaflets, often reddish, mostly evergreen.",
+      "bark": "Stems trail along the ground and are covered with prickles and red bristles.",
+      "flowers": "White five-petaled flowers, about 1 inch.",
+      "fruit": "Juicy black berries, like blackberries.",
+      "size": "Trails along the ground for several feet, under 2 feet tall.",
+      "habitat": "Fields, roadsides, ditches, lawns.",
+      "season": "Flowers February to April; berries April to May."
+    },
+    "edible": { "summary": "The ripe black berries are sweet and great fresh, in cobblers and in jam.", "caution": "Avoid roadside plants that may have been sprayed.", "reviewed": false }
+  },
+  {
+    "sci": "Wisteria sinensis",
+    "common": "Chinese wisteria",
+    "family": "Pea family (Fabaceae)",
+    "group": "vine", "woody": true, "weed": false, "status": "invasive", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Long hanging clusters of fragrant lavender flowers draping over trees in early spring.",
+    "desc": {
+      "leaves": "Compound, 7 to 13 leaflets.",
+      "bark": "Thick, twisting, smooth gray vines that can strangle trees.",
+      "flowers": "Hanging clusters up to a foot long of lavender pea flowers, very fragrant.",
+      "fruit": "Velvety, flattened pods.",
+      "size": "Climbs 40 feet or more.",
+      "habitat": "Old home sites, woods edges, roadsides.",
+      "season": "Blooms March to April."
+    },
+    "toxic": { "level": "poisonous", "note": "Seeds and pods are poisonous, especially to children." },
+    "lookalikes": [
+      { "name": "American wisteria", "sci": "Wisteria frutescens", "dangerous": false, "tell": "The native wisteria blooms later (April to May) with shorter, denser clusters and smooth pods. It is not invasive." }
+    ]
+  },
+  {
+    "sci": "Passiflora incarnata",
+    "common": "Maypop",
+    "otherNames": ["Purple passionflower"],
+    "family": "Passionflower family (Passifloraceae)",
+    "group": "vine", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "An amazing purple-and-white flower with a frilly crown of threads, on a vine with 3-lobed leaves.",
+    "desc": {
+      "leaves": "3 deep lobes with fine teeth, like a hand with 3 fingers.",
+      "flowers": "About 3 inches across, white petals topped by a ring of wavy purple and white threads.",
+      "fruit": "Green egg-sized fruit that turns yellowish; pops when stepped on (hence 'maypop').",
+      "size": "Vines 6 to 25 feet, climbing with tendrils.",
+      "habitat": "Fields, fence rows, roadsides.",
+      "season": "Blooms May to September."
+    },
+    "funFact": "Gulf fritillary butterfly caterpillars (orange with black spikes) eat only passionflower leaves.",
+    "edible": { "summary": "The pulp around the seeds in ripe, wrinkly fruit is sweet and tropical-tasting.", "caution": "Eat only fully ripe fruit.", "reviewed": false },
+    "medicinal": { "summary": "Passionflower has been used traditionally as a calming herb, and it is still sold as a supplement.", "hazards": "Can cause drowsiness and may interact with medicines. Not for pregnant women.", "reviewed": false }
+  },
+  {
+    "sci": "Dioscorea bulbifera",
+    "common": "Air potato",
+    "family": "Yam family (Dioscoreaceae)",
+    "group": "vine", "woody": false, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "A twining vine with big heart-shaped leaves and warty potato-like bulbs hanging from the stems.",
+    "desc": {
+      "leaves": "Large, heart-shaped, glossy, with veins curving from the base to the tip. Alternate on the stem.",
+      "fruit": "Gray-brown, potato-like aerial bulbs (bulbils) that drop and sprout new vines.",
+      "size": "Climbs 60 feet or more.",
+      "habitat": "Woods edges and disturbed areas in south Louisiana.",
+      "season": "Dies back in winter; bulbils sprout in spring."
+    },
+    "toxic": { "level": "poisonous", "note": "The wild bulbils are bitter and poisonous raw." }
+  }
+]

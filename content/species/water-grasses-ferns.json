@@ -1,0 +1,325 @@
+[
+  {
+    "sci": "Tillandsia usneoides",
+    "common": "Spanish moss",
+    "family": "Pineapple family (Bromeliaceae)",
+    "group": "epiphyte", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Long gray-green strands hanging like beards from live oaks and cypress.",
+    "desc": {
+      "leaves": "Thin, curly, silvery-gray threads covered in tiny scales that soak up water from the air.",
+      "flowers": "Tiny, pale green or yellow 3-petaled flowers, easy to miss.",
+      "size": "Strands up to 20 feet long.",
+      "habitat": "Hanging from oaks, cypress and other trees, especially in humid south Louisiana.",
+      "season": "All year; greener after rain."
+    },
+    "funFact": "It is not a moss and not from Spain. It is a flowering plant in the pineapple family and does not harm the trees it hangs on. Cajuns used it to stuff mattresses and in bousillage walls."
+  },
+  {
+    "sci": "Pleopeltis polypodioides",
+    "common": "Resurrection fern",
+    "family": "Polypody fern family (Polypodiaceae)",
+    "group": "fern", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf"],
+    "spotIt": "Small ferns carpeting oak branches that curl up brown in dry weather and turn green after rain.",
+    "desc": {
+      "leaves": "Small fronds, 2 to 6 inches, cut into rounded lobes. Brown dots (spore cases) underneath.",
+      "size": "Small, forming mats along branches.",
+      "habitat": "On the limbs of live oaks and other trees, and on old roofs.",
+      "season": "All year; green after rain, brown and curled during droughts."
+    },
+    "funFact": "It can lose most of its water and look dead for weeks, then 'come back to life' within hours of a rain. It flew on the Space Shuttle Discovery in 1997."
+  },
+  {
+    "sci": "Pontederia crassipes",
+    "common": "Water hyacinth",
+    "family": "Pickerelweed family (Pontederiaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "invasive", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Floating plants with shiny round leaves on puffy, balloon-like stems, and lavender flower spikes.",
+    "desc": {
+      "leaves": "Round, shiny, leathery leaves on swollen, spongy stems that help them float.",
+      "flowers": "Spikes of lavender flowers; the top petal has a yellow spot ringed in blue.",
+      "size": "1 to 3 feet tall, forming thick floating mats.",
+      "habitat": "Bayous, lakes, canals, ponds.",
+      "season": "Blooms spring through fall."
+    },
+    "funFact": "Brought to the 1884 World's Fair in New Orleans as a pretty novelty, it soon clogged waterways across the South."
+  },
+  {
+    "sci": "Alternanthera philoxeroides",
+    "common": "Alligatorweed",
+    "family": "Amaranth family (Amaranthaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A sprawling water plant with hollow stems, shiny paired leaves, and small papery white ball flowers.",
+    "desc": {
+      "leaves": "Long, narrow, smooth and shiny, in pairs.",
+      "flowers": "Small white clover-like balls on short stalks.",
+      "size": "Forms floating mats that spread out from the shore.",
+      "habitat": "Ditches, ponds, bayous, wet lawns.",
+      "season": "Blooms spring through fall."
+    }
+  },
+  {
+    "sci": "Salvinia molesta",
+    "common": "Giant salvinia",
+    "family": "Floating fern family (Salviniaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "invasive", "ease": 3,
+    "views": ["whole", "leaf"],
+    "spotIt": "A floating fern with fuzzy, folded oval leaves in pairs; the hairs on top are shaped like tiny eggbeaters.",
+    "desc": {
+      "leaves": "Paired oval leaves about half an inch to 1.5 inches, folding up as they crowd. Top covered with hairs that join at the tips like eggbeaters, so water beads up.",
+      "size": "Small plants that pile into thick mats covering whole lakes.",
+      "habitat": "Lakes, ponds, bayous.",
+      "season": "All year in mild winters."
+    },
+    "funFact": "Louisiana releases tiny salvinia weevils that eat only this plant, to help control it."
+  },
+  {
+    "sci": "Pontederia cordata",
+    "common": "Pickerelweed",
+    "family": "Pickerelweed family (Pontederiaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Heart- or arrow-shaped leaves standing up from the shallows, with spikes of violet-blue flowers.",
+    "desc": {
+      "leaves": "Glossy, heart- to lance-shaped, on long stalks rising from the water.",
+      "flowers": "Dense spikes of blue-violet flowers; the top petal has 2 yellow spots.",
+      "size": "2 to 4 feet.",
+      "habitat": "Shallow edges of ponds, marshes, ditches.",
+      "season": "Blooms May to October."
+    },
+    "edible": { "summary": "The seeds can be eaten raw or roasted, and young leaves cooked.", "caution": "Water plants can carry parasites and pollution. Only harvest from clean water and cook well.", "reviewed": false }
+  },
+  {
+    "sci": "Nelumbo lutea",
+    "common": "American lotus",
+    "otherNames": ["Graine à voler"],
+    "family": "Lotus family (Nelumbonaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Huge round leaves held above the water like umbrellas, big pale yellow flowers, and seed pods like shower heads.",
+    "desc": {
+      "leaves": "Round, 1 to 2 feet across, with the stem attached at the center. Water beads up and rolls off.",
+      "flowers": "Pale yellow, 6 to 10 inches across.",
+      "fruit": "Flat-topped pods with holes holding acorn-like seeds, like a shower head.",
+      "size": "Leaves and flowers rise 1 to 3 feet above the water.",
+      "habitat": "Lakes, ponds, slow bayous.",
+      "season": "Blooms June to September."
+    },
+    "edible": { "summary": "Young seeds are eaten raw or roasted, and the starchy underground stems are cooked. Cajuns call the seeds 'graine à voler'.", "caution": "Harvest only from clean water, and cook the roots.", "reviewed": false }
+  },
+  {
+    "sci": "Nymphaea odorata",
+    "common": "Fragrant water lily",
+    "otherNames": ["White water lily"],
+    "family": "Water lily family (Nymphaeaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Round floating leaves with a slit, and fragrant white many-petaled flowers on the water.",
+    "desc": {
+      "leaves": "Round floating pads, 4 to 12 inches, with a narrow slit to the center. Often purple underneath.",
+      "flowers": "White (sometimes pink), 3 to 6 inches, many pointed petals and a yellow center. Sweet smell. Open in the morning.",
+      "size": "Floats on the surface.",
+      "habitat": "Ponds, lakes, slow bayous.",
+      "season": "Blooms spring through fall."
+    },
+    "lookalikes": [
+      { "name": "American lotus", "sci": "Nelumbo lutea", "dangerous": false, "tell": "Lotus leaves have no slit and usually stand above the water; its flowers are pale yellow." }
+    ]
+  },
+  {
+    "sci": "Typha latifolia",
+    "common": "Broadleaf cattail",
+    "otherNames": ["Cattail"],
+    "family": "Cattail family (Typhaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Tall flat leaves and a brown sausage-shaped head on a stalk in marshes.",
+    "desc": {
+      "leaves": "Long, flat, sword-like, about 1 inch wide, spongy inside.",
+      "flowers": "A brown velvety 'hot dog' (female flowers) with a skinny spike of yellow pollen flowers just above, touching it.",
+      "size": "4 to 9 feet.",
+      "habitat": "Marshes, ditches, pond edges.",
+      "season": "Brown heads summer and fall, bursting into fluff in winter."
+    },
+    "edible": { "summary": "Young shoots are eaten like cucumber or cooked, the pollen is used as flour, and the roots hold starch.", "caution": "Harvest only from clean water. Young shoots can be confused with poisonous irises.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Louisiana irises", "sci": "Iris", "dangerous": true, "tell": "Before flowering, iris leaves look similar but are flat fans with no cattail smell, and they lack the cattail's spongy inside. Irises are poisonous." }
+    ]
+  },
+  {
+    "sci": "Saururus cernuus",
+    "common": "Lizard's tail",
+    "family": "Lizard's-tail family (Saururaceae)",
+    "group": "water", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Heart-shaped leaves and long, white, nodding flower spikes that curve like a lizard's tail.",
+    "desc": {
+      "leaves": "Heart-shaped with a pointed tip, 3 to 6 inches.",
+      "flowers": "Tiny white flowers on a slender spike 4 to 8 inches long that droops at the tip. Fragrant.",
+      "size": "1 to 3 feet, in colonies.",
+      "habitat": "Swamps, shallow water, wet woods.",
+      "season": "Blooms May to August."
+    },
+    "medicinal": { "summary": "Used in Native American and folk medicine as a poultice for swelling.", "hazards": "Not well studied for safety.", "reviewed": false }
+  },
+  {
+    "sci": "Colocasia esculenta",
+    "common": "Wild taro",
+    "otherNames": ["Elephant ear"],
+    "family": "Arum family (Araceae)",
+    "group": "water", "woody": false, "weed": false, "status": "invasive", "ease": 1,
+    "views": ["whole", "leaf"],
+    "spotIt": "Giant heart-shaped 'elephant ear' leaves held point-down, with the stem joined near the middle of the leaf.",
+    "desc": {
+      "leaves": "Huge (1 to 3 feet), heart- or arrow-shaped, velvety and water-repellent, with the stalk attached inside the leaf near the notch.",
+      "flowers": "Rare; a pale yellow spathe like a calla lily.",
+      "size": "3 to 6 feet.",
+      "habitat": "Bayou banks, ditches, swamp edges throughout south Louisiana.",
+      "season": "Dies back with hard frost."
+    },
+    "toxic": { "level": "poisonous", "note": "All parts contain needle-like crystals that burn the mouth and throat if eaten raw." }
+  },
+  {
+    "sci": "Sorghum halepense",
+    "common": "Johnsongrass",
+    "family": "Grass family (Poaceae)",
+    "group": "grass", "woody": false, "weed": true, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A tall, coarse grass with a white stripe down the middle of each wide leaf, and loose purplish seed heads.",
+    "desc": {
+      "leaves": "Wide (about 1 inch) with a clear white midrib running down the center.",
+      "flowers": "Large, open, purplish-red seed heads.",
+      "size": "3 to 8 feet, spreading by thick underground stems.",
+      "habitat": "Roadsides, field edges, ditches.",
+      "season": "Blooms May to October."
+    },
+    "toxic": { "level": "poisonous", "note": "Can release cyanide when stressed by drought or frost, poisoning livestock." }
+  },
+  {
+    "sci": "Imperata cylindrica",
+    "common": "Cogongrass",
+    "family": "Grass family (Poaceae)",
+    "group": "grass", "woody": false, "weed": false, "status": "invasive", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Dense, yellow-green patches with an off-center white midrib, and fluffy white seed plumes in spring.",
+    "desc": {
+      "leaves": "Upright, 1 to 3 feet, with a whitish midrib set off-center and saw-tooth edges.",
+      "flowers": "Fluffy, silvery-white cylinder plumes in early spring.",
+      "size": "1 to 4 feet, in thick circular patches.",
+      "habitat": "Roadsides, pine plantations, rights of way. Spreading in central and southeast Louisiana.",
+      "season": "Plumes March to May."
+    },
+    "funFact": "One of the world's worst weeds. Report new patches to the LSU AgCenter or the Louisiana Department of Agriculture."
+  },
+  {
+    "sci": "Cynodon dactylon",
+    "common": "Bermuda grass",
+    "family": "Grass family (Poaceae)",
+    "group": "grass", "woody": false, "weed": true, "status": "non-native", "ease": 3,
+    "views": ["whole", "flower"],
+    "spotIt": "A fine-bladed lawn grass whose seed heads are 3 to 7 thin fingers spreading from one point.",
+    "desc": {
+      "leaves": "Short, narrow, gray-green blades on creeping runners.",
+      "flowers": "3 to 7 thin spikes spreading from the tip like fingers.",
+      "size": "4 to 16 inches.",
+      "habitat": "Lawns, pastures, roadsides, gardens.",
+      "season": "Green in summer, tan in winter."
+    }
+  },
+  {
+    "sci": "Paspalum notatum",
+    "common": "Bahiagrass",
+    "family": "Grass family (Poaceae)",
+    "group": "grass", "woody": false, "weed": true, "status": "non-native", "ease": 3,
+    "views": ["whole", "flower"],
+    "spotIt": "Tall seed stalks ending in a 'V' of two spikes, popping up in mowed roadsides and lawns.",
+    "desc": {
+      "leaves": "Tough, flat blades along creeping runners.",
+      "flowers": "Seed stalks 1 to 2 feet tall, usually forking into 2 spikes at the top like a V.",
+      "size": "Grows back fast after mowing.",
+      "habitat": "Roadsides, pastures, lawns.",
+      "season": "Seed heads May to October."
+    }
+  },
+  {
+    "sci": "Muhlenbergia capillaris",
+    "common": "Pink muhly grass",
+    "family": "Grass family (Poaceae)",
+    "group": "grass", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "flower"],
+    "spotIt": "A clumping grass that turns into a cloud of pink-purple haze in fall.",
+    "desc": {
+      "leaves": "Thin, wiry, in neat clumps.",
+      "flowers": "Airy, cloud-like pink to purple flower heads above the clump.",
+      "size": "2 to 3 feet.",
+      "habitat": "Pine savannas, prairies; very popular in landscaping.",
+      "season": "Pink in October and November."
+    }
+  },
+  {
+    "sci": "Arundinaria gigantea",
+    "common": "Giant cane",
+    "otherNames": ["River cane", "Switch cane"],
+    "family": "Grass family (Poaceae)",
+    "group": "grass", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf"],
+    "spotIt": "North America's own bamboo: woody jointed stems with fans of leaves, growing in thickets called canebrakes.",
+    "desc": {
+      "leaves": "Flat, lance-shaped, in fans at the ends of side branches.",
+      "bark": "Hollow, woody, jointed green to tan stems.",
+      "size": "6 to 20 feet.",
+      "habitat": "Bottomland forests, stream banks, fence rows.",
+      "season": "Evergreen."
+    },
+    "funFact": "Canebrakes once covered millions of acres in the South. Native peoples used cane for baskets, blowguns, arrows and houses."
+  },
+  {
+    "sci": "Cyperus rotundus",
+    "common": "Purple nutsedge",
+    "otherNames": ["Nutgrass"],
+    "family": "Sedge family (Cyperaceae)",
+    "group": "grass", "woody": false, "weed": true, "status": "non-native", "ease": 3,
+    "views": ["whole", "flower"],
+    "spotIt": "A shiny grass-like weed with a triangle-shaped stem and reddish-purple spiky flower clusters.",
+    "desc": {
+      "leaves": "Glossy, dark green, grass-like, in 3 ranks. Roll the stem between your fingers: it is triangular ('sedges have edges').",
+      "flowers": "Loose clusters of reddish-purple flat spikelets on top of the stem.",
+      "size": "4 to 16 inches; underground tubers ('nuts') chained together.",
+      "habitat": "Gardens, lawns, flower beds.",
+      "season": "Spring through fall."
+    }
+  },
+  {
+    "sci": "Osmundastrum cinnamomeum",
+    "common": "Cinnamon fern",
+    "family": "Royal fern family (Osmundaceae)",
+    "group": "fern", "woody": false, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf"],
+    "spotIt": "Big vase-shaped clumps of green fronds with separate cinnamon-brown fertile fronds rising from the center in spring.",
+    "desc": {
+      "leaves": "Green fronds 2 to 4 feet, cut into many lobed leaflets, with small tufts of rusty hair where each leaflet joins the stem.",
+      "flowers": "No flowers. In spring, separate stiff fronds covered in cinnamon-brown spore cases stand up in the middle.",
+      "size": "2 to 4 feet.",
+      "habitat": "Wet woods, swamp edges, pine savanna seeps.",
+      "season": "Brown fertile fronds March to May."
+    }
+  },
+  {
+    "sci": "Osmunda spectabilis",
+    "common": "Royal fern",
+    "family": "Royal fern family (Osmundaceae)",
+    "group": "fern", "woody": false, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf"],
+    "spotIt": "A large fern whose fronds look like locust leaves, with brown spore clusters at the tips.",
+    "desc": {
+      "leaves": "Twice-divided fronds with widely spaced, oblong leaflets that look more like a tree leaf than a fern.",
+      "flowers": "No flowers; brown, bead-like spore clusters on the tips of some fronds.",
+      "size": "2 to 5 feet.",
+      "habitat": "Swamps, wet woods, ditches.",
+      "season": "Spring through fall."
+    }
+  }
+]

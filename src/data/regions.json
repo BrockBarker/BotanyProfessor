@@ -1,0 +1,72 @@
+{
+ "state": "LA",
+ "regions": [
+  {
+   "id": "la-new-orleans",
+   "name": "Greater New Orleans",
+   "zip3": [
+    "700",
+    "701"
+   ]
+  },
+  {
+   "id": "la-houma",
+   "name": "Houma and Thibodaux",
+   "zip3": [
+    "703"
+   ]
+  },
+  {
+   "id": "la-northshore",
+   "name": "Northshore and Hammond",
+   "zip3": [
+    "704"
+   ]
+  },
+  {
+   "id": "la-acadiana",
+   "name": "Acadiana (Lafayette area)",
+   "zip3": [
+    "705"
+   ]
+  },
+  {
+   "id": "la-lake-charles",
+   "name": "Lake Charles and Southwest",
+   "zip3": [
+    "706"
+   ]
+  },
+  {
+   "id": "la-baton-rouge",
+   "name": "Baton Rouge area",
+   "zip3": [
+    "707",
+    "708"
+   ]
+  },
+  {
+   "id": "la-shreveport",
+   "name": "Shreveport and Northwest",
+   "zip3": [
+    "710",
+    "711"
+   ]
+  },
+  {
+   "id": "la-monroe",
+   "name": "Monroe and Northeast",
+   "zip3": [
+    "712"
+   ]
+  },
+  {
+   "id": "la-alexandria",
+   "name": "Alexandria and Central",
+   "zip3": [
+    "713",
+    "714"
+   ]
+  }
+ ]
+}

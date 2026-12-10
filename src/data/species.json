@@ -1,0 +1,6545 @@
+{
+ "builtAt": "2026-12-10T21:27:42.765Z",
+ "mode": "offline",
+ "species": {
+  "Acer negundo": {
+   "id": "acer-negundo",
+   "sci": "Acer negundo",
+   "common": "Box elder",
+   "otherNames": [],
+   "family": "Soapberry family (Sapindaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "A maple with leaves of 3 to 5 leaflets and bright green twigs.",
+   "desc": {
+    "leaves": "Made of 3 to 5 coarsely toothed leaflets, set in pairs across from each other.",
+    "bark": "Light brown with shallow furrows. Twigs are green, sometimes with a white waxy coating.",
+    "fruit": "Paired winged seeds that hang in long clusters.",
+    "size": "30 to 50 feet, often leaning.",
+    "habitat": "Riverbanks, bottomlands, disturbed lots.",
+    "season": "Leaves drop in fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Poison ivy",
+     "sci": "Toxicodendron radicans",
+     "dangerous": true,
+     "tell": "Young box elders with 3 leaflets can look like poison ivy. Box elder leaves sit in pairs across from each other on the stem; poison ivy leaves alternate, one at a time."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Acer rubrum": {
+   "id": "acer-rubrum",
+   "sci": "Acer rubrum",
+   "common": "Red maple",
+   "otherNames": [
+    "Swamp maple"
+   ],
+   "family": "Soapberry family (Sapindaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Leaves with 3 to 5 toothed lobes in pairs, and red flowers and winged seeds in late winter.",
+   "desc": {
+    "leaves": "3 to 5 shallow lobes with toothed edges, set in pairs across from each other. Pale underneath. Red, orange or yellow in fall.",
+    "bark": "Smooth and light gray when young, darker and shaggy with age.",
+    "flowers": "Small red flowers in clusters in late winter, before the leaves.",
+    "fruit": "Paired winged seeds (helicopters), red to brown.",
+    "size": "40 to 70 feet tall.",
+    "habitat": "Swamps, wet woods, yards.",
+    "season": "One of the first trees to bloom, in January and February."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Albizia julibrissin": {
+   "id": "albizia-julibrissin",
+   "sci": "Albizia julibrissin",
+   "common": "Mimosa",
+   "otherNames": [
+    "Silk tree"
+   ],
+   "family": "Pea family (Fabaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Feathery fern-like leaves and fluffy pink powder-puff flowers.",
+   "desc": {
+    "leaves": "Feathery, divided twice into tiny leaflets that fold up at night.",
+    "bark": "Smooth, light brown-gray.",
+    "flowers": "Pink and white puffs of long silky threads, sweet-smelling.",
+    "fruit": "Flat tan pea pods, 5 to 7 inches, hanging in bunches.",
+    "size": "20 to 40 feet with a flat, spreading top.",
+    "habitat": "Roadsides, woods edges, yards, stream banks.",
+    "season": "Blooms May to July."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Allium canadense": {
+   "id": "allium-canadense",
+   "sci": "Allium canadense",
+   "common": "Wild garlic",
+   "otherNames": [
+    "Meadow garlic",
+    "Wild onion"
+   ],
+   "family": "Onion family (Amaryllidaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Grass-like leaves that smell strongly of onion, and a head of little bulbs or pink-white flowers.",
+   "desc": {
+    "leaves": "Long, narrow, flat, grass-like. Smell like onion or garlic when crushed.",
+    "flowers": "A cluster at the top of the stalk, often a mix of small bulbs (bulbils) and pinkish-white star flowers.",
+    "size": "8 to 24 inches.",
+    "habitat": "Lawns, fields, roadsides.",
+    "season": "Up in winter; blooms April to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Leaves, bulbs and bulbils are edible like chives or green onions.",
+    "caution": "If it does not smell like onion, do not eat it. Several poisonous look-alikes have no smell.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Crow poison",
+     "sci": "Nothoscordum bivalve",
+     "dangerous": true,
+     "tell": "Crow poison looks almost the same and grows in the same lawns, but it has no onion smell. It is poisonous."
+    },
+    {
+     "name": "Star of Bethlehem",
+     "sci": "Ornithogalum umbellatum",
+     "dangerous": true,
+     "tell": "Has a white stripe down each leaf, no onion smell, and is poisonous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Alternanthera philoxeroides": {
+   "id": "alternanthera-philoxeroides",
+   "sci": "Alternanthera philoxeroides",
+   "common": "Alligatorweed",
+   "otherNames": [],
+   "family": "Amaranth family (Amaranthaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A sprawling water plant with hollow stems, shiny paired leaves, and small papery white ball flowers.",
+   "desc": {
+    "leaves": "Long, narrow, smooth and shiny, in pairs.",
+    "flowers": "Small white clover-like balls on short stalks.",
+    "size": "Forms floating mats that spread out from the shore.",
+    "habitat": "Ditches, ponds, bayous, wet lawns.",
+    "season": "Blooms spring through fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Ambrosia artemisiifolia": {
+   "id": "ambrosia-artemisiifolia",
+   "sci": "Ambrosia artemisiifolia",
+   "common": "Common ragweed",
+   "otherNames": [],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Lacy, finely divided leaves and slender spikes of tiny green nodding flowers that make hay-fever pollen.",
+   "desc": {
+    "leaves": "Fern-like, divided 1 to 3 times into narrow lobes.",
+    "flowers": "Tiny green-yellow cups hanging upside down along spikes at the top. No petals.",
+    "size": "1 to 5 feet.",
+    "habitat": "Fields, roadsides, vacant lots, gardens.",
+    "season": "Pollen August to October."
+   },
+   "funFact": "A single plant can release about a billion pollen grains. It is the main cause of fall hay fever, not goldenrod.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Arundinaria gigantea": {
+   "id": "arundinaria-gigantea",
+   "sci": "Arundinaria gigantea",
+   "common": "Giant cane",
+   "otherNames": [
+    "River cane",
+    "Switch cane"
+   ],
+   "family": "Grass family (Poaceae)",
+   "group": "grass",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "North America's own bamboo: woody jointed stems with fans of leaves, growing in thickets called canebrakes.",
+   "desc": {
+    "leaves": "Flat, lance-shaped, in fans at the ends of side branches.",
+    "bark": "Hollow, woody, jointed green to tan stems.",
+    "size": "6 to 20 feet.",
+    "habitat": "Bottomland forests, stream banks, fence rows.",
+    "season": "Evergreen."
+   },
+   "funFact": "Canebrakes once covered millions of acres in the South. Native peoples used cane for baskets, blowguns, arrows and houses.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Asclepias tuberosa": {
+   "id": "asclepias-tuberosa",
+   "sci": "Asclepias tuberosa",
+   "common": "Butterfly weed",
+   "otherNames": [
+    "Butterfly milkweed"
+   ],
+   "family": "Dogbane family (Apocynaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Flat-topped clusters of blazing orange flowers on a hairy, bushy milkweed.",
+   "desc": {
+    "leaves": "Narrow, hairy, crowded on the stem. Unlike other milkweeds, the sap is clear, not milky.",
+    "flowers": "Bright orange (sometimes yellow-red) flowers with the crown shape of milkweeds.",
+    "fruit": "Narrow upright pods that split to release silky-haired seeds.",
+    "size": "1 to 2.5 feet.",
+    "habitat": "Sandy roadsides, pine savannas, prairies.",
+    "season": "Blooms May to August."
+   },
+   "funFact": "Monarch butterfly caterpillars eat milkweed leaves and become poisonous to birds.",
+   "toxic": {
+    "level": "poisonous",
+    "note": "Contains heart-affecting chemicals; poisonous if eaten in quantity."
+   },
+   "edible": null,
+   "medicinal": {
+    "summary": "Called 'pleurisy root', it was a traditional remedy for lung complaints.",
+    "hazards": "Poisonous in larger amounts; affects the heart.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Baccharis halimifolia": {
+   "id": "baccharis-halimifolia",
+   "sci": "Baccharis halimifolia",
+   "common": "Eastern baccharis",
+   "otherNames": [
+    "Groundsel tree",
+    "Sea myrtle"
+   ],
+   "family": "Aster family (Asteraceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "In fall, the shrub turns snowy white with silky seed fluff.",
+   "desc": {
+    "leaves": "Gray-green, thick, wedge-shaped with a few coarse teeth near the tip.",
+    "flowers": "Tiny flower heads; female plants become covered in white silky plumes in fall.",
+    "size": "5 to 12 feet.",
+    "habitat": "Marsh edges, ditches, old fields, roadsides.",
+    "season": "White and fluffy October to November."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Poisonous to livestock if eaten."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Bidens alba": {
+   "id": "bidens-alba",
+   "sci": "Bidens alba",
+   "common": "Spanish needles",
+   "otherNames": [
+    "Beggarticks",
+    "Shepherd's needle"
+   ],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Small daisies with 5 to 8 white petals and a yellow center, and black needle-like seeds that stick to your socks.",
+   "desc": {
+    "leaves": "Paired, toothed, often divided into 3 to 5 leaflets.",
+    "flowers": "Small daisies with a few broad white petals around a yellow button.",
+    "fruit": "Bundles of black, needle-shaped seeds with 2 barbed prongs that cling to clothes and fur.",
+    "size": "1 to 4 feet.",
+    "habitat": "Vacant lots, roadsides, gardens, mostly south Louisiana.",
+    "season": "Blooms nearly all year near the coast."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Young leaves and flower heads are eaten cooked in many tropical countries.",
+    "caution": "Avoid sprayed areas.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Bignonia capreolata": {
+   "id": "bignonia-capreolata",
+   "sci": "Bignonia capreolata",
+   "common": "Crossvine",
+   "otherNames": [],
+   "family": "Trumpet-creeper family (Bignoniaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A high-climbing vine with leaves of just 2 leaflets and orange-red trumpets that are yellow inside.",
+   "desc": {
+    "leaves": "Pairs of 2 smooth leaflets with a branched tendril between them. Mostly evergreen.",
+    "flowers": "Trumpet-shaped, red-orange outside and yellow inside, mocha-scented.",
+    "fruit": "Long flat pods.",
+    "size": "Climbs 50 feet into trees.",
+    "habitat": "Rich woods and bottomlands.",
+    "season": "Blooms March to May."
+   },
+   "funFact": "Cut a stem and you will see a cross shape inside, which gives it its name.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Callicarpa americana": {
+   "id": "callicarpa-americana",
+   "sci": "Callicarpa americana",
+   "common": "American beautyberry",
+   "otherNames": [
+    "French mulberry"
+   ],
+   "family": "Mint family (Lamiaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Tight balls of shocking-purple berries ringing the stems in fall.",
+   "desc": {
+    "leaves": "Large, soft, oval, toothed, in pairs.",
+    "flowers": "Small pink-lavender clusters where leaves meet the stem.",
+    "fruit": "Bright magenta-purple berries packed in rings around the stem.",
+    "size": "3 to 6 feet, arching.",
+    "habitat": "Woods edges, pine woods, yards.",
+    "season": "Berries August to November."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The berries are edible but bland; people make jelly from them.",
+    "caution": "Large amounts may upset the stomach.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Crushed leaves were rubbed on skin to keep bugs away. USDA scientists found a natural compound in the leaves that repels mosquitoes.",
+    "hazards": "Test on a small patch of skin first; some people react.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Campsis radicans": {
+   "id": "campsis-radicans",
+   "sci": "Campsis radicans",
+   "common": "Trumpet creeper",
+   "otherNames": [
+    "Trumpet vine",
+    "Cow-itch"
+   ],
+   "family": "Trumpet-creeper family (Bignoniaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Big orange-red trumpet flowers on a vine with toothed compound leaves.",
+   "desc": {
+    "leaves": "7 to 11 toothed leaflets, set in pairs across from each other.",
+    "flowers": "Orange-red trumpets, about 3 inches long, in clusters. Hummingbirds visit them.",
+    "fruit": "Long, cigar-shaped pods full of papery winged seeds.",
+    "size": "Climbs 30 to 40 feet on trees, poles and fences.",
+    "habitat": "Fence rows, utility poles, woods edges.",
+    "season": "Blooms May to September."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "skin-irritant",
+    "note": "Leaves and flowers can cause skin redness and itching for some people, giving it the name 'cow-itch'."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Crossvine",
+     "sci": "Bignonia capreolata",
+     "dangerous": false,
+     "tell": "Crossvine leaves have only 2 leaflets plus a tendril, and its trumpets are red outside and yellow inside."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Carya illinoinensis": {
+   "id": "carya-illinoinensis",
+   "sci": "Carya illinoinensis",
+   "common": "Pecan",
+   "otherNames": [],
+   "family": "Walnut family (Juglandaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Long leaves made of 9 to 17 curved leaflets, and pecans in green husks.",
+   "desc": {
+    "leaves": "12 to 20 inches long, made of 9 to 17 narrow, toothed, slightly curved leaflets.",
+    "bark": "Light gray-brown with narrow, flaky ridges.",
+    "flowers": "Long hanging catkins in spring.",
+    "fruit": "Pecans inside a green husk with 4 ridges. Husks split open in fall.",
+    "size": "70 to 100 feet tall.",
+    "habitat": "Yards, orchards, river bottoms.",
+    "season": "Nuts drop October to December."
+   },
+   "funFact": "The word 'pecan' comes from an Algonquian word for a nut that needs a stone to crack.",
+   "toxic": null,
+   "edible": {
+    "summary": "The nuts are delicious raw or roasted.",
+    "caution": "Throw away any moldy or shriveled nuts.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Celtis laevigata": {
+   "id": "celtis-laevigata",
+   "sci": "Celtis laevigata",
+   "common": "Sugarberry",
+   "otherNames": [
+    "Sugar hackberry",
+    "Hackberry"
+   ],
+   "family": "Hemp family (Cannabaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Smooth gray bark covered in corky warts, and leaves with a lopsided base.",
+   "desc": {
+    "leaves": "2 to 4 inches, narrow with a long pointed tip; the base is lopsided (one side lower than the other). Edges mostly smooth.",
+    "bark": "Smooth pale gray with odd corky bumps and warts.",
+    "fruit": "Small round berries, orange-red to purple, with a thin sweet skin around a big seed.",
+    "size": "50 to 70 feet tall.",
+    "habitat": "Yards, fence rows, bottomland woods. Very common in towns.",
+    "season": "Berries ripen in fall and stay into winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The thin, sweet flesh of the berries is edible, and birds love them. Native peoples ground the whole berry, seed and all.",
+    "caution": "The seed is hard. Be sure of your identification.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Cephalanthus occidentalis": {
+   "id": "cephalanthus-occidentalis",
+   "sci": "Cephalanthus occidentalis",
+   "common": "Buttonbush",
+   "otherNames": [],
+   "family": "Coffee family (Rubiaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "White ball-shaped flower heads like pincushions, on shrubs standing in water.",
+   "desc": {
+    "leaves": "Glossy, oval with a pointed tip, in pairs or groups of 3.",
+    "flowers": "Round white balls about 1 inch across, bristling with tiny tube flowers.",
+    "fruit": "Hard brown balls that stay through winter.",
+    "size": "5 to 12 feet.",
+    "habitat": "Swamp edges, ponds, ditches.",
+    "season": "Blooms June to August. Bees and butterflies love it."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Leaves are poisonous to livestock and people."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cercis canadensis": {
+   "id": "cercis-canadensis",
+   "sci": "Cercis canadensis",
+   "common": "Eastern redbud",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Heart-shaped leaves, and bright pink-purple flowers right on the bare branches in late winter.",
+   "desc": {
+    "leaves": "Heart-shaped with smooth edges, 3 to 5 inches.",
+    "bark": "Smooth and dark on young trees, scaly on older ones.",
+    "flowers": "Small pea-like magenta-pink flowers crowded along bare branches and even the trunk.",
+    "fruit": "Flat brown pea pods, 2 to 4 inches long.",
+    "size": "15 to 30 feet.",
+    "habitat": "Woods edges, yards, roadsides.",
+    "season": "Blooms February to March, before leaves."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The flowers are edible raw and add color to salads. Young pods can be cooked.",
+    "caution": "Eat only small amounts the first time to make sure they agree with you.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Chamaecrista fasciculata": {
+   "id": "chamaecrista-fasciculata",
+   "sci": "Chamaecrista fasciculata",
+   "common": "Partridge pea",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Feathery leaves that fold when touched, and showy yellow flowers with a red center.",
+   "desc": {
+    "leaves": "Many small paired leaflets that slowly fold when brushed.",
+    "flowers": "1 inch bright yellow flowers, 5 petals, often red at the base, with red-purple anthers.",
+    "fruit": "Slim, flat pods that twist open.",
+    "size": "1 to 3 feet.",
+    "habitat": "Sandy roadsides, fields, burned pine woods.",
+    "season": "Blooms July to October."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cicuta maculata": {
+   "id": "cicuta-maculata",
+   "sci": "Cicuta maculata",
+   "common": "Spotted water hemlock",
+   "otherNames": [
+    "Water hemlock"
+   ],
+   "family": "Carrot family (Apiaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 4,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A tall wetland plant with smooth, purple-streaked hollow stems and loose white umbrella flower clusters.",
+   "desc": {
+    "leaves": "Divided 2 to 3 times into narrow, toothed leaflets. The leaf veins run to the notches between the teeth, not to the tips.",
+    "flowers": "Loose, rounded white umbrella clusters.",
+    "size": "3 to 7 feet.",
+    "habitat": "Ditches, marsh edges, wet meadows, stream banks.",
+    "season": "Blooms May to August."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "deadly",
+    "note": "One of the most poisonous plants in North America. A small bite of root can kill. Do not touch with bare hands if you can avoid it, and wash afterward. If anyone eats any part, call 911 or Poison Control right away."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Queen Anne's lace",
+     "sci": "Daucus carota",
+     "dangerous": false,
+     "tell": "Queen Anne's lace has hairy stems, flat lacy flower tops, and smells like carrot."
+    },
+    {
+     "name": "Elderberry",
+     "sci": "Sambucus canadensis",
+     "dangerous": false,
+     "tell": "Elderberry is a woody shrub with paired compound leaves."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cinnamomum camphora": {
+   "id": "cinnamomum-camphora",
+   "sci": "Cinnamomum camphora",
+   "common": "Camphor tree",
+   "otherNames": [],
+   "family": "Laurel family (Lauraceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "non-native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Glossy evergreen leaves that smell like camphor (vapor rub) when you crush them.",
+   "desc": {
+    "leaves": "Shiny, oval with a pointed tip, 2 to 4 inches, with 3 main veins. Strong camphor smell when crushed.",
+    "bark": "Gray-brown with long vertical cracks.",
+    "flowers": "Tiny cream flowers in spring.",
+    "fruit": "Small, round, shiny black berries.",
+    "size": "40 to 60 feet, broad and dense.",
+    "habitat": "Planted in yards in south Louisiana and spreading into nearby woods.",
+    "season": "Green all year."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Camphor oil is poisonous if swallowed, especially for children."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cirsium horridulum": {
+   "id": "cirsium-horridulum",
+   "sci": "Cirsium horridulum",
+   "common": "Yellow thistle",
+   "otherNames": [
+    "Bristle thistle"
+   ],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A very spiny thistle with big pale yellow (sometimes purple) flower heads wrapped in spiny bracts.",
+   "desc": {
+    "leaves": "Long, deeply lobed, covered with long sharp spines.",
+    "flowers": "Large heads, 2 to 3 inches, pale yellow, cream, or purple, cupped by spiny leaves.",
+    "size": "1 to 5 feet.",
+    "habitat": "Pastures, roadsides, coastal prairies.",
+    "season": "Blooms March to June."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The peeled stem and young root are edible.",
+    "caution": "Handle with thick gloves; the spines are sharp.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Citrus trifoliata": {
+   "id": "citrus-trifoliata",
+   "sci": "Citrus trifoliata",
+   "common": "Trifoliate orange",
+   "otherNames": [
+    "Hardy orange"
+   ],
+   "family": "Citrus family (Rutaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "non-native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "Green zig-zag stems armed with long stiff thorns, leaves of 3 leaflets, and fuzzy little oranges.",
+   "desc": {
+    "leaves": "3 leaflets on a winged stem; dropped in winter.",
+    "bark": "Stems stay green with big, sharp, stiff thorns.",
+    "flowers": "White five-petaled flowers before the leaves in spring.",
+    "fruit": "Golf-ball-sized fuzzy yellow oranges, very sour and seedy.",
+    "size": "8 to 20 feet, dense and thorny.",
+    "habitat": "Fence rows, woods edges, old home sites.",
+    "season": "Fruit ripens in fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The fruit is very sour and bitter but used for marmalade.",
+    "caution": "Large amounts can upset the stomach.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Colocasia esculenta": {
+   "id": "colocasia-esculenta",
+   "sci": "Colocasia esculenta",
+   "common": "Wild taro",
+   "otherNames": [
+    "Elephant ear"
+   ],
+   "family": "Arum family (Araceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "Giant heart-shaped 'elephant ear' leaves held point-down, with the stem joined near the middle of the leaf.",
+   "desc": {
+    "leaves": "Huge (1 to 3 feet), heart- or arrow-shaped, velvety and water-repellent, with the stalk attached inside the leaf near the notch.",
+    "flowers": "Rare; a pale yellow spathe like a calla lily.",
+    "size": "3 to 6 feet.",
+    "habitat": "Bayou banks, ditches, swamp edges throughout south Louisiana.",
+    "season": "Dies back with hard frost."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "All parts contain needle-like crystals that burn the mouth and throat if eaten raw."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Coreopsis lanceolata": {
+   "id": "coreopsis-lanceolata",
+   "sci": "Coreopsis lanceolata",
+   "common": "Lanceleaf coreopsis",
+   "otherNames": [
+    "Tickseed"
+   ],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Bright yellow daisies with notched petal tips, on long bare stems, in big roadside patches.",
+   "desc": {
+    "leaves": "Long and narrow, mostly near the base of the plant.",
+    "flowers": "All-yellow flowers 1.5 to 2.5 inches across; each of the 8 petals has 4 to 5 little teeth at the tip.",
+    "fruit": "Small flat seeds shaped like ticks (hence 'tickseed').",
+    "size": "1 to 2 feet.",
+    "habitat": "Roadsides, sandy fields.",
+    "season": "Blooms April to June."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cornus florida": {
+   "id": "cornus-florida",
+   "sci": "Cornus florida",
+   "common": "Flowering dogwood",
+   "otherNames": [],
+   "family": "Dogwood family (Cornaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "In spring, 4 big white 'petals' with notched tips; leaf veins curve toward the tip.",
+   "desc": {
+    "leaves": "Oval, 3 to 5 inches, in pairs. The side veins curve up along the edge toward the tip. Red in fall.",
+    "bark": "Gray, broken into small square blocks like alligator skin.",
+    "flowers": "What look like 4 white petals are really leaf-like bracts with a notch at the tip, around a button of tiny green flowers.",
+    "fruit": "Clusters of shiny red berries in fall.",
+    "size": "15 to 30 feet.",
+    "habitat": "Under taller trees in upland woods, and in yards.",
+    "season": "Blooms March to April."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cynodon dactylon": {
+   "id": "cynodon-dactylon",
+   "sci": "Cynodon dactylon",
+   "common": "Bermuda grass",
+   "otherNames": [],
+   "family": "Grass family (Poaceae)",
+   "group": "grass",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "A fine-bladed lawn grass whose seed heads are 3 to 7 thin fingers spreading from one point.",
+   "desc": {
+    "leaves": "Short, narrow, gray-green blades on creeping runners.",
+    "flowers": "3 to 7 thin spikes spreading from the tip like fingers.",
+    "size": "4 to 16 inches.",
+    "habitat": "Lawns, pastures, roadsides, gardens.",
+    "season": "Green in summer, tan in winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Cyperus rotundus": {
+   "id": "cyperus-rotundus",
+   "sci": "Cyperus rotundus",
+   "common": "Purple nutsedge",
+   "otherNames": [
+    "Nutgrass"
+   ],
+   "family": "Sedge family (Cyperaceae)",
+   "group": "grass",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "A shiny grass-like weed with a triangle-shaped stem and reddish-purple spiky flower clusters.",
+   "desc": {
+    "leaves": "Glossy, dark green, grass-like, in 3 ranks. Roll the stem between your fingers: it is triangular ('sedges have edges').",
+    "flowers": "Loose clusters of reddish-purple flat spikelets on top of the stem.",
+    "size": "4 to 16 inches; underground tubers ('nuts') chained together.",
+    "habitat": "Gardens, lawns, flower beds.",
+    "season": "Spring through fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Daucus carota": {
+   "id": "daucus-carota",
+   "sci": "Daucus carota",
+   "common": "Queen Anne's lace",
+   "otherNames": [
+    "Wild carrot"
+   ],
+   "family": "Carrot family (Apiaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Flat lacy white flower clusters, often with one dark purple dot in the center, on hairy stems.",
+   "desc": {
+    "leaves": "Finely divided, fern-like, like carrot tops. Smell like carrot when crushed.",
+    "flowers": "Flat-topped lacy white umbrellas, 3 to 5 inches wide, often with a single tiny dark purple flower in the middle. Curl into a 'bird's nest' as they age.",
+    "size": "1 to 4 feet.",
+    "habitat": "Roadsides, fields, vacant lots.",
+    "season": "Blooms May to August."
+   },
+   "funFact": "The garden carrot was bred from this wild plant. Its thin white root smells like carrot.",
+   "toxic": null,
+   "edible": {
+    "summary": "The young root is edible and tastes like carrot.",
+    "caution": "Experts only. It is too easy to confuse with deadly hemlocks. Remember: 'The Queen has hairy legs': wild carrot stems are hairy.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Spotted water hemlock",
+     "sci": "Cicuta maculata",
+     "dangerous": true,
+     "tell": "Water hemlock stems are smooth and hairless, often purple-streaked, and hollow; it grows in wet places. One of the most poisonous plants in North America."
+    },
+    {
+     "name": "Poison hemlock",
+     "sci": "Conium maculatum",
+     "dangerous": true,
+     "tell": "Poison hemlock has smooth, hairless stems with purple blotches, grows much taller (to 8 feet), and smells musty. Deadly."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Dioscorea bulbifera": {
+   "id": "dioscorea-bulbifera",
+   "sci": "Dioscorea bulbifera",
+   "common": "Air potato",
+   "otherNames": [],
+   "family": "Yam family (Dioscoreaceae)",
+   "group": "vine",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "A twining vine with big heart-shaped leaves and warty potato-like bulbs hanging from the stems.",
+   "desc": {
+    "leaves": "Large, heart-shaped, glossy, with veins curving from the base to the tip. Alternate on the stem.",
+    "fruit": "Gray-brown, potato-like aerial bulbs (bulbils) that drop and sprout new vines.",
+    "size": "Climbs 60 feet or more.",
+    "habitat": "Woods edges and disturbed areas in south Louisiana.",
+    "season": "Dies back in winter; bulbils sprout in spring."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "The wild bulbils are bitter and poisonous raw."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Diospyros virginiana": {
+   "id": "diospyros-virginiana",
+   "sci": "Diospyros virginiana",
+   "common": "American persimmon",
+   "otherNames": [
+    "Persimmon"
+   ],
+   "family": "Ebony family (Ebenaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Bark broken into thick, dark square blocks, and orange plum-sized fruit in fall.",
+   "desc": {
+    "leaves": "Oval, 3 to 6 inches, smooth edges, dark shiny green.",
+    "bark": "Nearly black, broken into small thick square blocks like alligator skin.",
+    "flowers": "Small, bell-shaped, cream-colored.",
+    "fruit": "Round orange fruits, 1 to 2 inches, soft and wrinkly when ripe.",
+    "size": "20 to 50 feet.",
+    "habitat": "Old fields, fence rows, woods edges.",
+    "season": "Fruit ripens September to November."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Fully ripe persimmons are sweet and taste a bit like dates. They are used in puddings and bread.",
+    "caution": "Unripe fruit is very astringent (makes your mouth pucker). Wait until the fruit is soft and mushy.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Erigeron philadelphicus": {
+   "id": "erigeron-philadelphicus",
+   "sci": "Erigeron philadelphicus",
+   "common": "Philadelphia fleabane",
+   "otherNames": [],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Small daisies with a fringe of more than 100 hair-thin white or pink petals, and leaves that hug the stem.",
+   "desc": {
+    "leaves": "Soft, hairy; upper leaves clasp the stem with ear-like lobes.",
+    "flowers": "Half-inch to 1 inch daisies with very many thread-thin white to pink petals around a yellow center. Buds nod.",
+    "size": "1 to 2.5 feet.",
+    "habitat": "Lawns, roadsides, fields.",
+    "season": "Blooms March to June."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Eriobotrya japonica": {
+   "id": "eriobotrya-japonica",
+   "sci": "Eriobotrya japonica",
+   "common": "Loquat",
+   "otherNames": [
+    "Japanese plum"
+   ],
+   "family": "Rose family (Rosaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "non-native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Long, stiff, deeply veined evergreen leaves with fuzzy undersides, and orange fruit in early spring.",
+   "desc": {
+    "leaves": "Large (6 to 12 inches), stiff, wrinkly with deep parallel veins, toothed, rusty-fuzzy underneath.",
+    "flowers": "Fuzzy clusters of small, fragrant white flowers in late fall and winter.",
+    "fruit": "Small yellow-orange oval fruits in clusters, ripe in early spring.",
+    "size": "15 to 25 feet, rounded.",
+    "habitat": "Yards and lots in south Louisiana; sometimes escapes into woods.",
+    "season": "Flowers in winter; fruit March to April."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The ripe fruit is sweet and tangy, eaten fresh or in jam.",
+    "caution": "The large seeds contain cyanide-forming compounds. Do not eat them.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Erythrina herbacea": {
+   "id": "erythrina-herbacea",
+   "sci": "Erythrina herbacea",
+   "common": "Coral bean",
+   "otherNames": [
+    "Cherokee bean",
+    "Mamou"
+   ],
+   "family": "Pea family (Fabaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Tall spikes of slim scarlet tube flowers, then black pods holding bright red beans.",
+   "desc": {
+    "leaves": "3 leaflets shaped like arrowheads, on prickly stems.",
+    "flowers": "Spikes of long, narrow, bright red tubular flowers loved by hummingbirds.",
+    "fruit": "Dark pods that split open to show shiny scarlet seeds.",
+    "size": "2 to 6 feet in Louisiana.",
+    "habitat": "Sandy woods, cheniers, woods edges in south Louisiana.",
+    "season": "Blooms April to June."
+   },
+   "funFact": "In Cajun folk medicine it is called 'mamou', and the town of Mamou is named for it.",
+   "toxic": {
+    "level": "poisonous",
+    "note": "The red seeds are highly poisonous. Never eat them, and keep them away from children."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Eupatorium capillifolium": {
+   "id": "eupatorium-capillifolium",
+   "sci": "Eupatorium capillifolium",
+   "common": "Dog fennel",
+   "otherNames": [],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Tall feathery plants with thread-thin leaves that smell strong when crushed.",
+   "desc": {
+    "leaves": "Divided into very thin, thread-like segments, giving the plant a soft, feathery look.",
+    "flowers": "Huge plumes of tiny greenish-white flower heads in fall.",
+    "size": "3 to 8 feet.",
+    "habitat": "Pastures, roadsides, vacant lots, clearcuts.",
+    "season": "Blooms September to November."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Can be poisonous to livestock in large amounts."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Fraxinus pennsylvanica": {
+   "id": "fraxinus-pennsylvanica",
+   "sci": "Fraxinus pennsylvanica",
+   "common": "Green ash",
+   "otherNames": [],
+   "family": "Olive family (Oleaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 4,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Leaves of 5 to 9 leaflets in pairs across from each other, and bark with a tight diamond pattern.",
+   "desc": {
+    "leaves": "Compound leaves of 5 to 9 leaflets, set in pairs across from each other on the twig.",
+    "bark": "Gray with crisscrossing ridges forming diamond shapes.",
+    "fruit": "Single winged seeds like a canoe paddle, hanging in bunches.",
+    "size": "50 to 70 feet.",
+    "habitat": "Bottomland woods, stream banks, yards.",
+    "season": "Leaves drop early in fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Box elder",
+     "sci": "Acer negundo",
+     "dangerous": false,
+     "tell": "Box elder usually has only 3 to 5 coarsely toothed leaflets and green twigs; its seeds come in pairs."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Gaillardia pulchella": {
+   "id": "gaillardia-pulchella",
+   "sci": "Gaillardia pulchella",
+   "common": "Indian blanket",
+   "otherNames": [
+    "Firewheel"
+   ],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Red daisies with yellow tips on each petal, around a reddish-brown center.",
+   "desc": {
+    "leaves": "Soft, hairy, narrow, sometimes with a few lobes.",
+    "flowers": "2 inch flowers; each 3-toothed petal is red at the base and yellow at the tip.",
+    "size": "1 to 2 feet.",
+    "habitat": "Sandy roadsides, beaches, fields.",
+    "season": "Blooms May to frost."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Galium aparine": {
+   "id": "galium-aparine",
+   "sci": "Galium aparine",
+   "common": "Cleavers",
+   "otherNames": [
+    "Bedstraw",
+    "Sticky willy"
+   ],
+   "family": "Coffee family (Rubiaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "A sprawling plant with rings of 6 to 8 narrow leaves, so clingy it sticks to your clothes.",
+   "desc": {
+    "leaves": "Narrow leaves in whorls (rings) of 6 to 8 around a square stem. Covered in tiny hooked bristles.",
+    "flowers": "Tiny white 4-petaled flowers.",
+    "fruit": "Small round burs in pairs that stick to fur and socks.",
+    "size": "Sprawls 1 to 4 feet over other plants.",
+    "habitat": "Woods edges, gardens, fence rows.",
+    "season": "Winter and spring."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Very young shoots can be cooked as greens.",
+    "caution": "The hooked hairs can irritate skin for some people.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Used traditionally in teas as a 'spring tonic' and on skin as a poultice.",
+    "hazards": "Not well studied. Can irritate skin.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Gelsemium sempervirens": {
+   "id": "gelsemium-sempervirens",
+   "sci": "Gelsemium sempervirens",
+   "common": "Carolina jessamine",
+   "otherNames": [
+    "Yellow jessamine"
+   ],
+   "family": "Jessamine family (Gelsemiaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Bright yellow, sweet-smelling trumpet flowers on a thin evergreen vine in late winter.",
+   "desc": {
+    "leaves": "Narrow, pointed, shiny, smooth-edged, in pairs. Evergreen.",
+    "flowers": "Bright yellow, funnel-shaped, about 1.5 inches, fragrant.",
+    "fruit": "Small flat oval capsules.",
+    "size": "Climbs 10 to 20 feet on fences and shrubs.",
+    "habitat": "Pine woods, fence rows, yards.",
+    "season": "Blooms January to April."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "deadly",
+    "note": "Every part is highly poisonous, including the nectar. Children have been poisoned by sucking the flowers like honeysuckle."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Japanese honeysuckle",
+     "sci": "Lonicera japonica",
+     "dangerous": false,
+     "tell": "Honeysuckle flowers are white and yellow with long threads sticking out and come in pairs. Never suck nectar from any yellow vine flower unless you are sure it is honeysuckle."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Geranium carolinianum": {
+   "id": "geranium-carolinianum",
+   "sci": "Geranium carolinianum",
+   "common": "Carolina geranium",
+   "otherNames": [
+    "Carolina cranesbill"
+   ],
+   "family": "Geranium family (Geraniaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Deeply cut, hand-shaped leaves, tiny pale pink flowers, and seed pods shaped like a crane's beak.",
+   "desc": {
+    "leaves": "Round in outline but cut deeply into 5 to 7 narrow fingers that are cut again. Hairy.",
+    "flowers": "Small, pale pink to white, 5 notched petals.",
+    "fruit": "Long pointed beaks that curl up and fling seeds.",
+    "size": "4 to 16 inches.",
+    "habitat": "Lawns, fields, roadsides.",
+    "season": "Blooms March to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Gleditsia triacanthos": {
+   "id": "gleditsia-triacanthos",
+   "sci": "Gleditsia triacanthos",
+   "common": "Honey locust",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Huge branched thorns on the trunk, and long twisted brown pods.",
+   "desc": {
+    "leaves": "Feathery, made of many small leaflets, sometimes divided twice.",
+    "bark": "Dark with large, branching, very sharp thorns (wild trees; planted ones are often thornless).",
+    "fruit": "Long (8 to 16 inches), flat, twisted, reddish-brown pods.",
+    "size": "40 to 70 feet.",
+    "habitat": "Bottomlands, pastures, fence rows.",
+    "season": "Pods drop in fall and winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The sticky pulp inside young pods is sweet and was eaten by Native peoples.",
+    "caution": "Do not eat the seeds. Be very sure it is not black locust or Kentucky coffeetree, whose pods and seeds are poisonous.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Black locust",
+     "sci": "Robinia pseudoacacia",
+     "dangerous": true,
+     "tell": "Black locust has short paired thorns at the leaf base (not big branched trunk thorns), oval leaflets, and short thin pods. Its seeds and bark are poisonous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Hibiscus moscheutos": {
+   "id": "hibiscus-moscheutos",
+   "sci": "Hibiscus moscheutos",
+   "common": "Swamp rose mallow",
+   "otherNames": [
+    "Wild hibiscus"
+   ],
+   "family": "Mallow family (Malvaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Huge hibiscus flowers, white or pink with a dark red eye, in marshes and ditches.",
+   "desc": {
+    "leaves": "Large, oval to slightly 3-lobed, toothed, pale and fuzzy underneath.",
+    "flowers": "Dinner-plate size (4 to 8 inches), 5 petals, white or pink, usually with a deep red center.",
+    "fruit": "Round brown capsules full of seeds.",
+    "size": "3 to 7 feet.",
+    "habitat": "Marshes, ditches, bayou banks.",
+    "season": "Blooms June to September."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Hydrocotyle umbellata": {
+   "id": "hydrocotyle-umbellata",
+   "sci": "Hydrocotyle umbellata",
+   "common": "Manyflower marshpennywort",
+   "otherNames": [
+    "Dollarweed",
+    "Water pennywort"
+   ],
+   "family": "Pennywort family (Araliaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Shiny round leaves like little green coins, with the stem attached in the middle.",
+   "desc": {
+    "leaves": "Round, 1 to 2 inches, scalloped edges, with the stem attached at the center like an umbrella.",
+    "flowers": "Small round clusters of tiny white flowers on stalks.",
+    "size": "Under 6 inches tall, spreading by runners.",
+    "habitat": "Wet lawns, ditches, pond edges.",
+    "season": "Most of the year."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Ilex opaca": {
+   "id": "ilex-opaca",
+   "sci": "Ilex opaca",
+   "common": "American holly",
+   "otherNames": [],
+   "family": "Holly family (Aquifoliaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Stiff evergreen leaves with sharp spines on the edges, and red berries in winter.",
+   "desc": {
+    "leaves": "Thick, dull green, 2 to 4 inches, with sharp spiny points along the edges.",
+    "bark": "Smooth and light gray, often with warty bumps.",
+    "fruit": "Bright red berries on female trees in fall and winter.",
+    "size": "15 to 40 feet, pyramid-shaped.",
+    "habitat": "Woods and yards.",
+    "season": "Green all year; berries in winter."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "The berries can cause vomiting and diarrhea, especially in children."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Ilex vomitoria": {
+   "id": "ilex-vomitoria",
+   "sci": "Ilex vomitoria",
+   "common": "Yaupon holly",
+   "otherNames": [
+    "Yaupon"
+   ],
+   "family": "Holly family (Aquifoliaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Small, oval, glossy evergreen leaves with tiny round teeth, and shiny red berries.",
+   "desc": {
+    "leaves": "Small (half an inch to 1.5 inches), oval, thick and shiny, with small rounded teeth.",
+    "bark": "Smooth, pale gray, often with white patches.",
+    "fruit": "Small, shiny, bright red berries on female plants.",
+    "size": "10 to 20 feet, shrubby.",
+    "habitat": "Woods, fence rows, cheniers and hedges.",
+    "season": "Green all year; berries in fall and winter."
+   },
+   "funFact": "It is the only plant native to North America with caffeine. Native peoples brewed a strong 'black drink' from it.",
+   "toxic": {
+    "level": "poisonous",
+    "note": "The berries cause vomiting and diarrhea. Do not eat them."
+   },
+   "edible": {
+    "summary": "The dried, roasted leaves make a caffeinated tea that is sold commercially.",
+    "caution": "Only the leaves are used. The berries are not edible.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Imperata cylindrica": {
+   "id": "imperata-cylindrica",
+   "sci": "Imperata cylindrica",
+   "common": "Cogongrass",
+   "otherNames": [],
+   "family": "Grass family (Poaceae)",
+   "group": "grass",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Dense, yellow-green patches with an off-center white midrib, and fluffy white seed plumes in spring.",
+   "desc": {
+    "leaves": "Upright, 1 to 3 feet, with a whitish midrib set off-center and saw-tooth edges.",
+    "flowers": "Fluffy, silvery-white cylinder plumes in early spring.",
+    "size": "1 to 4 feet, in thick circular patches.",
+    "habitat": "Roadsides, pine plantations, rights of way. Spreading in central and southeast Louisiana.",
+    "season": "Plumes March to May."
+   },
+   "funFact": "One of the world's worst weeds. Report new patches to the LSU AgCenter or the Louisiana Department of Agriculture.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Iris fulva": {
+   "id": "iris-fulva",
+   "sci": "Iris fulva",
+   "common": "Copper iris",
+   "otherNames": [
+    "Red iris",
+    "Louisiana iris"
+   ],
+   "family": "Iris family (Iridaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "Drooping iris flowers in rusty copper-red, in swamps and wet ditches.",
+   "desc": {
+    "leaves": "Long, flat, sword-shaped, arching.",
+    "flowers": "Copper-red to rusty orange, 3 drooping petals and 3 drooping sepals, no beard.",
+    "fruit": "Green, 6-sided pods.",
+    "size": "2 to 3 feet.",
+    "habitat": "Swamps, bayou edges, wet ditches.",
+    "season": "Blooms April to May."
+   },
+   "funFact": "It is one of the 'Louisiana irises', a group found together only in south Louisiana and loved by gardeners worldwide.",
+   "toxic": {
+    "level": "poisonous",
+    "note": "Iris roots and leaves are poisonous if eaten."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Juniperus virginiana": {
+   "id": "juniperus-virginiana",
+   "sci": "Juniperus virginiana",
+   "common": "Eastern red cedar",
+   "otherNames": [],
+   "family": "Cypress family (Cupressaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "A dense, cone-shaped evergreen with scaly leaves and small blue 'berries'.",
+   "desc": {
+    "leaves": "Tiny, overlapping scales on young shoots; sharp little needles on new growth.",
+    "bark": "Reddish-brown, peeling in long thin strips.",
+    "fruit": "Small, blue, waxy berry-like cones on female trees.",
+    "size": "30 to 50 feet, narrow and pointed.",
+    "habitat": "Fence rows, old fields, cemeteries.",
+    "season": "Green all year; turns a bit bronze in winter."
+   },
+   "funFact": "Its fragrant wood is used for cedar chests and pencils.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Lagerstroemia indica": {
+   "id": "lagerstroemia-indica",
+   "sci": "Lagerstroemia indica",
+   "common": "Crape myrtle",
+   "otherNames": [
+    "Crepe myrtle"
+   ],
+   "family": "Loosestrife family (Lythraceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "non-native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower"
+   ],
+   "spotIt": "Smooth, muscular, peeling bark and big clusters of crinkled pink, red, purple or white flowers.",
+   "desc": {
+    "leaves": "Small, oval, smooth-edged, mostly in pairs.",
+    "bark": "Smooth and mottled tan, gray and cinnamon; peels in thin sheets.",
+    "flowers": "Large cone-shaped clusters of ruffled, crinkly flowers.",
+    "fruit": "Small round brown capsules that stay through winter.",
+    "size": "10 to 30 feet, usually with several trunks.",
+    "habitat": "Planted everywhere: yards, streets, parking lots. Rarely spreads on its own.",
+    "season": "Blooms all summer."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Lamium amplexicaule": {
+   "id": "lamium-amplexicaule",
+   "sci": "Lamium amplexicaule",
+   "common": "Henbit",
+   "otherNames": [],
+   "family": "Mint family (Lamiaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Square stems, scalloped round leaves that hug the stem, and little pink-purple tube flowers in late winter.",
+   "desc": {
+    "leaves": "Round with scalloped edges; the upper pairs wrap right around the square stem with no stalk.",
+    "flowers": "Small pink-purple tubes with a spotted lower lip, peeking out from the leaf pairs.",
+    "size": "4 to 16 inches.",
+    "habitat": "Lawns, gardens, fields. Turns fields purple in February.",
+    "season": "Blooms January to April."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Leaves, stems and flowers are edible raw or cooked, with a mild flavor.",
+    "caution": "Avoid sprayed lawns and fields.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Lantana camara": {
+   "id": "lantana-camara",
+   "sci": "Lantana camara",
+   "common": "Lantana",
+   "otherNames": [],
+   "family": "Verbena family (Verbenaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "non-native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Round clusters of small flowers in two or more colors (yellow, orange, pink, red), and rough leaves that smell strong.",
+   "desc": {
+    "leaves": "Rough, toothed, in pairs, with a strong smell when touched.",
+    "flowers": "Flat clusters of tiny tube flowers that change color as they age, often yellow in the center and orange or pink outside.",
+    "fruit": "Small clusters of green berries turning glossy black.",
+    "size": "2 to 6 feet.",
+    "habitat": "Gardens; escapes to roadsides and vacant lots in south Louisiana.",
+    "season": "Blooms spring through frost."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Green berries are poisonous to people; leaves are poisonous to livestock and pets."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Ligustrum lucidum": {
+   "id": "ligustrum-lucidum",
+   "sci": "Ligustrum lucidum",
+   "common": "Glossy privet",
+   "otherNames": [
+    "Tree privet"
+   ],
+   "family": "Olive family (Oleaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A small evergreen tree with big glossy paired leaves and huge sprays of creamy flowers, then blue-black berries.",
+   "desc": {
+    "leaves": "3 to 6 inches, thick, glossy, pointed, in pairs.",
+    "bark": "Smooth light gray with small bumps.",
+    "flowers": "Large cone-shaped sprays of tiny cream flowers with a heavy smell.",
+    "fruit": "Big clusters of blue-black berries in winter.",
+    "size": "15 to 35 feet.",
+    "habitat": "Yards, vacant lots, woods edges, especially in towns.",
+    "season": "Green all year. Flowers in early summer."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Berries can make people sick."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Ligustrum sinense": {
+   "id": "ligustrum-sinense",
+   "sci": "Ligustrum sinense",
+   "common": "Chinese privet",
+   "otherNames": [],
+   "family": "Olive family (Oleaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A thicket-forming shrub with small paired oval leaves, smelly white flower clusters, and blue-black berries.",
+   "desc": {
+    "leaves": "Small (1 to 2 inches), oval, in pairs. Fuzzy twigs. Partly evergreen.",
+    "bark": "Smooth gray-brown.",
+    "flowers": "Fluffy clusters of small white flowers with a strong, sour-sweet smell.",
+    "fruit": "Small dark blue-black berries in winter.",
+    "size": "5 to 20 feet, forming dense thickets.",
+    "habitat": "Bottomland woods, fence rows, stream banks. One of the worst invaders of Louisiana forests.",
+    "season": "Flowers April to May."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Berries and leaves can make people sick."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Glossy privet",
+     "sci": "Ligustrum lucidum",
+     "dangerous": false,
+     "tell": "Glossy privet grows into a tree with much bigger (3 to 6 inch) shiny leaves."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Liquidambar styraciflua": {
+   "id": "liquidambar-styraciflua",
+   "sci": "Liquidambar styraciflua",
+   "common": "Sweetgum",
+   "otherNames": [
+    "Sweet gum",
+    "Red gum"
+   ],
+   "family": "Sweetgum family (Altingiaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Star-shaped leaves with 5 to 7 points, and spiky round 'gumballs' on the ground.",
+   "desc": {
+    "leaves": "Shaped like a star with 5 to 7 pointed lobes and fine teeth. Fragrant when crushed. Turn red, purple, orange and yellow in fall.",
+    "bark": "Gray-brown with deep furrows. Young twigs often have corky wings.",
+    "flowers": "Small green balls in spring; you will rarely notice them.",
+    "fruit": "Hard, spiky brown balls about 1 inch across, hanging on long stems. They cover the ground in winter.",
+    "size": "60 to 100 feet tall.",
+    "habitat": "Woods, old fields, yards and roadsides. Very common.",
+    "season": "Leaves drop in fall; gumballs hang on through winter."
+   },
+   "funFact": "The sap hardens into a sweet-smelling resin that people once chewed like gum.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": {
+    "summary": "The resin has a long history of traditional use on skin sores and as a folk remedy.",
+    "hazards": "Not studied well for safety. Do not use without guidance from a health professional.",
+    "reviewed": false
+   },
+   "lookalikes": [
+    {
+     "name": "Red maple",
+     "sci": "Acer rubrum",
+     "dangerous": false,
+     "tell": "Maple leaves sit in pairs across from each other on the twig and have 3 to 5 lobes. Sweetgum leaves alternate and are more star-like."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Lobelia cardinalis": {
+   "id": "lobelia-cardinalis",
+   "sci": "Lobelia cardinalis",
+   "common": "Cardinal flower",
+   "otherNames": [],
+   "family": "Bellflower family (Campanulaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A tall spike of brilliant scarlet flowers by the water.",
+   "desc": {
+    "leaves": "Lance-shaped, toothed, alternating up the stem.",
+    "flowers": "Vivid red tube flowers with 3 lower lobes and 2 upper ones, along a tall spike. Hummingbirds pollinate them.",
+    "size": "2 to 4 feet.",
+    "habitat": "Stream banks, swamps, ditches.",
+    "season": "Blooms August to October."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "All parts are poisonous if eaten."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Lonicera japonica": {
+   "id": "lonicera-japonica",
+   "sci": "Lonicera japonica",
+   "common": "Japanese honeysuckle",
+   "otherNames": [],
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Paired white flowers that age to yellow, with long threads sticking out, and a sweet smell.",
+   "desc": {
+    "leaves": "Oval, in pairs, smooth or slightly hairy; young leaves may be lobed. Mostly evergreen.",
+    "flowers": "In pairs, white turning yellow, with a long tube and a split lip. Very sweet smell.",
+    "fruit": "Small shiny black berries.",
+    "size": "Climbs or sprawls 20 to 30 feet, smothering shrubs.",
+    "habitat": "Fence rows, woods edges, yards. Everywhere.",
+    "season": "Blooms April to June, a few later."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Kids have long sucked the sweet drop of nectar from the base of the flower.",
+    "caution": "Only the nectar. The berries are mildly poisonous. Be sure it is not Carolina jessamine, which is deadly.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Carolina jessamine",
+     "sci": "Gelsemium sempervirens",
+     "dangerous": true,
+     "tell": "Jessamine flowers are pure bright yellow funnels with no long threads, and they bloom in late winter. All parts are deadly."
+    },
+    {
+     "name": "Coral honeysuckle",
+     "sci": "Lonicera sempervirens",
+     "dangerous": false,
+     "tell": "Coral honeysuckle is a native with red trumpet flowers and paired leaves fused around the stem below the flowers."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Lonicera sempervirens": {
+   "id": "lonicera-sempervirens",
+   "sci": "Lonicera sempervirens",
+   "common": "Coral honeysuckle",
+   "otherNames": [],
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Clusters of slim red trumpet flowers, yellow inside, above a pair of leaves joined into one round disk.",
+   "desc": {
+    "leaves": "Oval, in pairs; the pair just below the flowers is fused into one disk around the stem.",
+    "flowers": "Red-coral tubes about 2 inches long, yellow inside, in clusters at the tips.",
+    "fruit": "Small red berries.",
+    "size": "Climbs 10 to 20 feet.",
+    "habitat": "Woods edges, fences, gardens.",
+    "season": "Blooms mostly March to June."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Lygodium japonicum": {
+   "id": "lygodium-japonicum",
+   "sci": "Lygodium japonicum",
+   "common": "Japanese climbing fern",
+   "otherNames": [],
+   "family": "Climbing fern family (Lygodiaceae)",
+   "group": "fern",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "A fern that climbs like a vine, with lacy, triangular leaflets on thin wiry stems.",
+   "desc": {
+    "leaves": "Lacy, divided, triangular leaflets on thin wiry stems that twine up shrubs and trees. Leaflets with spores have fringed edges.",
+    "size": "Climbs 30 to 90 feet, smothering plants.",
+    "habitat": "Pine woods, woods edges, ditches. Spreads on pine straw and equipment.",
+    "season": "Turns brown in winter but the dead mats stay."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Magnolia grandiflora": {
+   "id": "magnolia-grandiflora",
+   "sci": "Magnolia grandiflora",
+   "common": "Southern magnolia",
+   "otherNames": [
+    "Bull bay"
+   ],
+   "family": "Magnolia family (Magnoliaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Big, stiff, glossy evergreen leaves with rusty-brown fuzz underneath, and huge white flowers.",
+   "desc": {
+    "leaves": "Large (5 to 10 inches), thick, stiff and shiny dark green on top. The underside is often coated in rusty-brown fuzz.",
+    "bark": "Smooth and gray, becoming lightly scaly with age.",
+    "flowers": "Huge white bowl-shaped flowers, 8 to 12 inches across, with a strong lemony-sweet smell.",
+    "fruit": "A fuzzy, cone-like pod that splits open in fall to show bright red seeds.",
+    "size": "60 to 80 feet tall with a pyramid shape.",
+    "habitat": "Yards, parks, and rich woods.",
+    "season": "Green all year. Flowers late spring into summer."
+   },
+   "funFact": "Magnolias are an ancient group of flowering plants. They were around before bees, so their flowers are pollinated mostly by beetles.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Magnolia virginiana": {
+   "id": "magnolia-virginiana",
+   "sci": "Magnolia virginiana",
+   "common": "Sweetbay magnolia",
+   "otherNames": [
+    "Sweetbay"
+   ],
+   "family": "Magnolia family (Magnoliaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Leaves that are green on top and silvery-white underneath, flashing in the wind.",
+   "desc": {
+    "leaves": "3 to 6 inches, smooth edges, bright green on top and chalky white-silver underneath.",
+    "bark": "Smooth, light gray.",
+    "flowers": "Creamy white cup-shaped flowers, 2 to 3 inches, lemon-scented.",
+    "fruit": "Small cone-like pod with red seeds.",
+    "size": "20 to 50 feet, often several trunks.",
+    "habitat": "Wet woods, bayheads, pine savanna edges.",
+    "season": "Mostly evergreen in south Louisiana. Flowers late spring."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Malvaviscus arboreus": {
+   "id": "malvaviscus-arboreus",
+   "sci": "Malvaviscus arboreus",
+   "common": "Turk's cap",
+   "otherNames": [
+    "Wax mallow"
+   ],
+   "family": "Mallow family (Malvaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Red hibiscus-like flowers that never fully open, swirled like a little turban.",
+   "desc": {
+    "leaves": "Soft, broad, heart-shaped to 3-lobed, toothed.",
+    "flowers": "Bright red, about 1.5 inches, petals wrapped in a swirl with the stamens poking out.",
+    "fruit": "Small, flattened red berries that taste a bit like apple.",
+    "size": "2 to 5 feet.",
+    "habitat": "Shady woods edges, cheniers, gardens.",
+    "season": "Blooms summer to frost."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Flowers and the small red fruits are edible raw or cooked.",
+    "caution": "Be sure of your ID.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Melia azedarach": {
+   "id": "melia-azedarach",
+   "sci": "Melia azedarach",
+   "common": "Chinaberry",
+   "otherNames": [],
+   "family": "Mahogany family (Meliaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Lacy, doubly-divided leaves, lilac flowers that smell sweet, and yellow marble-like berries in winter.",
+   "desc": {
+    "leaves": "Big (1 to 2 feet), divided twice into many small toothed leaflets. Smell bad when crushed.",
+    "bark": "Brown with shallow furrows.",
+    "flowers": "Loose clusters of small purple-lilac star flowers in spring, very fragrant.",
+    "fruit": "Round yellow berries about half an inch, hanging in bunches through winter.",
+    "size": "20 to 40 feet with an umbrella-like crown.",
+    "habitat": "Old home sites, fence rows, field edges, woods edges.",
+    "season": "Flowers April; berries hang on after leaves drop."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "The berries are poisonous to people, pets and livestock. A few can make a child very sick."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Monarda punctata": {
+   "id": "monarda-punctata",
+   "sci": "Monarda punctata",
+   "common": "Spotted beebalm",
+   "otherNames": [
+    "Horsemint"
+   ],
+   "family": "Mint family (Lamiaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Tiers of pink-and-white leafy bracts with spotted yellow flowers, on a square stem that smells like oregano.",
+   "desc": {
+    "leaves": "Narrow, toothed, in pairs on a square stem; strong herbal smell.",
+    "flowers": "Whorls of pale yellow flowers with purple spots, stacked in tiers and framed by showy pink-white bracts.",
+    "size": "1 to 3 feet.",
+    "habitat": "Sandy fields, roadsides, prairies.",
+    "season": "Blooms June to September."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": {
+    "summary": "Rich in thymol, the same antiseptic in thyme. Used traditionally in teas for colds and as an insect repellent.",
+    "hazards": "Strong oils can irritate skin and stomach. Not for pregnant women.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Morella cerifera": {
+   "id": "morella-cerifera",
+   "sci": "Morella cerifera",
+   "common": "Wax myrtle",
+   "otherNames": [
+    "Southern bayberry"
+   ],
+   "family": "Bayberry family (Myricaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "An evergreen shrub with narrow, spicy-smelling leaves dotted with tiny golden specks.",
+   "desc": {
+    "leaves": "Narrow, 2 to 4 inches, a few teeth near the tip. Hold one to the light to see tiny dots; it smells spicy when crushed.",
+    "bark": "Smooth, light gray.",
+    "fruit": "Small, round, pale blue-gray berries coated in wax, packed along the twigs of female plants.",
+    "size": "10 to 20 feet, many stems.",
+    "habitat": "Pine woods, marsh edges, fence rows, yards. Very common.",
+    "season": "Green all year; berries fall and winter."
+   },
+   "funFact": "Early colonists boiled the waxy berries to make fragrant bayberry candles.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": {
+    "summary": "Bark and roots were used in traditional medicine, often for colds and as an astringent.",
+    "hazards": "Can irritate the stomach. Not well studied for safety.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Morus rubra": {
+   "id": "morus-rubra",
+   "sci": "Morus rubra",
+   "common": "Red mulberry",
+   "otherNames": [],
+   "family": "Mulberry family (Moraceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Big rough leaves, some mitten-shaped, and blackberry-like fruit in spring.",
+   "desc": {
+    "leaves": "Large, rough like sandpaper on top, toothed, sometimes with 1 to 3 lobes like mittens.",
+    "bark": "Brown-gray with scaly ridges.",
+    "fruit": "Long berries like blackberries, red turning dark purple.",
+    "size": "30 to 50 feet.",
+    "habitat": "Woods edges, fence rows, yards.",
+    "season": "Fruit ripens April to June."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Ripe dark purple mulberries are sweet and juicy, eaten fresh or in pies and jam.",
+    "caution": "Unripe berries, leaves and milky sap can upset your stomach. Eat only ripe fruit.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "White mulberry",
+     "sci": "Morus alba",
+     "dangerous": false,
+     "tell": "A non-native mulberry with shiny, smooth leaves. Its fruit is also edible."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Muhlenbergia capillaris": {
+   "id": "muhlenbergia-capillaris",
+   "sci": "Muhlenbergia capillaris",
+   "common": "Pink muhly grass",
+   "otherNames": [],
+   "family": "Grass family (Poaceae)",
+   "group": "grass",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "A clumping grass that turns into a cloud of pink-purple haze in fall.",
+   "desc": {
+    "leaves": "Thin, wiry, in neat clumps.",
+    "flowers": "Airy, cloud-like pink to purple flower heads above the clump.",
+    "size": "2 to 3 feet.",
+    "habitat": "Pine savannas, prairies; very popular in landscaping.",
+    "season": "Pink in October and November."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Nandina domestica": {
+   "id": "nandina-domestica",
+   "sci": "Nandina domestica",
+   "common": "Nandina",
+   "otherNames": [
+    "Heavenly bamboo"
+   ],
+   "family": "Barberry family (Berberidaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "Cane-like stems, lacy leaves that blush red, and clusters of bright red berries.",
+   "desc": {
+    "leaves": "Divided into many small, pointed, smooth leaflets; often red-tinged in cold weather.",
+    "flowers": "Upright clusters of small white flowers.",
+    "fruit": "Big clusters of shiny red berries all winter.",
+    "size": "3 to 8 feet, upright canes like bamboo (but not a bamboo).",
+    "habitat": "Planted in yards; escapes into nearby woods.",
+    "season": "Green all year; berries in winter."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "All parts, especially the berries, contain cyanide-forming compounds. The berries can kill birds such as cedar waxwings and are poisonous to pets."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Nekemias arborea": {
+   "id": "nekemias-arborea",
+   "sci": "Nekemias arborea",
+   "common": "Pepper vine",
+   "otherNames": [],
+   "family": "Grape family (Vitaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "A bushy vine with leaves divided twice or three times into many small toothed leaflets, and berries that turn from green to pink to black.",
+   "desc": {
+    "leaves": "Large and divided into many small, coarsely toothed leaflets, a bit like a fern or parsley.",
+    "fruit": "Small berries ripening green, then pink-red, then shiny black; often all three colors at once.",
+    "size": "Climbs or sprawls 10 to 30 feet.",
+    "habitat": "Woods edges, fence rows, yards.",
+    "season": "Berries late summer and fall."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "The berries are not edible and may cause illness."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Nelumbo lutea": {
+   "id": "nelumbo-lutea",
+   "sci": "Nelumbo lutea",
+   "common": "American lotus",
+   "otherNames": [
+    "Graine à voler"
+   ],
+   "family": "Lotus family (Nelumbonaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Huge round leaves held above the water like umbrellas, big pale yellow flowers, and seed pods like shower heads.",
+   "desc": {
+    "leaves": "Round, 1 to 2 feet across, with the stem attached at the center. Water beads up and rolls off.",
+    "flowers": "Pale yellow, 6 to 10 inches across.",
+    "fruit": "Flat-topped pods with holes holding acorn-like seeds, like a shower head.",
+    "size": "Leaves and flowers rise 1 to 3 feet above the water.",
+    "habitat": "Lakes, ponds, slow bayous.",
+    "season": "Blooms June to September."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Young seeds are eaten raw or roasted, and the starchy underground stems are cooked. Cajuns call the seeds 'graine à voler'.",
+    "caution": "Harvest only from clean water, and cook the roots.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Nuttallanthus texanus": {
+   "id": "nuttallanthus-texanus",
+   "sci": "Nuttallanthus texanus",
+   "common": "Texas toadflax",
+   "otherNames": [],
+   "family": "Plantain family (Plantaginaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "Thin wiry stems topped with little blue-violet snapdragon-like flowers, each with a curved spur.",
+   "desc": {
+    "leaves": "Very narrow, almost needle-like, scattered along the stem.",
+    "flowers": "Small blue-violet two-lipped flowers with a pale bump in the throat and a thin curved spur behind.",
+    "size": "6 to 24 inches.",
+    "habitat": "Sandy roadsides, lawns, fields.",
+    "season": "Blooms March to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Nymphaea odorata": {
+   "id": "nymphaea-odorata",
+   "sci": "Nymphaea odorata",
+   "common": "Fragrant water lily",
+   "otherNames": [
+    "White water lily"
+   ],
+   "family": "Water lily family (Nymphaeaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Round floating leaves with a slit, and fragrant white many-petaled flowers on the water.",
+   "desc": {
+    "leaves": "Round floating pads, 4 to 12 inches, with a narrow slit to the center. Often purple underneath.",
+    "flowers": "White (sometimes pink), 3 to 6 inches, many pointed petals and a yellow center. Sweet smell. Open in the morning.",
+    "size": "Floats on the surface.",
+    "habitat": "Ponds, lakes, slow bayous.",
+    "season": "Blooms spring through fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "American lotus",
+     "sci": "Nelumbo lutea",
+     "dangerous": false,
+     "tell": "Lotus leaves have no slit and usually stand above the water; its flowers are pale yellow."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Nyssa sylvatica": {
+   "id": "nyssa-sylvatica",
+   "sci": "Nyssa sylvatica",
+   "common": "Blackgum",
+   "otherNames": [
+    "Black tupelo"
+   ],
+   "family": "Tupelo family (Nyssaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 4,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Shiny oval leaves that turn brilliant scarlet in early fall, and branches that stick out straight.",
+   "desc": {
+    "leaves": "Oval, glossy, 2 to 5 inches, smooth edges, often crowded at twig tips. Among the first to turn red in fall.",
+    "bark": "Dark gray, broken into blocks like alligator hide.",
+    "fruit": "Small dark blue berries that birds eat.",
+    "size": "40 to 70 feet.",
+    "habitat": "Upland woods and swamp edges.",
+    "season": "Scarlet in September and October."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Oenothera speciosa": {
+   "id": "oenothera-speciosa",
+   "sci": "Oenothera speciosa",
+   "common": "Pink evening primrose",
+   "otherNames": [
+    "Showy primrose",
+    "Buttercups"
+   ],
+   "family": "Evening primrose family (Onagraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Big, soft pink cup-shaped flowers with 4 petals carpeting roadsides in spring.",
+   "desc": {
+    "leaves": "Narrow, 1 to 3 inches, with wavy or shallow-toothed edges.",
+    "flowers": "Cup-shaped, 1.5 to 3 inches, pink (sometimes white) with darker veins and a yellow center. 4 petals.",
+    "size": "8 to 24 inches.",
+    "habitat": "Roadsides, lawns, fields.",
+    "season": "Blooms March to June."
+   },
+   "funFact": "Kids rub the flower on their noses to get a dusting of yellow pollen, which is why many Louisianans call it 'buttercups'.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Osmunda spectabilis": {
+   "id": "osmunda-spectabilis",
+   "sci": "Osmunda spectabilis",
+   "common": "Royal fern",
+   "otherNames": [],
+   "family": "Royal fern family (Osmundaceae)",
+   "group": "fern",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "A large fern whose fronds look like locust leaves, with brown spore clusters at the tips.",
+   "desc": {
+    "leaves": "Twice-divided fronds with widely spaced, oblong leaflets that look more like a tree leaf than a fern.",
+    "flowers": "No flowers; brown, bead-like spore clusters on the tips of some fronds.",
+    "size": "2 to 5 feet.",
+    "habitat": "Swamps, wet woods, ditches.",
+    "season": "Spring through fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Osmundastrum cinnamomeum": {
+   "id": "osmundastrum-cinnamomeum",
+   "sci": "Osmundastrum cinnamomeum",
+   "common": "Cinnamon fern",
+   "otherNames": [],
+   "family": "Royal fern family (Osmundaceae)",
+   "group": "fern",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "Big vase-shaped clumps of green fronds with separate cinnamon-brown fertile fronds rising from the center in spring.",
+   "desc": {
+    "leaves": "Green fronds 2 to 4 feet, cut into many lobed leaflets, with small tufts of rusty hair where each leaflet joins the stem.",
+    "flowers": "No flowers. In spring, separate stiff fronds covered in cinnamon-brown spore cases stand up in the middle.",
+    "size": "2 to 4 feet.",
+    "habitat": "Wet woods, swamp edges, pine savanna seeps.",
+    "season": "Brown fertile fronds March to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Parthenocissus quinquefolia": {
+   "id": "parthenocissus-quinquefolia",
+   "sci": "Parthenocissus quinquefolia",
+   "common": "Virginia creeper",
+   "otherNames": [],
+   "family": "Grape family (Vitaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "A climbing vine with 5 toothed leaflets spreading from one point, like a hand.",
+   "desc": {
+    "leaves": "5 leaflets (sometimes 3 on young plants) fanning out from one point. Bright red in fall.",
+    "bark": "Vines climb with forked tendrils tipped with sticky pads.",
+    "fruit": "Small dark blue berries on red stems.",
+    "size": "Climbs 50 feet or more up trees and walls.",
+    "habitat": "Woods, fences, walls.",
+    "season": "Red in fall; berries late summer."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "The berries are poisonous to people. The sap can irritate sensitive skin."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Poison ivy",
+     "sci": "Toxicodendron radicans",
+     "dangerous": true,
+     "tell": "Poison ivy has 3 leaflets, not 5, and climbs with hairy rootlets, not tendrils."
+    },
+    {
+     "name": "Muscadine grape",
+     "sci": "Vitis rotundifolia",
+     "dangerous": false,
+     "tell": "Grape leaves are single and round, not split into 5 leaflets. Do not confuse the poisonous creeper berries with grapes."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Paspalum notatum": {
+   "id": "paspalum-notatum",
+   "sci": "Paspalum notatum",
+   "common": "Bahiagrass",
+   "otherNames": [],
+   "family": "Grass family (Poaceae)",
+   "group": "grass",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "Tall seed stalks ending in a 'V' of two spikes, popping up in mowed roadsides and lawns.",
+   "desc": {
+    "leaves": "Tough, flat blades along creeping runners.",
+    "flowers": "Seed stalks 1 to 2 feet tall, usually forking into 2 spikes at the top like a V.",
+    "size": "Grows back fast after mowing.",
+    "habitat": "Roadsides, pastures, lawns.",
+    "season": "Seed heads May to October."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Passiflora incarnata": {
+   "id": "passiflora-incarnata",
+   "sci": "Passiflora incarnata",
+   "common": "Maypop",
+   "otherNames": [
+    "Purple passionflower"
+   ],
+   "family": "Passionflower family (Passifloraceae)",
+   "group": "vine",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "An amazing purple-and-white flower with a frilly crown of threads, on a vine with 3-lobed leaves.",
+   "desc": {
+    "leaves": "3 deep lobes with fine teeth, like a hand with 3 fingers.",
+    "flowers": "About 3 inches across, white petals topped by a ring of wavy purple and white threads.",
+    "fruit": "Green egg-sized fruit that turns yellowish; pops when stepped on (hence 'maypop').",
+    "size": "Vines 6 to 25 feet, climbing with tendrils.",
+    "habitat": "Fields, fence rows, roadsides.",
+    "season": "Blooms May to September."
+   },
+   "funFact": "Gulf fritillary butterfly caterpillars (orange with black spikes) eat only passionflower leaves.",
+   "toxic": null,
+   "edible": {
+    "summary": "The pulp around the seeds in ripe, wrinkly fruit is sweet and tropical-tasting.",
+    "caution": "Eat only fully ripe fruit.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Passionflower has been used traditionally as a calming herb, and it is still sold as a supplement.",
+    "hazards": "Can cause drowsiness and may interact with medicines. Not for pregnant women.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Phoradendron leucarpum": {
+   "id": "phoradendron-leucarpum",
+   "sci": "Phoradendron leucarpum",
+   "common": "American mistletoe",
+   "otherNames": [
+    "Mistletoe"
+   ],
+   "family": "Sandalwood family (Santalaceae)",
+   "group": "epiphyte",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "Green leafy balls growing high in bare winter trees, with white berries.",
+   "desc": {
+    "leaves": "Thick, oval, yellow-green, in pairs.",
+    "fruit": "Sticky white berries in winter.",
+    "size": "Clumps 1 to 3 feet across in tree tops.",
+    "habitat": "On branches of oaks, hackberries, elms and other trees. It is a parasite that taps into the tree for water.",
+    "season": "Green all year; easiest to see in winter."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Berries and leaves are poisonous to people and pets."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Phyla nodiflora": {
+   "id": "phyla-nodiflora",
+   "sci": "Phyla nodiflora",
+   "common": "Frogfruit",
+   "otherNames": [
+    "Turkey tangle"
+   ],
+   "family": "Verbena family (Verbenaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A low creeping mat with little cone-shaped flower heads ringed with tiny white-pink flowers, like a matchstick.",
+   "desc": {
+    "leaves": "Small, spoon-shaped, toothed near the tip, in pairs.",
+    "flowers": "Purple cone-like heads on long stalks, circled by a ring of tiny white to pink flowers.",
+    "size": "Under 4 inches tall, creeping several feet.",
+    "habitat": "Lawns, ditches, levees, lake shores.",
+    "season": "Blooms spring through fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Phytolacca americana": {
+   "id": "phytolacca-americana",
+   "sci": "Phytolacca americana",
+   "common": "American pokeweed",
+   "otherNames": [
+    "Poke salad",
+    "Pokeberry"
+   ],
+   "family": "Pokeweed family (Phytolaccaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A big, bushy plant with bright magenta stems and long hanging strings of dark purple berries.",
+   "desc": {
+    "leaves": "Large (up to 12 inches), smooth, oval to lance-shaped.",
+    "flowers": "Long upright or drooping spikes of small white-pink flowers.",
+    "fruit": "Strings of shiny, dark purple, flattened berries with magenta juice.",
+    "size": "4 to 10 feet.",
+    "habitat": "Fence rows, woods edges, clearings, yards.",
+    "season": "Berries July to October."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Roots, berries, seeds and mature stems and leaves are poisonous. The root is the most dangerous. Never eat the berries."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Elderberry",
+     "sci": "Sambucus canadensis",
+     "dangerous": false,
+     "tell": "Elderberry is a woody shrub with flat-topped berry clusters; pokeweed berries hang in long single strings from soft magenta stems."
+    },
+    {
+     "name": "Muscadine grape",
+     "sci": "Vitis rotundifolia",
+     "dangerous": false,
+     "tell": "Grapes grow on woody vines with toothed round leaves, not on a soft-stemmed bushy herb."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Pinus palustris": {
+   "id": "pinus-palustris",
+   "sci": "Pinus palustris",
+   "common": "Longleaf pine",
+   "otherNames": [],
+   "family": "Pine family (Pinaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Very long needles (8 to 18 inches) in bundles of 3, and big cones. Young trees look like a green fountain of needles.",
+   "desc": {
+    "leaves": "Needles 8 to 18 inches long in bundles of 3, crowded at the branch tips like brushes.",
+    "bark": "Orange-brown, in thin scaly plates.",
+    "fruit": "Large cones, 6 to 10 inches long.",
+    "size": "80 to 110 feet tall.",
+    "habitat": "Open, sunny pine savannas that burn every few years, mostly in central and southwest Louisiana and the Florida parishes.",
+    "season": "Green all year. Seedlings spend years as a 'grass stage' tuft before shooting up."
+   },
+   "funFact": "Longleaf pine forests once covered about 90 million acres of the Southeast. Fire keeps them healthy.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Pinus taeda": {
+   "id": "pinus-taeda",
+   "sci": "Pinus taeda",
+   "common": "Loblolly pine",
+   "otherNames": [],
+   "family": "Pine family (Pinaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "The most common pine in Louisiana: needles in bundles of 3, about 6 to 9 inches long.",
+   "desc": {
+    "leaves": "Needles 6 to 9 inches long in bundles of 3, a little twisted.",
+    "bark": "Dark and scaly when young; older trees have reddish-brown plates.",
+    "flowers": "Pollen cones in early spring that coat cars and puddles with yellow dust.",
+    "fruit": "Cones 3 to 6 inches long with a sharp prickle on each scale.",
+    "size": "60 to 100 feet tall with a tall straight trunk.",
+    "habitat": "Pine plantations, old fields and upland woods, especially north and central Louisiana.",
+    "season": "Green all year."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Longleaf pine",
+     "sci": "Pinus palustris",
+     "dangerous": false,
+     "tell": "Longleaf needles are much longer (8 to 18 inches) and its cones are bigger (6 to 10 inches)."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Plantago lanceolata": {
+   "id": "plantago-lanceolata",
+   "sci": "Plantago lanceolata",
+   "common": "English plantain",
+   "otherNames": [
+    "Narrowleaf plantain",
+    "Buckhorn"
+   ],
+   "family": "Plantain family (Plantaginaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A rosette of long narrow leaves with strong parallel ribs, and short dark flower heads on tall bare stems.",
+   "desc": {
+    "leaves": "Long, narrow, all from the base, with 3 to 5 strong parallel ribs like strings.",
+    "flowers": "Short, dark brown cone-shaped heads ringed with a halo of white stamens, on grooved leafless stems.",
+    "size": "6 to 20 inches.",
+    "habitat": "Lawns, roadsides, pastures.",
+    "season": "Blooms March to July."
+   },
+   "funFact": "Pull a leaf apart slowly and the stringy veins stretch out like threads.",
+   "toxic": null,
+   "edible": {
+    "summary": "Very young leaves can be eaten cooked; they are stringy and bitter when older.",
+    "caution": "Avoid sprayed lawns.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Crushed leaves are a traditional poultice for bee stings, bug bites and small scrapes.",
+    "hazards": "Some people are allergic to its pollen.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Platanus occidentalis": {
+   "id": "platanus-occidentalis",
+   "sci": "Platanus occidentalis",
+   "common": "American sycamore",
+   "otherNames": [],
+   "family": "Plane-tree family (Platanaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Patchy camouflage bark that peels to show white limbs, and big maple-like leaves.",
+   "desc": {
+    "leaves": "Very large (4 to 10 inches), with 3 to 5 shallow pointy lobes, like a giant maple leaf, but alternate on the twig.",
+    "bark": "Peels off in patches of brown, green and cream; upper branches are bright white.",
+    "fruit": "Round brown seed balls about 1 inch across, hanging on long stems all winter.",
+    "size": "70 to 100 feet; one of the biggest eastern trees.",
+    "habitat": "Stream banks, bottomlands, parks.",
+    "season": "Leaves drop in fall; the white limbs stand out all winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Sweetgum",
+     "sci": "Liquidambar styraciflua",
+     "dangerous": false,
+     "tell": "Sweetgum leaves are star-shaped and its fruit balls are spiky; sycamore balls are soft and bumpy, and its bark peels in patches."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Pleopeltis polypodioides": {
+   "id": "pleopeltis-polypodioides",
+   "sci": "Pleopeltis polypodioides",
+   "common": "Resurrection fern",
+   "otherNames": [],
+   "family": "Polypody fern family (Polypodiaceae)",
+   "group": "fern",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "Small ferns carpeting oak branches that curl up brown in dry weather and turn green after rain.",
+   "desc": {
+    "leaves": "Small fronds, 2 to 6 inches, cut into rounded lobes. Brown dots (spore cases) underneath.",
+    "size": "Small, forming mats along branches.",
+    "habitat": "On the limbs of live oaks and other trees, and on old roofs.",
+    "season": "All year; green after rain, brown and curled during droughts."
+   },
+   "funFact": "It can lose most of its water and look dead for weeks, then 'come back to life' within hours of a rain. It flew on the Space Shuttle Discovery in 1997.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Pontederia cordata": {
+   "id": "pontederia-cordata",
+   "sci": "Pontederia cordata",
+   "common": "Pickerelweed",
+   "otherNames": [],
+   "family": "Pickerelweed family (Pontederiaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Heart- or arrow-shaped leaves standing up from the shallows, with spikes of violet-blue flowers.",
+   "desc": {
+    "leaves": "Glossy, heart- to lance-shaped, on long stalks rising from the water.",
+    "flowers": "Dense spikes of blue-violet flowers; the top petal has 2 yellow spots.",
+    "size": "2 to 4 feet.",
+    "habitat": "Shallow edges of ponds, marshes, ditches.",
+    "season": "Blooms May to October."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The seeds can be eaten raw or roasted, and young leaves cooked.",
+    "caution": "Water plants can carry parasites and pollution. Only harvest from clean water and cook well.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Pontederia crassipes": {
+   "id": "pontederia-crassipes",
+   "sci": "Pontederia crassipes",
+   "common": "Water hyacinth",
+   "otherNames": [],
+   "family": "Pickerelweed family (Pontederiaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Floating plants with shiny round leaves on puffy, balloon-like stems, and lavender flower spikes.",
+   "desc": {
+    "leaves": "Round, shiny, leathery leaves on swollen, spongy stems that help them float.",
+    "flowers": "Spikes of lavender flowers; the top petal has a yellow spot ringed in blue.",
+    "size": "1 to 3 feet tall, forming thick floating mats.",
+    "habitat": "Bayous, lakes, canals, ponds.",
+    "season": "Blooms spring through fall."
+   },
+   "funFact": "Brought to the 1884 World's Fair in New Orleans as a pretty novelty, it soon clogged waterways across the South.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Populus deltoides": {
+   "id": "populus-deltoides",
+   "sci": "Populus deltoides",
+   "common": "Eastern cottonwood",
+   "otherNames": [],
+   "family": "Willow family (Salicaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Triangle-shaped leaves on flat stems that flutter in the breeze, and cottony seeds in spring.",
+   "desc": {
+    "leaves": "Triangle-shaped with coarse curved teeth, 3 to 6 inches, on flattened stems that make them shimmer.",
+    "bark": "Smooth yellow-green when young, then thick, gray and deeply furrowed.",
+    "fruit": "Strings of capsules that release fluffy white cotton in spring.",
+    "size": "70 to 100 feet, fast-growing.",
+    "habitat": "Riverbanks, sandbars, levees.",
+    "season": "Cotton flies in April and May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Prunus angustifolia": {
+   "id": "prunus-angustifolia",
+   "sci": "Prunus angustifolia",
+   "common": "Chickasaw plum",
+   "otherNames": [],
+   "family": "Rose family (Rosaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Thickets covered in small white flowers in late winter, and small red-yellow plums in early summer.",
+   "desc": {
+    "leaves": "Narrow, shiny, 1 to 2 inches, finely toothed, often folded lengthwise like a trough.",
+    "bark": "Dark red-brown; twigs end in thorny spurs.",
+    "flowers": "Small white five-petaled flowers, crowded on bare twigs.",
+    "fruit": "Small round plums, red to yellow, half an inch to 1 inch.",
+    "size": "4 to 15 feet, forming thickets.",
+    "habitat": "Fence rows, roadsides, old fields.",
+    "season": "Blooms February to March; fruit May to July."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Ripe plums are sweet-tart and make excellent jelly.",
+    "caution": "Do not eat the pits, leaves or twigs, which contain cyanide-forming compounds.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Prunus caroliniana": {
+   "id": "prunus-caroliniana",
+   "sci": "Prunus caroliniana",
+   "common": "Carolina cherry laurel",
+   "otherNames": [
+    "Cherry laurel"
+   ],
+   "family": "Rose family (Rosaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A glossy evergreen small tree whose crushed leaves smell like maraschino cherries or almonds.",
+   "desc": {
+    "leaves": "Shiny, dark green, 2 to 4 inches, smooth edges or a few small teeth. Crushed leaves smell like cherry or almond.",
+    "bark": "Smooth gray.",
+    "flowers": "Dense spikes of tiny creamy-white flowers in late winter.",
+    "fruit": "Shiny black, dry berries that hang on for months.",
+    "size": "20 to 40 feet.",
+    "habitat": "Yards, hedges, fence rows and woods. Birds spread it widely.",
+    "season": "Green all year. Flowers February to March."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "The almond smell comes from compounds that release cyanide. Leaves and seeds are poisonous, especially wilted leaves."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Prunus serotina": {
+   "id": "prunus-serotina",
+   "sci": "Prunus serotina",
+   "common": "Black cherry",
+   "otherNames": [],
+   "family": "Rose family (Rosaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Bark like burnt potato chips, and shiny, finely toothed leaves.",
+   "desc": {
+    "leaves": "2 to 5 inches, narrow and shiny with tiny curved teeth. Often a line of rusty fuzz along the midrib underneath.",
+    "bark": "Smooth with thin lines on young trees; older bark breaks into dark, curled scales like burnt potato chips.",
+    "flowers": "Small white flowers on long dangling spikes in spring.",
+    "fruit": "Small cherries, red turning dark purple-black, in hanging clusters.",
+    "size": "40 to 70 feet.",
+    "habitat": "Fence rows, woods edges, yards.",
+    "season": "Flowers in spring; fruit in early summer."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Leaves, twigs, bark and seeds contain chemicals that release cyanide. Wilted leaves are especially dangerous to livestock."
+   },
+   "edible": {
+    "summary": "The ripe, dark flesh of the cherries is edible but tart, and is used in jelly.",
+    "caution": "Eat only the flesh of fully ripe fruit. Never crush or eat the pits, leaves or twigs.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "The inner bark was a traditional cough remedy.",
+    "hazards": "The bark contains cyanide-forming compounds and can be poisonous.",
+    "reviewed": false
+   },
+   "lookalikes": [
+    {
+     "name": "Cherry laurel",
+     "sci": "Prunus caroliniana",
+     "dangerous": true,
+     "tell": "Cherry laurel is evergreen with smooth-edged or few-toothed leaves, and its fruit is dry and not good to eat. Its leaves are also poisonous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Pueraria montana": {
+   "id": "pueraria-montana",
+   "sci": "Pueraria montana",
+   "common": "Kudzu",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A vine that blankets everything, with leaves of 3 big hairy leaflets and grape-scented purple flower spikes.",
+   "desc": {
+    "leaves": "3 large leaflets (up to 6 inches), often with 2 to 3 lobes, hairy underneath.",
+    "flowers": "Spikes of purple pea flowers that smell like grape soda.",
+    "fruit": "Flat, very hairy brown pods.",
+    "size": "Grows up to a foot a day in summer and can cover trees and buildings.",
+    "habitat": "Roadsides, woods edges, old fields, mostly north and central Louisiana.",
+    "season": "Dies back with frost."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Young leaves, shoots and flowers can be cooked, and the root starch is used in Asian cooking.",
+    "caution": "Roadside kudzu is often sprayed with weed killer. Be sure it is not poison ivy (smaller, hairless leaves).",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Poison ivy",
+     "sci": "Toxicodendron radicans",
+     "dangerous": true,
+     "tell": "Both have 3 leaflets, but kudzu leaflets are much bigger and hairy, and kudzu stems are fuzzy, not ropy."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Quercus falcata": {
+   "id": "quercus-falcata",
+   "sci": "Quercus falcata",
+   "common": "Southern red oak",
+   "otherNames": [
+    "Spanish oak"
+   ],
+   "family": "Beech family (Fagaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Leaves with 3 to 7 bristle-tipped lobes, the end lobe long and often curved, and a bell-shaped base.",
+   "desc": {
+    "leaves": "5 to 9 inches with deep, pointy, bristle-tipped lobes. The middle lobe is long and sickle-curved. Fuzzy underneath.",
+    "bark": "Dark gray with rough ridges.",
+    "fruit": "Small orange-brown acorns with a shallow cap.",
+    "size": "60 to 80 feet tall.",
+    "habitat": "Dry upland woods.",
+    "season": "Leaves drop in fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Quercus nigra": {
+   "id": "quercus-nigra",
+   "sci": "Quercus nigra",
+   "common": "Water oak",
+   "otherNames": [],
+   "family": "Beech family (Fagaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Spoon-shaped leaves, narrow at the base and wide at the tip, sometimes with 3 shallow lobes.",
+   "desc": {
+    "leaves": "2 to 4 inches, shaped like a spoon or duck's foot: narrow at the base, wider at the tip. Shape varies a lot. Many hang on until late winter.",
+    "bark": "Smooth gray-brown, becoming rough and dark with age.",
+    "fruit": "Small round acorns with a shallow cap.",
+    "size": "50 to 80 feet tall.",
+    "habitat": "Yards, streets, bottomlands and woods. Very common.",
+    "season": "Leaves are partly evergreen; they drop slowly over winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Quercus phellos": {
+   "id": "quercus-phellos",
+   "sci": "Quercus phellos",
+   "common": "Willow oak",
+   "otherNames": [],
+   "family": "Beech family (Fagaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "An oak with narrow, smooth-edged leaves that look like willow leaves.",
+   "desc": {
+    "leaves": "Long and narrow (2 to 5 inches by less than 1 inch), smooth edges, a tiny bristle at the tip.",
+    "bark": "Gray, with rough ridges on older trees.",
+    "fruit": "Very small acorns, about half an inch.",
+    "size": "60 to 90 feet tall.",
+    "habitat": "Streets, parks and wet bottomland woods.",
+    "season": "Leaves drop in fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Black willow",
+     "sci": "Salix nigra",
+     "dangerous": false,
+     "tell": "Willow leaves have finely toothed edges; willow oak leaves have smooth edges and acorns."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Quercus virginiana": {
+   "id": "quercus-virginiana",
+   "sci": "Quercus virginiana",
+   "common": "Southern live oak",
+   "otherNames": [
+    "Live oak"
+   ],
+   "family": "Beech family (Fagaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "A huge, low, wide-spreading oak whose small leathery leaves stay green all winter.",
+   "desc": {
+    "leaves": "Small (2 to 4 inches), thick and leathery, shiny dark green on top and pale underneath. Edges are usually smooth and curl under a little. They stay on all winter.",
+    "bark": "Dark gray-brown, deeply cut into small blocky ridges.",
+    "flowers": "Dangling yellow-green catkins (thin strings of tiny flowers) in early spring.",
+    "fruit": "Small, dark, shiny acorns, often 3 or more on one long stem.",
+    "size": "40 to 80 feet tall and often wider than it is tall, with massive limbs that can touch the ground.",
+    "habitat": "Yards, parks, old plantation alleys, coastal ridges (cheniers) and town streets.",
+    "season": "Green all year. New leaves push off the old ones in spring."
+   },
+   "funFact": "Some Louisiana live oaks are hundreds of years old. The Live Oak Society keeps a registry of them.",
+   "toxic": null,
+   "edible": {
+    "summary": "Live oak acorns are among the less bitter acorns. Native peoples ate acorns after soaking out the bitter tannins.",
+    "caution": "Raw acorns are bitter and can upset your stomach. Never eat them without leaching (soaking out the tannins) first.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Water oak",
+     "sci": "Quercus nigra",
+     "dangerous": false,
+     "tell": "Water oak leaves are spoon-shaped, wider at the tip, and the tree grows tall and upright instead of wide and low."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Rhus copallinum": {
+   "id": "rhus-copallinum",
+   "sci": "Rhus copallinum",
+   "common": "Winged sumac",
+   "otherNames": [
+    "Shining sumac"
+   ],
+   "family": "Cashew family (Anacardiaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Compound leaves with a flat green 'wing' along the stem between leaflets, and fuzzy red berry clusters.",
+   "desc": {
+    "leaves": "Shiny leaflets, 9 to 21, with a leafy wing along the central stem. Brilliant red in fall.",
+    "flowers": "Upright clusters of tiny greenish-yellow flowers.",
+    "fruit": "Dense upright clusters of small, fuzzy, dark red berries.",
+    "size": "5 to 15 feet.",
+    "habitat": "Old fields, roadsides, pine woods.",
+    "season": "Red fall color in October."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The sour red berries can be soaked in cold water to make a lemony drink.",
+    "caution": "Only red-berried sumacs are used. Be sure it is not poison sumac, which has white berries and grows in swamps.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Poison sumac",
+     "sci": "Toxicodendron vernix",
+     "dangerous": true,
+     "tell": "Poison sumac has no wing on the leaf stem, smooth-edged leaflets, and hanging clusters of white or gray berries. It grows in swamps and causes severe rashes."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Rosa bracteata": {
+   "id": "rosa-bracteata",
+   "sci": "Rosa bracteata",
+   "common": "Macartney rose",
+   "otherNames": [],
+   "family": "Rose family (Rosaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A thorny tangle with large single white roses and fuzzy round orange hips.",
+   "desc": {
+    "leaves": "Compound, 5 to 9 small, shiny, dark green leaflets.",
+    "flowers": "Single white roses, 2 to 3 inches, with a yellow center, each sitting on fuzzy leafy bracts.",
+    "fruit": "Round, fuzzy orange-red hips.",
+    "size": "Mounds 10 feet tall and much wider.",
+    "habitat": "Pastures, fence rows, prairies.",
+    "season": "Blooms spring through fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Cherokee rose",
+     "sci": "Rosa laevigata",
+     "dangerous": false,
+     "tell": "Cherokee rose usually has 3 leaflets and bristly (not fuzzy) hips."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Rubus trivialis": {
+   "id": "rubus-trivialis",
+   "sci": "Rubus trivialis",
+   "common": "Southern dewberry",
+   "otherNames": [
+    "Dewberry"
+   ],
+   "family": "Rose family (Rosaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A low trailing bramble with prickly stems, white flowers in early spring, and blackberries.",
+   "desc": {
+    "leaves": "3 to 5 toothed leaflets, often reddish, mostly evergreen.",
+    "bark": "Stems trail along the ground and are covered with prickles and red bristles.",
+    "flowers": "White five-petaled flowers, about 1 inch.",
+    "fruit": "Juicy black berries, like blackberries.",
+    "size": "Trails along the ground for several feet, under 2 feet tall.",
+    "habitat": "Fields, roadsides, ditches, lawns.",
+    "season": "Flowers February to April; berries April to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The ripe black berries are sweet and great fresh, in cobblers and in jam.",
+    "caution": "Avoid roadside plants that may have been sprayed.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Rudbeckia hirta": {
+   "id": "rudbeckia-hirta",
+   "sci": "Rudbeckia hirta",
+   "common": "Black-eyed Susan",
+   "otherNames": [],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Golden-yellow daisy petals around a dark brown, dome-shaped center, on rough hairy stems.",
+   "desc": {
+    "leaves": "Long ovals, very rough and hairy.",
+    "flowers": "2 to 3 inch flowers with 8 to 20 yellow-orange petals and a chocolate-brown center cone.",
+    "size": "1 to 3 feet.",
+    "habitat": "Roadsides, fields, prairies, gardens.",
+    "season": "Blooms May to August."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Sabal minor": {
+   "id": "sabal-minor",
+   "sci": "Sabal minor",
+   "common": "Dwarf palmetto",
+   "otherNames": [
+    "Palmetto"
+   ],
+   "family": "Palm family (Arecaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Big fan-shaped leaves rising straight from the ground in wet woods.",
+   "desc": {
+    "leaves": "Fan-shaped, 2 to 5 feet across, split into stiff pointed segments, on smooth stems with no teeth.",
+    "flowers": "Tall stalks of tiny white flowers rising above the leaves in summer.",
+    "fruit": "Small shiny black berries.",
+    "size": "3 to 6 feet tall; the trunk is usually underground.",
+    "habitat": "Swamps, bottomland woods and levee forests.",
+    "season": "Green all year."
+   },
+   "funFact": "It is Louisiana's most common native palm. Palmetto fans were used for thatch roofs and baskets.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Saw palmetto",
+     "sci": "Serenoa repens",
+     "dangerous": false,
+     "tell": "Saw palmetto has sharp saw teeth along its leaf stems and a creeping trunk; it is rare in Louisiana."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Salix nigra": {
+   "id": "salix-nigra",
+   "sci": "Salix nigra",
+   "common": "Black willow",
+   "otherNames": [],
+   "family": "Willow family (Salicaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "flower"
+   ],
+   "spotIt": "A leaning waterside tree with long, narrow, finely toothed leaves.",
+   "desc": {
+    "leaves": "Long and thin (3 to 6 inches), finely toothed, green on both sides.",
+    "bark": "Dark brown to black, deeply furrowed and often shaggy.",
+    "flowers": "Fuzzy yellow-green catkins in early spring.",
+    "fruit": "Tiny capsules that release cottony seeds.",
+    "size": "30 to 60 feet, often with several leaning trunks.",
+    "habitat": "Banks of rivers, bayous, ditches and sandbars.",
+    "season": "Leaves drop in fall."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": {
+    "summary": "Willow bark contains salicin, a natural chemical related to aspirin. People have used willow bark for pain and fever for thousands of years.",
+    "hazards": "Not safe for people allergic to aspirin, children, or anyone on blood thinners. Talk to a doctor.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Salvia lyrata": {
+   "id": "salvia-lyrata",
+   "sci": "Salvia lyrata",
+   "common": "Lyreleaf sage",
+   "otherNames": [],
+   "family": "Mint family (Lamiaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A rosette of purple-tinged, lobed leaves, and a square stalk with rings of pale blue-violet flowers.",
+   "desc": {
+    "leaves": "In a flat rosette, shaped like a lyre (lobes along the sides, a big round end), often purplish.",
+    "flowers": "Pale blue to lavender tube flowers in tiers along a square stem.",
+    "size": "1 to 2 feet.",
+    "habitat": "Lawns, open woods, roadsides.",
+    "season": "Blooms March to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Salvinia molesta": {
+   "id": "salvinia-molesta",
+   "sci": "Salvinia molesta",
+   "common": "Giant salvinia",
+   "otherNames": [],
+   "family": "Floating fern family (Salviniaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "invasive",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf"
+   ],
+   "spotIt": "A floating fern with fuzzy, folded oval leaves in pairs; the hairs on top are shaped like tiny eggbeaters.",
+   "desc": {
+    "leaves": "Paired oval leaves about half an inch to 1.5 inches, folding up as they crowd. Top covered with hairs that join at the tips like eggbeaters, so water beads up.",
+    "size": "Small plants that pile into thick mats covering whole lakes.",
+    "habitat": "Lakes, ponds, bayous.",
+    "season": "All year in mild winters."
+   },
+   "funFact": "Louisiana releases tiny salvinia weevils that eat only this plant, to help control it.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Sambucus canadensis": {
+   "id": "sambucus-canadensis",
+   "sci": "Sambucus canadensis",
+   "common": "American elderberry",
+   "otherNames": [
+    "Elderberry"
+   ],
+   "family": "Moschatel family (Adoxaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Big flat-topped clusters of tiny white flowers, then purple-black berries, on a shrub with paired compound leaves.",
+   "desc": {
+    "leaves": "Compound, with 5 to 11 toothed leaflets, set in pairs across from each other.",
+    "bark": "Gray-brown with warty bumps; stems have soft white pith inside.",
+    "flowers": "Flat-topped clusters up to 10 inches wide of tiny creamy-white flowers.",
+    "fruit": "Drooping clusters of small purple-black berries.",
+    "size": "5 to 12 feet.",
+    "habitat": "Ditches, fence rows, wet roadsides.",
+    "season": "Flowers April to June; berries summer."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Leaves, stems, roots and unripe berries are poisonous. Raw ripe berries can cause nausea."
+   },
+   "edible": {
+    "summary": "Cooked ripe berries are used for jelly, pies and syrup. Flowers are used in fritters and drinks.",
+    "caution": "Always cook the berries. Remove all stems. Never eat leaves, stems or green berries.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Elderberry has a long history as a traditional cold and flu remedy.",
+    "hazards": "Raw berries and other plant parts are poisonous. Talk to a doctor before use.",
+    "reviewed": false
+   },
+   "lookalikes": [
+    {
+     "name": "Spotted water hemlock",
+     "sci": "Cicuta maculata",
+     "dangerous": true,
+     "tell": "Water hemlock also has flat white flower clusters but it is a soft herb, not a woody shrub, and its stems are hollow with purple streaks. It is deadly."
+    },
+    {
+     "name": "Pokeweed",
+     "sci": "Phytolacca americana",
+     "dangerous": true,
+     "tell": "Pokeweed berries hang in long single strings, not flat clusters, and the stems are bright magenta. They are poisonous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Sassafras albidum": {
+   "id": "sassafras-albidum",
+   "sci": "Sassafras albidum",
+   "common": "Sassafras",
+   "otherNames": [],
+   "family": "Laurel family (Lauraceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark"
+   ],
+   "spotIt": "Three leaf shapes on one tree: plain ovals, mittens, and three-fingered leaves. Twigs smell spicy.",
+   "desc": {
+    "leaves": "Three shapes on the same tree: oval, mitten-shaped (one thumb), and three-lobed. Smell spicy-sweet when crushed.",
+    "bark": "Reddish-brown with deep furrows. Young twigs are bright green.",
+    "flowers": "Small yellow-green clusters in early spring.",
+    "fruit": "Dark blue berries on red stalks.",
+    "size": "20 to 50 feet, often in thickets.",
+    "habitat": "Old fields, fence rows, upland woods.",
+    "season": "Orange, red and yellow in fall."
+   },
+   "funFact": "Dried, ground sassafras leaves make filé powder, used to thicken gumbo.",
+   "toxic": null,
+   "edible": {
+    "summary": "Dried, ground leaves are filé powder, a gumbo seasoning.",
+    "caution": "The roots and bark contain safrole, which can harm the liver; the FDA does not allow it as a food additive. Do not make root tea.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Root bark tea was a widespread traditional spring tonic.",
+    "hazards": "Safrole in the root and bark is linked to liver damage and cancer in animal studies.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Saururus cernuus": {
+   "id": "saururus-cernuus",
+   "sci": "Saururus cernuus",
+   "common": "Lizard's tail",
+   "otherNames": [],
+   "family": "Lizard's-tail family (Saururaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Heart-shaped leaves and long, white, nodding flower spikes that curve like a lizard's tail.",
+   "desc": {
+    "leaves": "Heart-shaped with a pointed tip, 3 to 6 inches.",
+    "flowers": "Tiny white flowers on a slender spike 4 to 8 inches long that droops at the tip. Fragrant.",
+    "size": "1 to 3 feet, in colonies.",
+    "habitat": "Swamps, shallow water, wet woods.",
+    "season": "Blooms May to August."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": {
+    "summary": "Used in Native American and folk medicine as a poultice for swelling.",
+    "hazards": "Not well studied for safety.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Sesbania punicea": {
+   "id": "sesbania-punicea",
+   "sci": "Sesbania punicea",
+   "common": "Rattlebox",
+   "otherNames": [
+    "Purple sesban",
+    "Red sesbania"
+   ],
+   "family": "Pea family (Fabaceae)",
+   "group": "shrub",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Feathery leaves, hanging clusters of red-orange pea flowers, and winged pods that rattle.",
+   "desc": {
+    "leaves": "Long feathery leaves with 12 to 40 small leaflets.",
+    "flowers": "Drooping clusters of orange-red pea-shaped flowers.",
+    "fruit": "Brown pods with 4 papery wings; the seeds rattle inside when dry.",
+    "size": "6 to 12 feet.",
+    "habitat": "Ditches, lake edges, wet disturbed ground.",
+    "season": "Blooms spring through summer."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "All parts, especially the seeds, are poisonous to people, pets, birds and livestock."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Sisyrinchium angustifolium": {
+   "id": "sisyrinchium-angustifolium",
+   "sci": "Sisyrinchium angustifolium",
+   "common": "Narrowleaf blue-eyed grass",
+   "otherNames": [
+    "Blue-eyed grass"
+   ],
+   "family": "Iris family (Iridaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "flower"
+   ],
+   "spotIt": "Looks like a clump of grass until tiny blue six-pointed star flowers with yellow eyes open.",
+   "desc": {
+    "leaves": "Flat and grass-like; the flower stems are flattened and winged.",
+    "flowers": "Small (half an inch), blue-violet with 6 pointed tips and a yellow center.",
+    "size": "6 to 18 inches.",
+    "habitat": "Lawns, fields, open woods.",
+    "season": "Blooms March to May."
+   },
+   "funFact": "It is not a grass at all. It is a tiny iris.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Smilax bona-nox": {
+   "id": "smilax-bona-nox",
+   "sci": "Smilax bona-nox",
+   "common": "Saw greenbrier",
+   "otherNames": [
+    "Catbrier"
+   ],
+   "family": "Greenbrier family (Smilacaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "fruit"
+   ],
+   "spotIt": "A prickly green-stemmed vine with stiff leaves shaped like a fiddle or arrowhead, often with pale blotches.",
+   "desc": {
+    "leaves": "Leathery, often fiddle- or triangle-shaped, with tiny prickles on the edges and often pale mottling.",
+    "bark": "Stems stay green and carry stout prickles.",
+    "fruit": "Small clusters of black berries.",
+    "size": "Climbs and tangles 10 to 20 feet.",
+    "habitat": "Woods edges, fence rows, thickets.",
+    "season": "Green most of the year."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "The tender new shoot tips taste like green beans or asparagus, raw or cooked.",
+    "caution": "Pick only the soft tips that snap easily. Watch for prickles.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Solidago altissima": {
+   "id": "solidago-altissima",
+   "sci": "Solidago altissima",
+   "common": "Tall goldenrod",
+   "otherNames": [],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Tall stems topped with arching plumes of tiny golden-yellow flowers in fall.",
+   "desc": {
+    "leaves": "Narrow, toothed, with 3 main veins, crowded up the fuzzy stem.",
+    "flowers": "Big cone-shaped clusters of tiny yellow flowers on arching branches.",
+    "size": "3 to 7 feet, in colonies.",
+    "habitat": "Old fields, roadsides, ditches.",
+    "season": "Blooms September to November."
+   },
+   "funFact": "Goldenrod gets blamed for hay fever, but its heavy pollen is carried by insects, not wind.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": {
+    "summary": "Goldenrod tea was a traditional remedy for kidney and urinary complaints.",
+    "hazards": "May cause allergic reactions in people sensitive to daisies or ragweed.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": true
+   }
+  },
+  "Sonchus oleraceus": {
+   "id": "sonchus-oleraceus",
+   "sci": "Sonchus oleraceus",
+   "common": "Common sow thistle",
+   "otherNames": [],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Like a tall, leafy dandelion with soft prickly-edged leaves that clasp the stem with pointed ears.",
+   "desc": {
+    "leaves": "Soft, bluish-green, lobed, with soft prickly teeth. The base wraps around the stem with pointed ears.",
+    "flowers": "Pale yellow dandelion-like heads in small clusters.",
+    "fruit": "White fluffy seed heads.",
+    "size": "1 to 4 feet; stems are hollow with milky sap.",
+    "habitat": "Gardens, vacant lots, sidewalks.",
+    "season": "Cool months; blooms winter and spring."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Young leaves are eaten raw or cooked like dandelion greens.",
+    "caution": "Older leaves are bitter. Avoid sprayed areas.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Sorghum halepense": {
+   "id": "sorghum-halepense",
+   "sci": "Sorghum halepense",
+   "common": "Johnsongrass",
+   "otherNames": [],
+   "family": "Grass family (Poaceae)",
+   "group": "grass",
+   "woody": false,
+   "weed": true,
+   "status": "invasive",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A tall, coarse grass with a white stripe down the middle of each wide leaf, and loose purplish seed heads.",
+   "desc": {
+    "leaves": "Wide (about 1 inch) with a clear white midrib running down the center.",
+    "flowers": "Large, open, purplish-red seed heads.",
+    "size": "3 to 8 feet, spreading by thick underground stems.",
+    "habitat": "Roadsides, field edges, ditches.",
+    "season": "Blooms May to October."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Can release cyanide when stressed by drought or frost, poisoning livestock."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Stellaria media": {
+   "id": "stellaria-media",
+   "sci": "Stellaria media",
+   "common": "Common chickweed",
+   "otherNames": [],
+   "family": "Pink family (Caryophyllaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "A soft, sprawling mat of small paired oval leaves and tiny white star flowers whose 5 petals look like 10.",
+   "desc": {
+    "leaves": "Small, smooth, oval with a pointed tip, in pairs.",
+    "flowers": "Tiny white stars; 5 petals, each split so deeply they look like 10.",
+    "size": "Sprawls along the ground, 4 to 16 inches long.",
+    "habitat": "Lawns, gardens, shady moist spots.",
+    "season": "Cool season, November to April."
+   },
+   "funFact": "Look for a single line of tiny hairs running down one side of the stem, switching sides at each leaf pair.",
+   "toxic": null,
+   "edible": {
+    "summary": "Tender stems and leaves are eaten raw in salads and taste like mild corn silk.",
+    "caution": "Be very sure of your ID; see the scarlet pimpernel warning.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Scarlet pimpernel",
+     "sci": "Lysimachia arvensis",
+     "dangerous": true,
+     "tell": "Scarlet pimpernel has square stems, no line of hairs, black dots under the leaves, and orange-red (or blue) flowers. It is poisonous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Taraxacum officinale": {
+   "id": "taraxacum-officinale",
+   "sci": "Taraxacum officinale",
+   "common": "Common dandelion",
+   "otherNames": [
+    "Dandelion"
+   ],
+   "family": "Aster family (Asteraceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "A flat rosette of toothy leaves, single yellow flowers on hollow stems, and fluffy seed balls.",
+   "desc": {
+    "leaves": "All from the base in a flat rosette. Deeply toothed, with teeth pointing back toward the center (the name means 'lion's tooth'). No hairs.",
+    "flowers": "One bright yellow flower head per stem. Stems are hollow, leafless and leak white milky sap.",
+    "fruit": "A round fluffy ball of seeds with tiny parachutes.",
+    "size": "2 to 12 inches.",
+    "habitat": "Lawns, roadsides, gardens, cracks in sidewalks.",
+    "season": "Blooms mostly late winter and spring, some all year."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Every part is edible: young leaves in salads or cooked as greens, flowers in fritters, and roasted roots as a coffee substitute.",
+    "caution": "Do not pick from lawns or roadsides that may have been sprayed. Older leaves are bitter.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Used traditionally as a diuretic (makes you pee more) and a digestive bitter.",
+    "hazards": "Can interact with some medicines and cause allergies in people sensitive to ragweed or daisies.",
+    "reviewed": false
+   },
+   "lookalikes": [
+    {
+     "name": "Cat's ear and sow thistle",
+     "sci": "Hypochaeris radicata / Sonchus oleraceus",
+     "dangerous": false,
+     "tell": "Cat's ear has hairy leaves and branched, solid stems. Sow thistle has leafy, branched stems with several flowers. Neither is dangerous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Taxodium distichum": {
+   "id": "taxodium-distichum",
+   "sci": "Taxodium distichum",
+   "common": "Bald cypress",
+   "otherNames": [
+    "Cypress"
+   ],
+   "family": "Cypress family (Cupressaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "A swamp tree with a swollen base, knobby 'knees' poking out of the water, and soft feathery needles.",
+   "desc": {
+    "leaves": "Flat, soft, feathery needles lined up in two rows on thin green twigs, like a fern. They turn rusty orange in fall and drop.",
+    "bark": "Reddish-brown to gray, peeling in long thin strips.",
+    "flowers": "Tiny; male flowers hang in long purplish strings in late winter.",
+    "fruit": "Round, wrinkled green cones about 1 inch across that turn brown and break apart.",
+    "size": "50 to 100 feet tall. The trunk flares out wide at the base.",
+    "habitat": "Swamps, bayous, lake edges and wet yards.",
+    "season": "Green in summer, orange in fall, bare in winter."
+   },
+   "funFact": "It is the state tree of Louisiana. It is a conifer that loses its needles every winter, which is why it is called 'bald'.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Dawn redwood",
+     "sci": "Metasequoia glyptostroboides",
+     "dangerous": false,
+     "tell": "A planted tree. Its needles sit in pairs directly across from each other; bald cypress needles alternate."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Tillandsia usneoides": {
+   "id": "tillandsia-usneoides",
+   "sci": "Tillandsia usneoides",
+   "common": "Spanish moss",
+   "otherNames": [],
+   "family": "Pineapple family (Bromeliaceae)",
+   "group": "epiphyte",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Long gray-green strands hanging like beards from live oaks and cypress.",
+   "desc": {
+    "leaves": "Thin, curly, silvery-gray threads covered in tiny scales that soak up water from the air.",
+    "flowers": "Tiny, pale green or yellow 3-petaled flowers, easy to miss.",
+    "size": "Strands up to 20 feet long.",
+    "habitat": "Hanging from oaks, cypress and other trees, especially in humid south Louisiana.",
+    "season": "All year; greener after rain."
+   },
+   "funFact": "It is not a moss and not from Spain. It is a flowering plant in the pineapple family and does not harm the trees it hangs on. Cajuns used it to stuff mattresses and in bousillage walls.",
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Toxicodendron radicans": {
+   "id": "toxicodendron-radicans",
+   "sci": "Toxicodendron radicans",
+   "common": "Poison ivy",
+   "otherNames": [],
+   "family": "Cashew family (Anacardiaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "'Leaves of three, let it be': 3 leaflets, the middle one on a longer stalk. Old vines are hairy ropes on tree trunks.",
+   "desc": {
+    "leaves": "3 leaflets. The middle leaflet has a longer stalk than the side ones. Edges can be smooth, toothed or lobed; shiny or dull. Red in fall.",
+    "bark": "Climbing vines are covered in brown hairy rootlets, like a fuzzy rope.",
+    "flowers": "Small greenish-white clusters in spring.",
+    "fruit": "Clusters of small whitish berries in late summer and winter.",
+    "size": "A ground cover, a shrub, or a vine climbing 50 feet up trees.",
+    "habitat": "Everywhere: woods, yards, fence rows, levees.",
+    "season": "All year; bare vines and roots can still cause a rash in winter."
+   },
+   "funFact": "Birds eat the berries safely and spread the seeds. Only people (and some primates) get the rash.",
+   "toxic": {
+    "level": "skin-irritant",
+    "note": "All parts contain urushiol, an oil that causes an itchy, blistering rash. Wash skin with soap and cool water soon after touching. Never burn it: the smoke can harm your lungs."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Virginia creeper",
+     "sci": "Parthenocissus quinquefolia",
+     "dangerous": false,
+     "tell": "Virginia creeper has 5 leaflets spreading from one point like a hand, not 3."
+    },
+    {
+     "name": "Box elder seedlings",
+     "sci": "Acer negundo",
+     "dangerous": false,
+     "tell": "Box elder leaves are in pairs across from each other; poison ivy leaves alternate."
+    },
+    {
+     "name": "Dewberry and blackberry",
+     "sci": "Rubus",
+     "dangerous": false,
+     "tell": "Blackberry and dewberry stems have prickles; poison ivy stems never do."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Tradescantia ohiensis": {
+   "id": "tradescantia-ohiensis",
+   "sci": "Tradescantia ohiensis",
+   "common": "Ohio spiderwort",
+   "otherNames": [
+    "Spiderwort"
+   ],
+   "family": "Spiderwort family (Commelinaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Long grass-like leaves and clusters of 3-petaled blue-purple flowers with fuzzy yellow centers.",
+   "desc": {
+    "leaves": "Long, narrow, folded, bluish with a waxy coating.",
+    "flowers": "3 triangular petals, blue to purple (sometimes pink), with hairy purple threads and yellow tips. Each flower lasts one morning.",
+    "size": "1 to 3 feet.",
+    "habitat": "Roadsides, fields, open woods.",
+    "season": "Blooms March to June."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Triadica sebifera": {
+   "id": "triadica-sebifera",
+   "sci": "Triadica sebifera",
+   "common": "Chinese tallow",
+   "otherNames": [
+    "Popcorn tree"
+   ],
+   "family": "Spurge family (Euphorbiaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Diamond- or heart-shaped leaves with a long pointed tip, and white 'popcorn' seeds in fall.",
+   "desc": {
+    "leaves": "Shaped like a diamond or a wide heart with a long thin tip, on a long stem. Turn brilliant red, orange and purple in fall.",
+    "bark": "Gray, with shallow cracks.",
+    "flowers": "Long dangling yellow-green spikes in spring.",
+    "fruit": "3-part capsules that open to show 3 waxy white seeds that look like popcorn.",
+    "size": "20 to 40 feet.",
+    "habitat": "Everywhere: ditches, fields, prairies, marsh edges, yards.",
+    "season": "Fall color in November; white seeds through winter."
+   },
+   "funFact": "Brought from China for its seed wax, it now takes over Louisiana's coastal prairies. Removing it helps native plants.",
+   "toxic": {
+    "level": "poisonous",
+    "note": "Sap, leaves and seeds are poisonous to people and can upset the stomach. The milky sap can irritate skin."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Trifolium incarnatum": {
+   "id": "trifolium-incarnatum",
+   "sci": "Trifolium incarnatum",
+   "common": "Crimson clover",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": false,
+   "status": "non-native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Long, cone-shaped, blood-red flower heads on fuzzy stems.",
+   "desc": {
+    "leaves": "3 fuzzy, rounded leaflets.",
+    "flowers": "Upright, elongated heads, 1 to 2 inches, of bright crimson flowers.",
+    "size": "8 to 20 inches.",
+    "habitat": "Planted along highways and in pastures; spreads to roadsides.",
+    "season": "Blooms March to May."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Trifolium repens": {
+   "id": "trifolium-repens",
+   "sci": "Trifolium repens",
+   "common": "White clover",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "non-native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Three round leaflets, often with a pale V mark, and round white flower heads in lawns.",
+   "desc": {
+    "leaves": "3 rounded leaflets, often with a whitish 'V' band. A rare leaf has 4.",
+    "flowers": "Round white to pinkish heads, about 1 inch across, made of many tiny pea flowers.",
+    "size": "2 to 6 inches tall, creeping along the ground.",
+    "habitat": "Lawns, parks, roadsides.",
+    "season": "Blooms spring and summer."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Flowers and young leaves are edible, raw or cooked, and flowers make a sweet tea.",
+    "caution": "Eat in small amounts; large amounts can cause bloating.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": false,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Typha latifolia": {
+   "id": "typha-latifolia",
+   "sci": "Typha latifolia",
+   "common": "Broadleaf cattail",
+   "otherNames": [
+    "Cattail"
+   ],
+   "family": "Cattail family (Typhaceae)",
+   "group": "water",
+   "woody": false,
+   "weed": false,
+   "status": "native",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Tall flat leaves and a brown sausage-shaped head on a stalk in marshes.",
+   "desc": {
+    "leaves": "Long, flat, sword-like, about 1 inch wide, spongy inside.",
+    "flowers": "A brown velvety 'hot dog' (female flowers) with a skinny spike of yellow pollen flowers just above, touching it.",
+    "size": "4 to 9 feet.",
+    "habitat": "Marshes, ditches, pond edges.",
+    "season": "Brown heads summer and fall, bursting into fluff in winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Young shoots are eaten like cucumber or cooked, the pollen is used as flour, and the roots hold starch.",
+    "caution": "Harvest only from clean water. Young shoots can be confused with poisonous irises.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Louisiana irises",
+     "sci": "Iris",
+     "dangerous": true,
+     "tell": "Before flowering, iris leaves look similar but are flat fans with no cattail smell, and they lack the cattail's spongy inside. Irises are poisonous."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Ulmus alata": {
+   "id": "ulmus-alata",
+   "sci": "Ulmus alata",
+   "common": "Winged elm",
+   "otherNames": [],
+   "family": "Elm family (Ulmaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 3,
+   "views": [
+    "whole",
+    "leaf",
+    "bark"
+   ],
+   "spotIt": "Twigs with two flat corky 'wings' along their sides, and small elm leaves.",
+   "desc": {
+    "leaves": "Small (1 to 3 inches), double-toothed, lopsided at the base.",
+    "bark": "Gray-brown with flat ridges. Twigs have wide corky wings on two sides.",
+    "fruit": "Tiny fuzzy oval seeds with a notch, in late winter.",
+    "size": "30 to 50 feet.",
+    "habitat": "Dry woods, fence rows, pastures.",
+    "season": "Leaves drop in fall; corky wings are easiest to see in winter."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Sweetgum",
+     "sci": "Liquidambar styraciflua",
+     "dangerous": false,
+     "tell": "Sweetgum twigs can also be corky, but its leaves are star-shaped."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Ulmus americana": {
+   "id": "ulmus-americana",
+   "sci": "Ulmus americana",
+   "common": "American elm",
+   "otherNames": [],
+   "family": "Elm family (Ulmaceae)",
+   "group": "tree",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 4,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "Double-toothed leaves with a lopsided base, and a vase-shaped crown.",
+   "desc": {
+    "leaves": "3 to 6 inches, rough on top, with double teeth (big teeth with small teeth on them) and a lopsided base.",
+    "bark": "Gray with interlacing ridges; a cut piece shows layers of brown and white.",
+    "fruit": "Flat, round, papery seeds with a notch at the tip, in late winter.",
+    "size": "60 to 80 feet, branching into a vase shape.",
+    "habitat": "Bottomlands, stream sides, old yards.",
+    "season": "Seeds in February and March."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": false,
+    "medicinal": false
+   }
+  },
+  "Viola sororia": {
+   "id": "viola-sororia",
+   "sci": "Viola sororia",
+   "common": "Common blue violet",
+   "otherNames": [],
+   "family": "Violet family (Violaceae)",
+   "group": "wildflower",
+   "woody": false,
+   "weed": true,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "flower"
+   ],
+   "spotIt": "Heart-shaped leaves with scalloped edges and purple violet flowers, low in lawns and woods.",
+   "desc": {
+    "leaves": "Heart-shaped with round teeth, on long stems from the base.",
+    "flowers": "Purple-blue (sometimes white with purple veins), 5 petals, the side petals bearded.",
+    "size": "3 to 8 inches.",
+    "habitat": "Lawns, woods, shady yards.",
+    "season": "Blooms February to April."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Leaves and flowers are edible raw or cooked. Flowers are pretty in salads and candied.",
+    "caution": "Do not confuse with plants that have heart-shaped leaves but different flowers. Eat only violets you are sure of.",
+    "reviewed": false
+   },
+   "medicinal": {
+    "summary": "Used traditionally in teas and poultices for coughs and skin irritations.",
+    "hazards": "Roots and seeds can cause vomiting.",
+    "reviewed": false
+   },
+   "lookalikes": [],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": false,
+    "herbaceous": true,
+    "weed": true,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": true
+   }
+  },
+  "Vitis rotundifolia": {
+   "id": "vitis-rotundifolia",
+   "sci": "Vitis rotundifolia",
+   "common": "Muscadine",
+   "otherNames": [
+    "Scuppernong",
+    "Wild grape"
+   ],
+   "family": "Grape family (Vitaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "native",
+   "ease": 2,
+   "views": [
+    "whole",
+    "leaf",
+    "bark",
+    "fruit"
+   ],
+   "spotIt": "A grape vine with small, round, coarsely toothed leaves and thick-skinned grapes in late summer.",
+   "desc": {
+    "leaves": "Round to heart-shaped, 2 to 4 inches, with big even teeth. Shiny on both sides.",
+    "bark": "Smooth with small bumps on older vines (not shreddy like other grapes).",
+    "fruit": "Large round grapes, dark purple or bronze, in small loose bunches. Thick skin.",
+    "size": "Climbs 60 to 100 feet into trees.",
+    "habitat": "Woods edges, fence rows, yards.",
+    "season": "Fruit ripens August to September."
+   },
+   "funFact": null,
+   "toxic": null,
+   "edible": {
+    "summary": "Ripe muscadines are sweet and musky, eaten fresh or made into jelly and wine.",
+    "caution": "Be sure of your grape. Several poisonous vines have similar dark berries.",
+    "reviewed": false
+   },
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "Carolina snailseed",
+     "sci": "Cocculus carolinus",
+     "dangerous": true,
+     "tell": "Snailseed has smooth-edged, heart-shaped leaves (not toothed) and small red berries with a curled seed inside like a snail shell. Do not eat it."
+    },
+    {
+     "name": "Virginia creeper",
+     "sci": "Parthenocissus quinquefolia",
+     "dangerous": true,
+     "tell": "Virginia creeper berries are poisonous; its leaves are split into 5 leaflets."
+    },
+    {
+     "name": "Pepper vine",
+     "sci": "Nekemias arborea",
+     "dangerous": false,
+     "tell": "Pepper vine has leaves divided many times into small leaflets, and its berries are not edible."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-rated",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": false,
+    "native": true,
+    "edible": true,
+    "medicinal": false
+   }
+  },
+  "Wisteria sinensis": {
+   "id": "wisteria-sinensis",
+   "sci": "Wisteria sinensis",
+   "common": "Chinese wisteria",
+   "otherNames": [],
+   "family": "Pea family (Fabaceae)",
+   "group": "vine",
+   "woody": true,
+   "weed": false,
+   "status": "invasive",
+   "ease": 1,
+   "views": [
+    "whole",
+    "leaf",
+    "flower",
+    "fruit"
+   ],
+   "spotIt": "Long hanging clusters of fragrant lavender flowers draping over trees in early spring.",
+   "desc": {
+    "leaves": "Compound, 7 to 13 leaflets.",
+    "bark": "Thick, twisting, smooth gray vines that can strangle trees.",
+    "flowers": "Hanging clusters up to a foot long of lavender pea flowers, very fragrant.",
+    "fruit": "Velvety, flattened pods.",
+    "size": "Climbs 40 feet or more.",
+    "habitat": "Old home sites, woods edges, roadsides.",
+    "season": "Blooms March to April."
+   },
+   "funFact": null,
+   "toxic": {
+    "level": "poisonous",
+    "note": "Seeds and pods are poisonous, especially to children."
+   },
+   "edible": null,
+   "medicinal": null,
+   "lookalikes": [
+    {
+     "name": "American wisteria",
+     "sci": "Wisteria frutescens",
+     "dangerous": false,
+     "tell": "The native wisteria blooms later (April to May) with shorter, denser clusters and smooth pods. It is not invasive."
+    }
+   ],
+   "curated": true,
+   "inatTaxonId": null,
+   "photos": [],
+   "cValue": null,
+   "cNote": "not-native",
+   "categories": {
+    "woody": true,
+    "herbaceous": false,
+    "weed": false,
+    "invasive": true,
+    "native": false,
+    "edible": false,
+    "medicinal": false
+   }
+  }
+ }
+}
