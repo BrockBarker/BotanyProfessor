@@ -1,0 +1,16 @@
+{
+  "state": "LA",
+  "note": "Louisiana pilot. Each region is the area around a USPS sectional center (the first 3 digits of a zip code). The builder searches iNaturalist within radiusKm of the center point.",
+  "inatPlaceName": "Louisiana, US",
+  "regions": [
+    { "id": "la-new-orleans", "name": "Greater New Orleans", "zip3": ["700", "701"], "lat": 29.95, "lng": -90.07, "radiusKm": 50 },
+    { "id": "la-houma", "name": "Houma and Thibodaux", "zip3": ["703"], "lat": 29.65, "lng": -90.75, "radiusKm": 55 },
+    { "id": "la-northshore", "name": "Northshore and Hammond", "zip3": ["704"], "lat": 30.50, "lng": -90.15, "radiusKm": 55 },
+    { "id": "la-acadiana", "name": "Acadiana (Lafayette area)", "zip3": ["705"], "lat": 30.22, "lng": -92.02, "radiusKm": 60 },
+    { "id": "la-lake-charles", "name": "Lake Charles and Southwest", "zip3": ["706"], "lat": 30.23, "lng": -93.22, "radiusKm": 60 },
+    { "id": "la-baton-rouge", "name": "Baton Rouge area", "zip3": ["707", "708"], "lat": 30.45, "lng": -91.15, "radiusKm": 55 },
+    { "id": "la-shreveport", "name": "Shreveport and Northwest", "zip3": ["710", "711"], "lat": 32.52, "lng": -93.75, "radiusKm": 70 },
+    { "id": "la-monroe", "name": "Monroe and Northeast", "zip3": ["712"], "lat": 32.51, "lng": -92.12, "radiusKm": 70 },
+    { "id": "la-alexandria", "name": "Alexandria and Central", "zip3": ["713", "714"], "lat": 31.31, "lng": -92.45, "radiusKm": 70 }
+  ]
+}

@@ -1,0 +1,192 @@
+// Spaced repetition and the "reliably known" rule. Pure functions, no React, so
+// they can be unit tested with plain Node.
+//
+// Scheduling is a Leitner box system: each right answer moves a plant up a box and
+// pushes it further out (same session, 1 day, 3, 7, 21, 60 days). A "not yet"
+// drops it to box 1: it comes back later this session and again tomorrow.
+//
+// "Reliably known" is separate from scheduling. A plant is known once you have
+// named it correctly from enough different views (whole plant, leaves, bark,
+// flower, fruit), and each view only counts on a different day: at most one new
+// step per plant per day. Getting a view wrong takes that view's step away again.
+
+import type { EarnedStep, Plant, PlantProgress, Photo, View } from './types';
+
+export const INTERVAL_DAYS = [0, 1, 3, 7, 21, 60];
+export const MAX_BOX = INTERVAL_DAYS.length - 1;
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+export const VIEW_LABEL: Record<View, string> = {
+  whole: 'Whole plant',
+  leaf: 'Leaves',
+  bark: 'Bark',
+  flower: 'Flower',
+  fruit: 'Fruit',
+};
+
+/** Local calendar day, YYYY-MM-DD. */
+export function dayOf(ms: number): string {
+  const d = new Date(ms);
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${d.getFullYear()}-${m}-${day}`;
+}
+
+/** Start of the local day `days` days after the day containing `ms`. */
+export function startOfDayPlus(ms: number, days: number): number {
+  const d = new Date(ms);
+  d.setHours(0, 0, 0, 0);
+  d.setDate(d.getDate() + days);
+  return d.getTime();
+}
+
+export function labeledViews(plant: Plant): View[] {
+  const seen = new Set<View>();
+  for (const p of plant.photos) if (p.view) seen.add(p.view);
+  return [...seen];
+}
+
+/**
+ * The different things a quiz can show for a plant. A labeled view ("leaf") is one
+ * key; each unlabeled photo is its own key; with no photos at all the quiz uses the
+ * written clue.
+ */
+export function quizKeys(plant: Plant): string[] {
+  const keys: string[] = labeledViews(plant).map((v) => `view:${v}`);
+  for (const p of plant.photos) if (!p.view) keys.push(`photo:${p.id}`);
+  return keys.length ? keys : ['clue'];
+}
+
+/** How many separate correct views (on separate days) make a plant "known". */
+export function requiredSteps(plant: Plant): number {
+  return Math.min(3, Math.max(2, labeledViews(plant).length));
+}
+
+export function isKnown(p: PlantProgress | undefined, plant: Plant): boolean {
+  return !!p && p.earned.length >= requiredSteps(plant);
+}
+
+export function photosForKey(plant: Plant, key: string): Photo[] {
+  if (key.startsWith('view:')) {
+    const v = key.slice(5);
+    return plant.photos.filter((p) => p.view === v);
+  }
+  if (key.startsWith('photo:')) {
+    const id = key.slice(6);
+    return plant.photos.filter((p) => p.id === id);
+  }
+  return [];
+}
+
+/** Best photos to introduce a plant: whole plant first, then a flower or fruit. */
+export function introPhotos(plant: Plant): Photo[] {
+  const order: (View | null)[] = ['whole', 'flower', 'fruit', 'leaf', null, 'bark'];
+  const sorted = [...plant.photos].sort((a, b) => order.indexOf(a.view) - order.indexOf(b.view));
+  const first = sorted[0];
+  const second = sorted.find((p) => p !== first && p.view !== first?.view) ?? sorted[1];
+  return [first, second].filter(Boolean) as Photo[];
+}
+
+function earnedKeys(p: PlantProgress): Set<string> {
+  return new Set(p.earned.map((e) => e.key));
+}
+
+/**
+ * Pick what to show next: a view the person has not mastered yet, avoiding a repeat
+ * of the last thing shown. `rand` is injectable for tests.
+ */
+export function chooseQuizKey(plant: Plant, p: PlantProgress | undefined, rand: () => number = Math.random): string {
+  const keys = quizKeys(plant);
+  const done = p ? earnedKeys(p) : new Set<string>();
+  const notDone = keys.filter((k) => !done.has(k));
+  let pool = notDone.length ? notDone : keys;
+  if (pool.length > 1 && p?.lastKey) pool = pool.filter((k) => k !== p.lastKey);
+  // Labeled views first: they teach the most.
+  const views = pool.filter((k) => k.startsWith('view:'));
+  if (views.length) pool = views;
+  return pool[Math.floor(rand() * pool.length)] ?? keys[0];
+}
+
+export function introduce(sci: string, now: number): PlantProgress {
+  return { sci, introducedOn: dayOf(now), box: 0, due: now, lastSeen: now, lastKey: null, earned: [], correct: 0, wrong: 0 };
+}
+
+/** Record one answer. Returns a new progress object. */
+export function grade(plant: Plant, prev: PlantProgress, key: string, correct: boolean, now: number): PlantProgress {
+  const today = dayOf(now);
+  const p: PlantProgress = { ...prev, earned: [...prev.earned], lastSeen: now, lastKey: key };
+  if (correct) {
+    p.correct += 1;
+    p.box = Math.min(MAX_BOX, p.box + 1);
+    p.due = startOfDayPlus(now, INTERVAL_DAYS[p.box]);
+    const alreadyToday = p.earned.some((e) => e.day === today);
+    if (!alreadyToday) {
+      const done = earnedKeys(p);
+      const allKeysDone = quizKeys(plant).every((k) => done.has(k));
+      if (!done.has(key)) p.earned.push({ key, day: today });
+      else if (allKeysDone) p.earned.push({ key: `day:${today}`, day: today });
+    }
+  } else {
+    p.wrong += 1;
+    p.box = 1;
+    p.due = startOfDayPlus(now, 1);
+    p.earned = p.earned.filter((e: EarnedStep) => e.key !== key);
+  }
+  return p;
+}
+
+export type QueueItem = { sci: string; mode: 'intro' | 'quiz' };
+
+export type SessionPlan = { queue: QueueItem[]; dueCount: number; newCount: number };
+
+/**
+ * Build today's session. Due reviews come first; new plants unlock only while the
+ * pile of plants still being learned stays small, so known plants have to pile up
+ * before more new ones arrive.
+ */
+export function planSession(
+  deck: string[],
+  plants: Record<string, Plant>,
+  progress: Record<string, PlantProgress>,
+  now: number,
+  opts: { maxReviews?: number; maxNew?: number; maxLearning?: number } = {},
+): SessionPlan {
+  const maxReviews = opts.maxReviews ?? 20;
+  const maxNew = opts.maxNew ?? 5;
+  const maxLearning = opts.maxLearning ?? 12;
+
+  const inDeck = deck.filter((sci) => plants[sci]);
+  const due = inDeck
+    .filter((sci) => progress[sci] && progress[sci].due <= now)
+    .sort((a, b) => progress[a].due - progress[b].due)
+    .slice(0, maxReviews);
+
+  const learning = inDeck.filter((sci) => progress[sci] && !isKnown(progress[sci], plants[sci])).length;
+  let newSlots = Math.max(0, Math.min(maxNew, maxLearning - learning));
+  if (due.length >= 15) newSlots = Math.min(newSlots, 1);
+  const fresh = inDeck.filter((sci) => !progress[sci]).slice(0, newSlots);
+
+  // Spread new plants through the reviews so the session does not start with a wall of new names.
+  const queue: QueueItem[] = due.map((sci) => ({ sci, mode: 'quiz' as const }));
+  fresh.forEach((sci, i) => {
+    const at = Math.min(queue.length, i * 3);
+    queue.splice(at, 0, { sci, mode: 'intro' });
+  });
+  return { queue, dueCount: due.length, newCount: fresh.length };
+}
+
+/** Where to put a plant back into the running queue. */
+export function requeue(queue: QueueItem[], item: QueueItem, gap: number): QueueItem[] {
+  const next = [...queue];
+  next.splice(Math.min(gap, next.length), 0, item);
+  return next;
+}
+
+export function nextDueLabel(p: PlantProgress | undefined, now: number): string {
+  if (!p) return 'New';
+  const days = Math.round((startOfDayPlus(p.due, 0) - startOfDayPlus(now, 0)) / DAY_MS);
+  if (p.due <= now) return 'Due now';
+  if (days <= 0) return 'Later today';
+  if (days === 1) return 'Tomorrow';
+  return `In ${days} days`;
+}

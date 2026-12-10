@@ -1,0 +1,107 @@
+# Botany Professor
+
+Learn the plants around you. Enter a zip code and get a deck of flash cards for the
+plants that grow near you, easiest and most common first. Swipe right if you know it,
+left if you don't yet; spaced repetition brings each plant back at the right time.
+
+This is the first version: a **Louisiana pilot** (zip codes 700 to 714, nine regional
+decks, 128 hand-written plant cards).
+
+## What's in it
+
+- **Zip code to deck.** The first three digits of a Louisiana zip pick one of nine
+  regions. Each region's deck lists the written-up plants that people actually
+  photograph there on iNaturalist, ordered easy and common first.
+- **Flash cards.** Front: one or two photos of a single view (whole plant, leaves,
+  bark, flower or fruit) and "Do you know this one?". Tap to see the back: name,
+  family, native / non-native / invasive badge, C-value with a plain meaning, a
+  "how to spot it" line, a description list, a fun fact and look-alikes.
+- **Safety.** Food and medicine sections stay closed until tapped and open with
+  "Never eat or use a wild plant based on this app. Check with a local expert first."
+  Poisonous plants carry a badge on the card front and a Poison Control link.
+  Dangerous look-alikes get a red side-by-side warning card. Medicinal text describes
+  traditional use and hazards only, never doses. Kid mode hides food and medicine.
+- **Spaced repetition** (`src/lib/srs.ts`). Leitner boxes: right = longer gap
+  (1, 3, 7, 21, 60 days); "not yet" = back later this session and again tomorrow.
+  New plants unlock only while fewer than 12 plants are still being learned.
+- **"Reliably known"** means you named the plant correctly from several different
+  views (3 when the plant has photos of 3+ views, otherwise 2), on different days:
+  at most one new view counts per plant per day, and a wrong answer on a view takes
+  that view away again.
+- **Progress and goals, in the app only** (`src/lib/progress.ts`). Species you can ID,
+  levels at 10 / 25 / 50 / 100 / 200 species, streaks, percent of your local list
+  known overall ("you know 30% of your local plant species") and by category
+  (trees and woody, herbaceous, weeds, invasives, natives, edibles, medicinals).
+  No push notifications.
+- **Works offline** once installed: decks and text are bundled; photos are cached
+  after first view and the next cards are prefetched.
+
+## Run it on your phone
+
+1. Install **Expo Go** from the App Store or Google Play.
+2. On your Mac (Node 20 or newer):
+
+   ```bash
+   git clone https://github.com/BrockBarker/BotanyProfessor.git
+   cd BotanyProfessor
+   npm install
+   npm run build-decks     # downloads sighting counts and photos, about 10 to 15 minutes the first time
+   npx expo start
+   ```
+
+3. Scan the QR code with your phone's camera (iPhone) or with Expo Go (Android).
+   The phone and Mac need to be on the same Wi-Fi.
+
+Skipping `npm run build-decks` still works: the repo ships a preview build of the
+data with no photos, and cards show a written clue instead.
+
+## Plant data: the deck builder
+
+`builder/build-decks.mjs` runs ahead of time, never on users' phones, so we stay
+well inside iNaturalist's request limits (it waits about a second between requests
+and caches every response in `builder/.cache/`).
+
+It writes `src/data/species.json`, `src/data/decks.json` and `src/data/regions.json`,
+plus `builder/out/report.md` (which common local plants still need writing up, and
+which have no usable photo) and `builder/out/photo-review.html`.
+
+- **Photo licenses.** Only public domain, CC0, CC BY and CC BY-SA photos are kept.
+  Anything noncommercial (NC), no-derivatives (ND) or all-rights-reserved is dropped,
+  so the app can be sold. Every photo shows its credit and license on the card, and
+  tapping the credit opens the original.
+- **Photo views.** Flower and fruit photos are found through iNaturalist's
+  phenology annotations. Other photos start unsorted. Open
+  `builder/out/photo-review.html`, label each photo (whole plant, leaf, bark, flower,
+  fruit, or exclude), and paste the result into `content/photo-tags.json`.
+- **C-values.** Drop a list at `content/fqa/louisiana.csv` (see
+  `content/fqa/README.md`). Until then natives show "not rated here yet" and
+  non-natives show "none".
+- Options: `--offline`, `--regions la-acadiana,la-baton-rouge`, `--include-uncurated`,
+  `--max 150`.
+
+## Plant content
+
+`content/species/*.json` holds our own plain-language text for each plant. See
+`content/README.md` for the format and writing rules. **All of it is a draft until a
+botanist reviews it**, edible and medicinal sections especially; the app says so on
+those sections.
+
+## Development
+
+```bash
+npm test            # unit tests for scheduling, progress, and the builder
+npm run typecheck
+npx expo lint
+npx expo start --web   # quick look in a browser
+```
+
+Code map: screens in `src/app/`, components in `src/components/`, logic in `src/lib/`.
+
+## Before charging for it
+
+- Confirm with iNaturalist that using sighting counts in a paid app is fine (or
+  switch to GBIF downloads filtered to CC0 / CC BY records).
+- Get permission for any C-value list and invasive list we bundle.
+- Botanist review of every card, especially food, medicine and look-alikes.
+- Plants of Louisiana (USGS) photos are public domain and would fill photo gaps; that
+  source is not wired in yet.

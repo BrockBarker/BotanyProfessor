@@ -1,0 +1,4658 @@
+{
+ "builtAt": "2026-12-10T21:27:42.765Z",
+ "decks": {
+  "la-new-orleans": {
+   "name": "Greater New Orleans",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-houma": {
+   "name": "Houma and Thibodaux",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-northshore": {
+   "name": "Northshore and Hammond",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-acadiana": {
+   "name": "Acadiana (Lafayette area)",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-lake-charles": {
+   "name": "Lake Charles and Southwest",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-baton-rouge": {
+   "name": "Baton Rouge area",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-shreveport": {
+   "name": "Shreveport and Northwest",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-monroe": {
+   "name": "Monroe and Northeast",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  },
+  "la-alexandria": {
+   "name": "Alexandria and Central",
+   "species": [
+    {
+     "sci": "Albizia julibrissin",
+     "count": 0
+    },
+    {
+     "sci": "Asclepias tuberosa",
+     "count": 0
+    },
+    {
+     "sci": "Callicarpa americana",
+     "count": 0
+    },
+    {
+     "sci": "Campsis radicans",
+     "count": 0
+    },
+    {
+     "sci": "Cercis canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Colocasia esculenta",
+     "count": 0
+    },
+    {
+     "sci": "Gaillardia pulchella",
+     "count": 0
+    },
+    {
+     "sci": "Hibiscus moscheutos",
+     "count": 0
+    },
+    {
+     "sci": "Lagerstroemia indica",
+     "count": 0
+    },
+    {
+     "sci": "Lamium amplexicaule",
+     "count": 0
+    },
+    {
+     "sci": "Lantana camara",
+     "count": 0
+    },
+    {
+     "sci": "Liquidambar styraciflua",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera japonica",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia grandiflora",
+     "count": 0
+    },
+    {
+     "sci": "Nelumbo lutea",
+     "count": 0
+    },
+    {
+     "sci": "Oenothera speciosa",
+     "count": 0
+    },
+    {
+     "sci": "Passiflora incarnata",
+     "count": 0
+    },
+    {
+     "sci": "Phoradendron leucarpum",
+     "count": 0
+    },
+    {
+     "sci": "Phytolacca americana",
+     "count": 0
+    },
+    {
+     "sci": "Platanus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Pleopeltis polypodioides",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia crassipes",
+     "count": 0
+    },
+    {
+     "sci": "Quercus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Rudbeckia hirta",
+     "count": 0
+    },
+    {
+     "sci": "Sabal minor",
+     "count": 0
+    },
+    {
+     "sci": "Taraxacum officinale",
+     "count": 0
+    },
+    {
+     "sci": "Taxodium distichum",
+     "count": 0
+    },
+    {
+     "sci": "Tillandsia usneoides",
+     "count": 0
+    },
+    {
+     "sci": "Toxicodendron radicans",
+     "count": 0
+    },
+    {
+     "sci": "Triadica sebifera",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium incarnatum",
+     "count": 0
+    },
+    {
+     "sci": "Trifolium repens",
+     "count": 0
+    },
+    {
+     "sci": "Typha latifolia",
+     "count": 0
+    },
+    {
+     "sci": "Wisteria sinensis",
+     "count": 0
+    },
+    {
+     "sci": "Acer rubrum",
+     "count": 0
+    },
+    {
+     "sci": "Alternanthera philoxeroides",
+     "count": 0
+    },
+    {
+     "sci": "Arundinaria gigantea",
+     "count": 0
+    },
+    {
+     "sci": "Bidens alba",
+     "count": 0
+    },
+    {
+     "sci": "Carya illinoinensis",
+     "count": 0
+    },
+    {
+     "sci": "Cephalanthus occidentalis",
+     "count": 0
+    },
+    {
+     "sci": "Chamaecrista fasciculata",
+     "count": 0
+    },
+    {
+     "sci": "Cinnamomum camphora",
+     "count": 0
+    },
+    {
+     "sci": "Cirsium horridulum",
+     "count": 0
+    },
+    {
+     "sci": "Citrus trifoliata",
+     "count": 0
+    },
+    {
+     "sci": "Coreopsis lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Cornus florida",
+     "count": 0
+    },
+    {
+     "sci": "Daucus carota",
+     "count": 0
+    },
+    {
+     "sci": "Dioscorea bulbifera",
+     "count": 0
+    },
+    {
+     "sci": "Eriobotrya japonica",
+     "count": 0
+    },
+    {
+     "sci": "Erythrina herbacea",
+     "count": 0
+    },
+    {
+     "sci": "Eupatorium capillifolium",
+     "count": 0
+    },
+    {
+     "sci": "Galium aparine",
+     "count": 0
+    },
+    {
+     "sci": "Gelsemium sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Gleditsia triacanthos",
+     "count": 0
+    },
+    {
+     "sci": "Hydrocotyle umbellata",
+     "count": 0
+    },
+    {
+     "sci": "Ilex opaca",
+     "count": 0
+    },
+    {
+     "sci": "Ilex vomitoria",
+     "count": 0
+    },
+    {
+     "sci": "Juniperus virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum sinense",
+     "count": 0
+    },
+    {
+     "sci": "Lobelia cardinalis",
+     "count": 0
+    },
+    {
+     "sci": "Lonicera sempervirens",
+     "count": 0
+    },
+    {
+     "sci": "Lygodium japonicum",
+     "count": 0
+    },
+    {
+     "sci": "Malvaviscus arboreus",
+     "count": 0
+    },
+    {
+     "sci": "Melia azedarach",
+     "count": 0
+    },
+    {
+     "sci": "Monarda punctata",
+     "count": 0
+    },
+    {
+     "sci": "Morella cerifera",
+     "count": 0
+    },
+    {
+     "sci": "Muhlenbergia capillaris",
+     "count": 0
+    },
+    {
+     "sci": "Nandina domestica",
+     "count": 0
+    },
+    {
+     "sci": "Nymphaea odorata",
+     "count": 0
+    },
+    {
+     "sci": "Parthenocissus quinquefolia",
+     "count": 0
+    },
+    {
+     "sci": "Pinus palustris",
+     "count": 0
+    },
+    {
+     "sci": "Pinus taeda",
+     "count": 0
+    },
+    {
+     "sci": "Plantago lanceolata",
+     "count": 0
+    },
+    {
+     "sci": "Pontederia cordata",
+     "count": 0
+    },
+    {
+     "sci": "Pueraria montana",
+     "count": 0
+    },
+    {
+     "sci": "Quercus nigra",
+     "count": 0
+    },
+    {
+     "sci": "Quercus phellos",
+     "count": 0
+    },
+    {
+     "sci": "Rubus trivialis",
+     "count": 0
+    },
+    {
+     "sci": "Salix nigra",
+     "count": 0
+    },
+    {
+     "sci": "Salvia lyrata",
+     "count": 0
+    },
+    {
+     "sci": "Sambucus canadensis",
+     "count": 0
+    },
+    {
+     "sci": "Sassafras albidum",
+     "count": 0
+    },
+    {
+     "sci": "Saururus cernuus",
+     "count": 0
+    },
+    {
+     "sci": "Sesbania punicea",
+     "count": 0
+    },
+    {
+     "sci": "Solidago altissima",
+     "count": 0
+    },
+    {
+     "sci": "Sorghum halepense",
+     "count": 0
+    },
+    {
+     "sci": "Tradescantia ohiensis",
+     "count": 0
+    },
+    {
+     "sci": "Viola sororia",
+     "count": 0
+    },
+    {
+     "sci": "Vitis rotundifolia",
+     "count": 0
+    },
+    {
+     "sci": "Acer negundo",
+     "count": 0
+    },
+    {
+     "sci": "Allium canadense",
+     "count": 0
+    },
+    {
+     "sci": "Ambrosia artemisiifolia",
+     "count": 0
+    },
+    {
+     "sci": "Baccharis halimifolia",
+     "count": 0
+    },
+    {
+     "sci": "Bignonia capreolata",
+     "count": 0
+    },
+    {
+     "sci": "Celtis laevigata",
+     "count": 0
+    },
+    {
+     "sci": "Cynodon dactylon",
+     "count": 0
+    },
+    {
+     "sci": "Cyperus rotundus",
+     "count": 0
+    },
+    {
+     "sci": "Diospyros virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Erigeron philadelphicus",
+     "count": 0
+    },
+    {
+     "sci": "Geranium carolinianum",
+     "count": 0
+    },
+    {
+     "sci": "Imperata cylindrica",
+     "count": 0
+    },
+    {
+     "sci": "Iris fulva",
+     "count": 0
+    },
+    {
+     "sci": "Ligustrum lucidum",
+     "count": 0
+    },
+    {
+     "sci": "Magnolia virginiana",
+     "count": 0
+    },
+    {
+     "sci": "Morus rubra",
+     "count": 0
+    },
+    {
+     "sci": "Nekemias arborea",
+     "count": 0
+    },
+    {
+     "sci": "Nuttallanthus texanus",
+     "count": 0
+    },
+    {
+     "sci": "Osmunda spectabilis",
+     "count": 0
+    },
+    {
+     "sci": "Osmundastrum cinnamomeum",
+     "count": 0
+    },
+    {
+     "sci": "Paspalum notatum",
+     "count": 0
+    },
+    {
+     "sci": "Phyla nodiflora",
+     "count": 0
+    },
+    {
+     "sci": "Populus deltoides",
+     "count": 0
+    },
+    {
+     "sci": "Prunus angustifolia",
+     "count": 0
+    },
+    {
+     "sci": "Prunus caroliniana",
+     "count": 0
+    },
+    {
+     "sci": "Prunus serotina",
+     "count": 0
+    },
+    {
+     "sci": "Quercus falcata",
+     "count": 0
+    },
+    {
+     "sci": "Rhus copallinum",
+     "count": 0
+    },
+    {
+     "sci": "Rosa bracteata",
+     "count": 0
+    },
+    {
+     "sci": "Salvinia molesta",
+     "count": 0
+    },
+    {
+     "sci": "Sisyrinchium angustifolium",
+     "count": 0
+    },
+    {
+     "sci": "Smilax bona-nox",
+     "count": 0
+    },
+    {
+     "sci": "Sonchus oleraceus",
+     "count": 0
+    },
+    {
+     "sci": "Stellaria media",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus alata",
+     "count": 0
+    },
+    {
+     "sci": "Cicuta maculata",
+     "count": 0
+    },
+    {
+     "sci": "Fraxinus pennsylvanica",
+     "count": 0
+    },
+    {
+     "sci": "Nyssa sylvatica",
+     "count": 0
+    },
+    {
+     "sci": "Ulmus americana",
+     "count": 0
+    }
+   ]
+  }
+ }
+}

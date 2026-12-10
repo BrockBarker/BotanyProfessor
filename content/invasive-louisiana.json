@@ -1,0 +1,14 @@
+{
+  "note": "Plants marked invasive in the app even when they are not in our hand-written content. Draft list for review; confirm against the Louisiana Department of Wildlife and Fisheries and LSU AgCenter invasive lists before release.",
+  "species": [
+    "Triadica sebifera", "Melia azedarach", "Albizia julibrissin", "Ligustrum sinense", "Ligustrum lucidum",
+    "Ligustrum japonicum", "Ligustrum quihoui", "Nandina domestica", "Rosa bracteata", "Sesbania punicea",
+    "Lonicera japonica", "Pueraria montana", "Lygodium japonicum", "Wisteria sinensis", "Wisteria floribunda",
+    "Dioscorea bulbifera", "Pontederia crassipes", "Alternanthera philoxeroides", "Salvinia molesta",
+    "Colocasia esculenta", "Sorghum halepense", "Imperata cylindrica", "Hydrilla verticillata",
+    "Panicum repens", "Cyperus entrerianus", "Solanum viarum", "Firmiana simplex", "Vernicia fordii",
+    "Lantana camara", "Elaeagnus pungens", "Hygrophila polysperma", "Myriophyllum spicatum",
+    "Egeria densa", "Pistia stratiotes", "Urochloa mutica", "Arundo donax", "Ardisia crenata",
+    "Cinnamomum camphora", "Rhaphiolepis indica"
+  ]
+}

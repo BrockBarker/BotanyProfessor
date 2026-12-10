@@ -1,0 +1,665 @@
+[
+  {
+    "sci": "Taraxacum officinale",
+    "common": "Common dandelion",
+    "otherNames": ["Dandelion"],
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A flat rosette of toothy leaves, single yellow flowers on hollow stems, and fluffy seed balls.",
+    "desc": {
+      "leaves": "All from the base in a flat rosette. Deeply toothed, with teeth pointing back toward the center (the name means 'lion's tooth'). No hairs.",
+      "flowers": "One bright yellow flower head per stem. Stems are hollow, leafless and leak white milky sap.",
+      "fruit": "A round fluffy ball of seeds with tiny parachutes.",
+      "size": "2 to 12 inches.",
+      "habitat": "Lawns, roadsides, gardens, cracks in sidewalks.",
+      "season": "Blooms mostly late winter and spring, some all year."
+    },
+    "edible": { "summary": "Every part is edible: young leaves in salads or cooked as greens, flowers in fritters, and roasted roots as a coffee substitute.", "caution": "Do not pick from lawns or roadsides that may have been sprayed. Older leaves are bitter.", "reviewed": false },
+    "medicinal": { "summary": "Used traditionally as a diuretic (makes you pee more) and a digestive bitter.", "hazards": "Can interact with some medicines and cause allergies in people sensitive to ragweed or daisies.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Cat's ear and sow thistle", "sci": "Hypochaeris radicata / Sonchus oleraceus", "dangerous": false, "tell": "Cat's ear has hairy leaves and branched, solid stems. Sow thistle has leafy, branched stems with several flowers. Neither is dangerous." }
+    ]
+  },
+  {
+    "sci": "Lamium amplexicaule",
+    "common": "Henbit",
+    "family": "Mint family (Lamiaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Square stems, scalloped round leaves that hug the stem, and little pink-purple tube flowers in late winter.",
+    "desc": {
+      "leaves": "Round with scalloped edges; the upper pairs wrap right around the square stem with no stalk.",
+      "flowers": "Small pink-purple tubes with a spotted lower lip, peeking out from the leaf pairs.",
+      "size": "4 to 16 inches.",
+      "habitat": "Lawns, gardens, fields. Turns fields purple in February.",
+      "season": "Blooms January to April."
+    },
+    "edible": { "summary": "Leaves, stems and flowers are edible raw or cooked, with a mild flavor.", "caution": "Avoid sprayed lawns and fields.", "reviewed": false }
+  },
+  {
+    "sci": "Trifolium repens",
+    "common": "White clover",
+    "family": "Pea family (Fabaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Three round leaflets, often with a pale V mark, and round white flower heads in lawns.",
+    "desc": {
+      "leaves": "3 rounded leaflets, often with a whitish 'V' band. A rare leaf has 4.",
+      "flowers": "Round white to pinkish heads, about 1 inch across, made of many tiny pea flowers.",
+      "size": "2 to 6 inches tall, creeping along the ground.",
+      "habitat": "Lawns, parks, roadsides.",
+      "season": "Blooms spring and summer."
+    },
+    "edible": { "summary": "Flowers and young leaves are edible, raw or cooked, and flowers make a sweet tea.", "caution": "Eat in small amounts; large amounts can cause bloating.", "reviewed": false }
+  },
+  {
+    "sci": "Trifolium incarnatum",
+    "common": "Crimson clover",
+    "family": "Pea family (Fabaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "non-native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Long, cone-shaped, blood-red flower heads on fuzzy stems.",
+    "desc": {
+      "leaves": "3 fuzzy, rounded leaflets.",
+      "flowers": "Upright, elongated heads, 1 to 2 inches, of bright crimson flowers.",
+      "size": "8 to 20 inches.",
+      "habitat": "Planted along highways and in pastures; spreads to roadsides.",
+      "season": "Blooms March to May."
+    }
+  },
+  {
+    "sci": "Geranium carolinianum",
+    "common": "Carolina geranium",
+    "otherNames": ["Carolina cranesbill"],
+    "family": "Geranium family (Geraniaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Deeply cut, hand-shaped leaves, tiny pale pink flowers, and seed pods shaped like a crane's beak.",
+    "desc": {
+      "leaves": "Round in outline but cut deeply into 5 to 7 narrow fingers that are cut again. Hairy.",
+      "flowers": "Small, pale pink to white, 5 notched petals.",
+      "fruit": "Long pointed beaks that curl up and fling seeds.",
+      "size": "4 to 16 inches.",
+      "habitat": "Lawns, fields, roadsides.",
+      "season": "Blooms March to May."
+    }
+  },
+  {
+    "sci": "Oenothera speciosa",
+    "common": "Pink evening primrose",
+    "otherNames": ["Showy primrose", "Buttercups"],
+    "family": "Evening primrose family (Onagraceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Big, soft pink cup-shaped flowers with 4 petals carpeting roadsides in spring.",
+    "desc": {
+      "leaves": "Narrow, 1 to 3 inches, with wavy or shallow-toothed edges.",
+      "flowers": "Cup-shaped, 1.5 to 3 inches, pink (sometimes white) with darker veins and a yellow center. 4 petals.",
+      "size": "8 to 24 inches.",
+      "habitat": "Roadsides, lawns, fields.",
+      "season": "Blooms March to June."
+    },
+    "funFact": "Kids rub the flower on their noses to get a dusting of yellow pollen, which is why many Louisianans call it 'buttercups'."
+  },
+  {
+    "sci": "Salvia lyrata",
+    "common": "Lyreleaf sage",
+    "family": "Mint family (Lamiaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A rosette of purple-tinged, lobed leaves, and a square stalk with rings of pale blue-violet flowers.",
+    "desc": {
+      "leaves": "In a flat rosette, shaped like a lyre (lobes along the sides, a big round end), often purplish.",
+      "flowers": "Pale blue to lavender tube flowers in tiers along a square stem.",
+      "size": "1 to 2 feet.",
+      "habitat": "Lawns, open woods, roadsides.",
+      "season": "Blooms March to May."
+    }
+  },
+  {
+    "sci": "Rudbeckia hirta",
+    "common": "Black-eyed Susan",
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Golden-yellow daisy petals around a dark brown, dome-shaped center, on rough hairy stems.",
+    "desc": {
+      "leaves": "Long ovals, very rough and hairy.",
+      "flowers": "2 to 3 inch flowers with 8 to 20 yellow-orange petals and a chocolate-brown center cone.",
+      "size": "1 to 3 feet.",
+      "habitat": "Roadsides, fields, prairies, gardens.",
+      "season": "Blooms May to August."
+    }
+  },
+  {
+    "sci": "Coreopsis lanceolata",
+    "common": "Lanceleaf coreopsis",
+    "otherNames": ["Tickseed"],
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Bright yellow daisies with notched petal tips, on long bare stems, in big roadside patches.",
+    "desc": {
+      "leaves": "Long and narrow, mostly near the base of the plant.",
+      "flowers": "All-yellow flowers 1.5 to 2.5 inches across; each of the 8 petals has 4 to 5 little teeth at the tip.",
+      "fruit": "Small flat seeds shaped like ticks (hence 'tickseed').",
+      "size": "1 to 2 feet.",
+      "habitat": "Roadsides, sandy fields.",
+      "season": "Blooms April to June."
+    }
+  },
+  {
+    "sci": "Gaillardia pulchella",
+    "common": "Indian blanket",
+    "otherNames": ["Firewheel"],
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Red daisies with yellow tips on each petal, around a reddish-brown center.",
+    "desc": {
+      "leaves": "Soft, hairy, narrow, sometimes with a few lobes.",
+      "flowers": "2 inch flowers; each 3-toothed petal is red at the base and yellow at the tip.",
+      "size": "1 to 2 feet.",
+      "habitat": "Sandy roadsides, beaches, fields.",
+      "season": "Blooms May to frost."
+    }
+  },
+  {
+    "sci": "Phytolacca americana",
+    "common": "American pokeweed",
+    "otherNames": ["Poke salad", "Pokeberry"],
+    "family": "Pokeweed family (Phytolaccaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A big, bushy plant with bright magenta stems and long hanging strings of dark purple berries.",
+    "desc": {
+      "leaves": "Large (up to 12 inches), smooth, oval to lance-shaped.",
+      "flowers": "Long upright or drooping spikes of small white-pink flowers.",
+      "fruit": "Strings of shiny, dark purple, flattened berries with magenta juice.",
+      "size": "4 to 10 feet.",
+      "habitat": "Fence rows, woods edges, clearings, yards.",
+      "season": "Berries July to October."
+    },
+    "toxic": { "level": "poisonous", "note": "Roots, berries, seeds and mature stems and leaves are poisonous. The root is the most dangerous. Never eat the berries." },
+    "lookalikes": [
+      { "name": "Elderberry", "sci": "Sambucus canadensis", "dangerous": false, "tell": "Elderberry is a woody shrub with flat-topped berry clusters; pokeweed berries hang in long single strings from soft magenta stems." },
+      { "name": "Muscadine grape", "sci": "Vitis rotundifolia", "dangerous": false, "tell": "Grapes grow on woody vines with toothed round leaves, not on a soft-stemmed bushy herb." }
+    ]
+  },
+  {
+    "sci": "Ambrosia artemisiifolia",
+    "common": "Common ragweed",
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Lacy, finely divided leaves and slender spikes of tiny green nodding flowers that make hay-fever pollen.",
+    "desc": {
+      "leaves": "Fern-like, divided 1 to 3 times into narrow lobes.",
+      "flowers": "Tiny green-yellow cups hanging upside down along spikes at the top. No petals.",
+      "size": "1 to 5 feet.",
+      "habitat": "Fields, roadsides, vacant lots, gardens.",
+      "season": "Pollen August to October."
+    },
+    "funFact": "A single plant can release about a billion pollen grains. It is the main cause of fall hay fever, not goldenrod."
+  },
+  {
+    "sci": "Solidago altissima",
+    "common": "Tall goldenrod",
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Tall stems topped with arching plumes of tiny golden-yellow flowers in fall.",
+    "desc": {
+      "leaves": "Narrow, toothed, with 3 main veins, crowded up the fuzzy stem.",
+      "flowers": "Big cone-shaped clusters of tiny yellow flowers on arching branches.",
+      "size": "3 to 7 feet, in colonies.",
+      "habitat": "Old fields, roadsides, ditches.",
+      "season": "Blooms September to November."
+    },
+    "funFact": "Goldenrod gets blamed for hay fever, but its heavy pollen is carried by insects, not wind.",
+    "medicinal": { "summary": "Goldenrod tea was a traditional remedy for kidney and urinary complaints.", "hazards": "May cause allergic reactions in people sensitive to daisies or ragweed.", "reviewed": false }
+  },
+  {
+    "sci": "Eupatorium capillifolium",
+    "common": "Dog fennel",
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Tall feathery plants with thread-thin leaves that smell strong when crushed.",
+    "desc": {
+      "leaves": "Divided into very thin, thread-like segments, giving the plant a soft, feathery look.",
+      "flowers": "Huge plumes of tiny greenish-white flower heads in fall.",
+      "size": "3 to 8 feet.",
+      "habitat": "Pastures, roadsides, vacant lots, clearcuts.",
+      "season": "Blooms September to November."
+    },
+    "toxic": { "level": "poisonous", "note": "Can be poisonous to livestock in large amounts." }
+  },
+  {
+    "sci": "Viola sororia",
+    "common": "Common blue violet",
+    "family": "Violet family (Violaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Heart-shaped leaves with scalloped edges and purple violet flowers, low in lawns and woods.",
+    "desc": {
+      "leaves": "Heart-shaped with round teeth, on long stems from the base.",
+      "flowers": "Purple-blue (sometimes white with purple veins), 5 petals, the side petals bearded.",
+      "size": "3 to 8 inches.",
+      "habitat": "Lawns, woods, shady yards.",
+      "season": "Blooms February to April."
+    },
+    "edible": { "summary": "Leaves and flowers are edible raw or cooked. Flowers are pretty in salads and candied.", "caution": "Do not confuse with plants that have heart-shaped leaves but different flowers. Eat only violets you are sure of.", "reviewed": false },
+    "medicinal": { "summary": "Used traditionally in teas and poultices for coughs and skin irritations.", "hazards": "Roots and seeds can cause vomiting.", "reviewed": false }
+  },
+  {
+    "sci": "Stellaria media",
+    "common": "Common chickweed",
+    "family": "Pink family (Caryophyllaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A soft, sprawling mat of small paired oval leaves and tiny white star flowers whose 5 petals look like 10.",
+    "desc": {
+      "leaves": "Small, smooth, oval with a pointed tip, in pairs.",
+      "flowers": "Tiny white stars; 5 petals, each split so deeply they look like 10.",
+      "size": "Sprawls along the ground, 4 to 16 inches long.",
+      "habitat": "Lawns, gardens, shady moist spots.",
+      "season": "Cool season, November to April."
+    },
+    "funFact": "Look for a single line of tiny hairs running down one side of the stem, switching sides at each leaf pair.",
+    "edible": { "summary": "Tender stems and leaves are eaten raw in salads and taste like mild corn silk.", "caution": "Be very sure of your ID; see the scarlet pimpernel warning.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Scarlet pimpernel", "sci": "Lysimachia arvensis", "dangerous": true, "tell": "Scarlet pimpernel has square stems, no line of hairs, black dots under the leaves, and orange-red (or blue) flowers. It is poisonous." }
+    ]
+  },
+  {
+    "sci": "Monarda punctata",
+    "common": "Spotted beebalm",
+    "otherNames": ["Horsemint"],
+    "family": "Mint family (Lamiaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Tiers of pink-and-white leafy bracts with spotted yellow flowers, on a square stem that smells like oregano.",
+    "desc": {
+      "leaves": "Narrow, toothed, in pairs on a square stem; strong herbal smell.",
+      "flowers": "Whorls of pale yellow flowers with purple spots, stacked in tiers and framed by showy pink-white bracts.",
+      "size": "1 to 3 feet.",
+      "habitat": "Sandy fields, roadsides, prairies.",
+      "season": "Blooms June to September."
+    },
+    "medicinal": { "summary": "Rich in thymol, the same antiseptic in thyme. Used traditionally in teas for colds and as an insect repellent.", "hazards": "Strong oils can irritate skin and stomach. Not for pregnant women.", "reviewed": false }
+  },
+  {
+    "sci": "Asclepias tuberosa",
+    "common": "Butterfly weed",
+    "otherNames": ["Butterfly milkweed"],
+    "family": "Dogbane family (Apocynaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Flat-topped clusters of blazing orange flowers on a hairy, bushy milkweed.",
+    "desc": {
+      "leaves": "Narrow, hairy, crowded on the stem. Unlike other milkweeds, the sap is clear, not milky.",
+      "flowers": "Bright orange (sometimes yellow-red) flowers with the crown shape of milkweeds.",
+      "fruit": "Narrow upright pods that split to release silky-haired seeds.",
+      "size": "1 to 2.5 feet.",
+      "habitat": "Sandy roadsides, pine savannas, prairies.",
+      "season": "Blooms May to August."
+    },
+    "funFact": "Monarch butterfly caterpillars eat milkweed leaves and become poisonous to birds.",
+    "toxic": { "level": "poisonous", "note": "Contains heart-affecting chemicals; poisonous if eaten in quantity." },
+    "medicinal": { "summary": "Called 'pleurisy root', it was a traditional remedy for lung complaints.", "hazards": "Poisonous in larger amounts; affects the heart.", "reviewed": false }
+  },
+  {
+    "sci": "Chamaecrista fasciculata",
+    "common": "Partridge pea",
+    "family": "Pea family (Fabaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Feathery leaves that fold when touched, and showy yellow flowers with a red center.",
+    "desc": {
+      "leaves": "Many small paired leaflets that slowly fold when brushed.",
+      "flowers": "1 inch bright yellow flowers, 5 petals, often red at the base, with red-purple anthers.",
+      "fruit": "Slim, flat pods that twist open.",
+      "size": "1 to 3 feet.",
+      "habitat": "Sandy roadsides, fields, burned pine woods.",
+      "season": "Blooms July to October."
+    }
+  },
+  {
+    "sci": "Phyla nodiflora",
+    "common": "Frogfruit",
+    "otherNames": ["Turkey tangle"],
+    "family": "Verbena family (Verbenaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A low creeping mat with little cone-shaped flower heads ringed with tiny white-pink flowers, like a matchstick.",
+    "desc": {
+      "leaves": "Small, spoon-shaped, toothed near the tip, in pairs.",
+      "flowers": "Purple cone-like heads on long stalks, circled by a ring of tiny white to pink flowers.",
+      "size": "Under 4 inches tall, creeping several feet.",
+      "habitat": "Lawns, ditches, levees, lake shores.",
+      "season": "Blooms spring through fall."
+    }
+  },
+  {
+    "sci": "Allium canadense",
+    "common": "Wild garlic",
+    "otherNames": ["Meadow garlic", "Wild onion"],
+    "family": "Onion family (Amaryllidaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Grass-like leaves that smell strongly of onion, and a head of little bulbs or pink-white flowers.",
+    "desc": {
+      "leaves": "Long, narrow, flat, grass-like. Smell like onion or garlic when crushed.",
+      "flowers": "A cluster at the top of the stalk, often a mix of small bulbs (bulbils) and pinkish-white star flowers.",
+      "size": "8 to 24 inches.",
+      "habitat": "Lawns, fields, roadsides.",
+      "season": "Up in winter; blooms April to May."
+    },
+    "edible": { "summary": "Leaves, bulbs and bulbils are edible like chives or green onions.", "caution": "If it does not smell like onion, do not eat it. Several poisonous look-alikes have no smell.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Crow poison", "sci": "Nothoscordum bivalve", "dangerous": true, "tell": "Crow poison looks almost the same and grows in the same lawns, but it has no onion smell. It is poisonous." },
+      { "name": "Star of Bethlehem", "sci": "Ornithogalum umbellatum", "dangerous": true, "tell": "Has a white stripe down each leaf, no onion smell, and is poisonous." }
+    ]
+  },
+  {
+    "sci": "Daucus carota",
+    "common": "Queen Anne's lace",
+    "otherNames": ["Wild carrot"],
+    "family": "Carrot family (Apiaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Flat lacy white flower clusters, often with one dark purple dot in the center, on hairy stems.",
+    "desc": {
+      "leaves": "Finely divided, fern-like, like carrot tops. Smell like carrot when crushed.",
+      "flowers": "Flat-topped lacy white umbrellas, 3 to 5 inches wide, often with a single tiny dark purple flower in the middle. Curl into a 'bird's nest' as they age.",
+      "size": "1 to 4 feet.",
+      "habitat": "Roadsides, fields, vacant lots.",
+      "season": "Blooms May to August."
+    },
+    "funFact": "The garden carrot was bred from this wild plant. Its thin white root smells like carrot.",
+    "edible": { "summary": "The young root is edible and tastes like carrot.", "caution": "Experts only. It is too easy to confuse with deadly hemlocks. Remember: 'The Queen has hairy legs': wild carrot stems are hairy.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Spotted water hemlock", "sci": "Cicuta maculata", "dangerous": true, "tell": "Water hemlock stems are smooth and hairless, often purple-streaked, and hollow; it grows in wet places. One of the most poisonous plants in North America." },
+      { "name": "Poison hemlock", "sci": "Conium maculatum", "dangerous": true, "tell": "Poison hemlock has smooth, hairless stems with purple blotches, grows much taller (to 8 feet), and smells musty. Deadly." }
+    ]
+  },
+  {
+    "sci": "Cicuta maculata",
+    "common": "Spotted water hemlock",
+    "otherNames": ["Water hemlock"],
+    "family": "Carrot family (Apiaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 4,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A tall wetland plant with smooth, purple-streaked hollow stems and loose white umbrella flower clusters.",
+    "desc": {
+      "leaves": "Divided 2 to 3 times into narrow, toothed leaflets. The leaf veins run to the notches between the teeth, not to the tips.",
+      "flowers": "Loose, rounded white umbrella clusters.",
+      "size": "3 to 7 feet.",
+      "habitat": "Ditches, marsh edges, wet meadows, stream banks.",
+      "season": "Blooms May to August."
+    },
+    "toxic": { "level": "deadly", "note": "One of the most poisonous plants in North America. A small bite of root can kill. Do not touch with bare hands if you can avoid it, and wash afterward. If anyone eats any part, call 911 or Poison Control right away." },
+    "lookalikes": [
+      { "name": "Queen Anne's lace", "sci": "Daucus carota", "dangerous": false, "tell": "Queen Anne's lace has hairy stems, flat lacy flower tops, and smells like carrot." },
+      { "name": "Elderberry", "sci": "Sambucus canadensis", "dangerous": false, "tell": "Elderberry is a woody shrub with paired compound leaves." }
+    ]
+  },
+  {
+    "sci": "Plantago lanceolata",
+    "common": "English plantain",
+    "otherNames": ["Narrowleaf plantain", "Buckhorn"],
+    "family": "Plantain family (Plantaginaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A rosette of long narrow leaves with strong parallel ribs, and short dark flower heads on tall bare stems.",
+    "desc": {
+      "leaves": "Long, narrow, all from the base, with 3 to 5 strong parallel ribs like strings.",
+      "flowers": "Short, dark brown cone-shaped heads ringed with a halo of white stamens, on grooved leafless stems.",
+      "size": "6 to 20 inches.",
+      "habitat": "Lawns, roadsides, pastures.",
+      "season": "Blooms March to July."
+    },
+    "funFact": "Pull a leaf apart slowly and the stringy veins stretch out like threads.",
+    "edible": { "summary": "Very young leaves can be eaten cooked; they are stringy and bitter when older.", "caution": "Avoid sprayed lawns.", "reviewed": false },
+    "medicinal": { "summary": "Crushed leaves are a traditional poultice for bee stings, bug bites and small scrapes.", "hazards": "Some people are allergic to its pollen.", "reviewed": false }
+  },
+  {
+    "sci": "Bidens alba",
+    "common": "Spanish needles",
+    "otherNames": ["Beggarticks", "Shepherd's needle"],
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Small daisies with 5 to 8 white petals and a yellow center, and black needle-like seeds that stick to your socks.",
+    "desc": {
+      "leaves": "Paired, toothed, often divided into 3 to 5 leaflets.",
+      "flowers": "Small daisies with a few broad white petals around a yellow button.",
+      "fruit": "Bundles of black, needle-shaped seeds with 2 barbed prongs that cling to clothes and fur.",
+      "size": "1 to 4 feet.",
+      "habitat": "Vacant lots, roadsides, gardens, mostly south Louisiana.",
+      "season": "Blooms nearly all year near the coast."
+    },
+    "edible": { "summary": "Young leaves and flower heads are eaten cooked in many tropical countries.", "caution": "Avoid sprayed areas.", "reviewed": false }
+  },
+  {
+    "sci": "Erigeron philadelphicus",
+    "common": "Philadelphia fleabane",
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Small daisies with a fringe of more than 100 hair-thin white or pink petals, and leaves that hug the stem.",
+    "desc": {
+      "leaves": "Soft, hairy; upper leaves clasp the stem with ear-like lobes.",
+      "flowers": "Half-inch to 1 inch daisies with very many thread-thin white to pink petals around a yellow center. Buds nod.",
+      "size": "1 to 2.5 feet.",
+      "habitat": "Lawns, roadsides, fields.",
+      "season": "Blooms March to June."
+    }
+  },
+  {
+    "sci": "Cirsium horridulum",
+    "common": "Yellow thistle",
+    "otherNames": ["Bristle thistle"],
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A very spiny thistle with big pale yellow (sometimes purple) flower heads wrapped in spiny bracts.",
+    "desc": {
+      "leaves": "Long, deeply lobed, covered with long sharp spines.",
+      "flowers": "Large heads, 2 to 3 inches, pale yellow, cream, or purple, cupped by spiny leaves.",
+      "size": "1 to 5 feet.",
+      "habitat": "Pastures, roadsides, coastal prairies.",
+      "season": "Blooms March to June."
+    },
+    "edible": { "summary": "The peeled stem and young root are edible.", "caution": "Handle with thick gloves; the spines are sharp.", "reviewed": false }
+  },
+  {
+    "sci": "Nuttallanthus texanus",
+    "common": "Texas toadflax",
+    "family": "Plantain family (Plantaginaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "flower"],
+    "spotIt": "Thin wiry stems topped with little blue-violet snapdragon-like flowers, each with a curved spur.",
+    "desc": {
+      "leaves": "Very narrow, almost needle-like, scattered along the stem.",
+      "flowers": "Small blue-violet two-lipped flowers with a pale bump in the throat and a thin curved spur behind.",
+      "size": "6 to 24 inches.",
+      "habitat": "Sandy roadsides, lawns, fields.",
+      "season": "Blooms March to May."
+    }
+  },
+  {
+    "sci": "Sisyrinchium angustifolium",
+    "common": "Narrowleaf blue-eyed grass",
+    "otherNames": ["Blue-eyed grass"],
+    "family": "Iris family (Iridaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "flower"],
+    "spotIt": "Looks like a clump of grass until tiny blue six-pointed star flowers with yellow eyes open.",
+    "desc": {
+      "leaves": "Flat and grass-like; the flower stems are flattened and winged.",
+      "flowers": "Small (half an inch), blue-violet with 6 pointed tips and a yellow center.",
+      "size": "6 to 18 inches.",
+      "habitat": "Lawns, fields, open woods.",
+      "season": "Blooms March to May."
+    },
+    "funFact": "It is not a grass at all. It is a tiny iris."
+  },
+  {
+    "sci": "Sonchus oleraceus",
+    "common": "Common sow thistle",
+    "family": "Aster family (Asteraceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "non-native", "ease": 3,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Like a tall, leafy dandelion with soft prickly-edged leaves that clasp the stem with pointed ears.",
+    "desc": {
+      "leaves": "Soft, bluish-green, lobed, with soft prickly teeth. The base wraps around the stem with pointed ears.",
+      "flowers": "Pale yellow dandelion-like heads in small clusters.",
+      "fruit": "White fluffy seed heads.",
+      "size": "1 to 4 feet; stems are hollow with milky sap.",
+      "habitat": "Gardens, vacant lots, sidewalks.",
+      "season": "Cool months; blooms winter and spring."
+    },
+    "edible": { "summary": "Young leaves are eaten raw or cooked like dandelion greens.", "caution": "Older leaves are bitter. Avoid sprayed areas.", "reviewed": false }
+  },
+  {
+    "sci": "Galium aparine",
+    "common": "Cleavers",
+    "otherNames": ["Bedstraw", "Sticky willy"],
+    "family": "Coffee family (Rubiaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf"],
+    "spotIt": "A sprawling plant with rings of 6 to 8 narrow leaves, so clingy it sticks to your clothes.",
+    "desc": {
+      "leaves": "Narrow leaves in whorls (rings) of 6 to 8 around a square stem. Covered in tiny hooked bristles.",
+      "flowers": "Tiny white 4-petaled flowers.",
+      "fruit": "Small round burs in pairs that stick to fur and socks.",
+      "size": "Sprawls 1 to 4 feet over other plants.",
+      "habitat": "Woods edges, gardens, fence rows.",
+      "season": "Winter and spring."
+    },
+    "edible": { "summary": "Very young shoots can be cooked as greens.", "caution": "The hooked hairs can irritate skin for some people.", "reviewed": false },
+    "medicinal": { "summary": "Used traditionally in teas as a 'spring tonic' and on skin as a poultice.", "hazards": "Not well studied. Can irritate skin.", "reviewed": false }
+  },
+  {
+    "sci": "Lobelia cardinalis",
+    "common": "Cardinal flower",
+    "family": "Bellflower family (Campanulaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "A tall spike of brilliant scarlet flowers by the water.",
+    "desc": {
+      "leaves": "Lance-shaped, toothed, alternating up the stem.",
+      "flowers": "Vivid red tube flowers with 3 lower lobes and 2 upper ones, along a tall spike. Hummingbirds pollinate them.",
+      "size": "2 to 4 feet.",
+      "habitat": "Stream banks, swamps, ditches.",
+      "season": "Blooms August to October."
+    },
+    "toxic": { "level": "poisonous", "note": "All parts are poisonous if eaten." }
+  },
+  {
+    "sci": "Hibiscus moscheutos",
+    "common": "Swamp rose mallow",
+    "otherNames": ["Wild hibiscus"],
+    "family": "Mallow family (Malvaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Huge hibiscus flowers, white or pink with a dark red eye, in marshes and ditches.",
+    "desc": {
+      "leaves": "Large, oval to slightly 3-lobed, toothed, pale and fuzzy underneath.",
+      "flowers": "Dinner-plate size (4 to 8 inches), 5 petals, white or pink, usually with a deep red center.",
+      "fruit": "Round brown capsules full of seeds.",
+      "size": "3 to 7 feet.",
+      "habitat": "Marshes, ditches, bayou banks.",
+      "season": "Blooms June to September."
+    }
+  },
+  {
+    "sci": "Malvaviscus arboreus",
+    "common": "Turk's cap",
+    "otherNames": ["Wax mallow"],
+    "family": "Mallow family (Malvaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Red hibiscus-like flowers that never fully open, swirled like a little turban.",
+    "desc": {
+      "leaves": "Soft, broad, heart-shaped to 3-lobed, toothed.",
+      "flowers": "Bright red, about 1.5 inches, petals wrapped in a swirl with the stamens poking out.",
+      "fruit": "Small, flattened red berries that taste a bit like apple.",
+      "size": "2 to 5 feet.",
+      "habitat": "Shady woods edges, cheniers, gardens.",
+      "season": "Blooms summer to frost."
+    },
+    "edible": { "summary": "Flowers and the small red fruits are edible raw or cooked.", "caution": "Be sure of your ID.", "reviewed": false }
+  },
+  {
+    "sci": "Phoradendron leucarpum",
+    "common": "American mistletoe",
+    "otherNames": ["Mistletoe"],
+    "family": "Sandalwood family (Santalaceae)",
+    "group": "epiphyte", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "fruit"],
+    "spotIt": "Green leafy balls growing high in bare winter trees, with white berries.",
+    "desc": {
+      "leaves": "Thick, oval, yellow-green, in pairs.",
+      "fruit": "Sticky white berries in winter.",
+      "size": "Clumps 1 to 3 feet across in tree tops.",
+      "habitat": "On branches of oaks, hackberries, elms and other trees. It is a parasite that taps into the tree for water.",
+      "season": "Green all year; easiest to see in winter."
+    },
+    "toxic": { "level": "poisonous", "note": "Berries and leaves are poisonous to people and pets." }
+  },
+  {
+    "sci": "Iris fulva",
+    "common": "Copper iris",
+    "otherNames": ["Red iris", "Louisiana iris"],
+    "family": "Iris family (Iridaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "flower"],
+    "spotIt": "Drooping iris flowers in rusty copper-red, in swamps and wet ditches.",
+    "desc": {
+      "leaves": "Long, flat, sword-shaped, arching.",
+      "flowers": "Copper-red to rusty orange, 3 drooping petals and 3 drooping sepals, no beard.",
+      "fruit": "Green, 6-sided pods.",
+      "size": "2 to 3 feet.",
+      "habitat": "Swamps, bayou edges, wet ditches.",
+      "season": "Blooms April to May."
+    },
+    "funFact": "It is one of the 'Louisiana irises', a group found together only in south Louisiana and loved by gardeners worldwide.",
+    "toxic": { "level": "poisonous", "note": "Iris roots and leaves are poisonous if eaten." }
+  },
+  {
+    "sci": "Hydrocotyle umbellata",
+    "common": "Manyflower marshpennywort",
+    "otherNames": ["Dollarweed", "Water pennywort"],
+    "family": "Pennywort family (Araliaceae)",
+    "group": "wildflower", "woody": false, "weed": true, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Shiny round leaves like little green coins, with the stem attached in the middle.",
+    "desc": {
+      "leaves": "Round, 1 to 2 inches, scalloped edges, with the stem attached at the center like an umbrella.",
+      "flowers": "Small round clusters of tiny white flowers on stalks.",
+      "size": "Under 6 inches tall, spreading by runners.",
+      "habitat": "Wet lawns, ditches, pond edges.",
+      "season": "Most of the year."
+    }
+  },
+  {
+    "sci": "Tradescantia ohiensis",
+    "common": "Ohio spiderwort",
+    "otherNames": ["Spiderwort"],
+    "family": "Spiderwort family (Commelinaceae)",
+    "group": "wildflower", "woody": false, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "flower"],
+    "spotIt": "Long grass-like leaves and clusters of 3-petaled blue-purple flowers with fuzzy yellow centers.",
+    "desc": {
+      "leaves": "Long, narrow, folded, bluish with a waxy coating.",
+      "flowers": "3 triangular petals, blue to purple (sometimes pink), with hairy purple threads and yellow tips. Each flower lasts one morning.",
+      "size": "1 to 3 feet.",
+      "habitat": "Roadsides, fields, open woods.",
+      "season": "Blooms March to June."
+    }
+  }
+]

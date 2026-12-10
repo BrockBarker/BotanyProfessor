@@ -1,0 +1,755 @@
+[
+  {
+    "sci": "Quercus virginiana",
+    "common": "Southern live oak",
+    "otherNames": ["Live oak"],
+    "family": "Beech family (Fagaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "A huge, low, wide-spreading oak whose small leathery leaves stay green all winter.",
+    "desc": {
+      "leaves": "Small (2 to 4 inches), thick and leathery, shiny dark green on top and pale underneath. Edges are usually smooth and curl under a little. They stay on all winter.",
+      "bark": "Dark gray-brown, deeply cut into small blocky ridges.",
+      "flowers": "Dangling yellow-green catkins (thin strings of tiny flowers) in early spring.",
+      "fruit": "Small, dark, shiny acorns, often 3 or more on one long stem.",
+      "size": "40 to 80 feet tall and often wider than it is tall, with massive limbs that can touch the ground.",
+      "habitat": "Yards, parks, old plantation alleys, coastal ridges (cheniers) and town streets.",
+      "season": "Green all year. New leaves push off the old ones in spring."
+    },
+    "funFact": "Some Louisiana live oaks are hundreds of years old. The Live Oak Society keeps a registry of them.",
+    "edible": { "summary": "Live oak acorns are among the less bitter acorns. Native peoples ate acorns after soaking out the bitter tannins.", "caution": "Raw acorns are bitter and can upset your stomach. Never eat them without leaching (soaking out the tannins) first.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Water oak", "sci": "Quercus nigra", "dangerous": false, "tell": "Water oak leaves are spoon-shaped, wider at the tip, and the tree grows tall and upright instead of wide and low." }
+    ]
+  },
+  {
+    "sci": "Taxodium distichum",
+    "common": "Bald cypress",
+    "otherNames": ["Cypress"],
+    "family": "Cypress family (Cupressaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "A swamp tree with a swollen base, knobby 'knees' poking out of the water, and soft feathery needles.",
+    "desc": {
+      "leaves": "Flat, soft, feathery needles lined up in two rows on thin green twigs, like a fern. They turn rusty orange in fall and drop.",
+      "bark": "Reddish-brown to gray, peeling in long thin strips.",
+      "flowers": "Tiny; male flowers hang in long purplish strings in late winter.",
+      "fruit": "Round, wrinkled green cones about 1 inch across that turn brown and break apart.",
+      "size": "50 to 100 feet tall. The trunk flares out wide at the base.",
+      "habitat": "Swamps, bayous, lake edges and wet yards.",
+      "season": "Green in summer, orange in fall, bare in winter."
+    },
+    "funFact": "It is the state tree of Louisiana. It is a conifer that loses its needles every winter, which is why it is called 'bald'.",
+    "lookalikes": [
+      { "name": "Dawn redwood", "sci": "Metasequoia glyptostroboides", "dangerous": false, "tell": "A planted tree. Its needles sit in pairs directly across from each other; bald cypress needles alternate." }
+    ]
+  },
+  {
+    "sci": "Magnolia grandiflora",
+    "common": "Southern magnolia",
+    "otherNames": ["Bull bay"],
+    "family": "Magnolia family (Magnoliaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "flower", "fruit"],
+    "spotIt": "Big, stiff, glossy evergreen leaves with rusty-brown fuzz underneath, and huge white flowers.",
+    "desc": {
+      "leaves": "Large (5 to 10 inches), thick, stiff and shiny dark green on top. The underside is often coated in rusty-brown fuzz.",
+      "bark": "Smooth and gray, becoming lightly scaly with age.",
+      "flowers": "Huge white bowl-shaped flowers, 8 to 12 inches across, with a strong lemony-sweet smell.",
+      "fruit": "A fuzzy, cone-like pod that splits open in fall to show bright red seeds.",
+      "size": "60 to 80 feet tall with a pyramid shape.",
+      "habitat": "Yards, parks, and rich woods.",
+      "season": "Green all year. Flowers late spring into summer."
+    },
+    "funFact": "Magnolias are an ancient group of flowering plants. They were around before bees, so their flowers are pollinated mostly by beetles."
+  },
+  {
+    "sci": "Liquidambar styraciflua",
+    "common": "Sweetgum",
+    "otherNames": ["Sweet gum", "Red gum"],
+    "family": "Sweetgum family (Altingiaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Star-shaped leaves with 5 to 7 points, and spiky round 'gumballs' on the ground.",
+    "desc": {
+      "leaves": "Shaped like a star with 5 to 7 pointed lobes and fine teeth. Fragrant when crushed. Turn red, purple, orange and yellow in fall.",
+      "bark": "Gray-brown with deep furrows. Young twigs often have corky wings.",
+      "flowers": "Small green balls in spring; you will rarely notice them.",
+      "fruit": "Hard, spiky brown balls about 1 inch across, hanging on long stems. They cover the ground in winter.",
+      "size": "60 to 100 feet tall.",
+      "habitat": "Woods, old fields, yards and roadsides. Very common.",
+      "season": "Leaves drop in fall; gumballs hang on through winter."
+    },
+    "funFact": "The sap hardens into a sweet-smelling resin that people once chewed like gum.",
+    "medicinal": { "summary": "The resin has a long history of traditional use on skin sores and as a folk remedy.", "hazards": "Not studied well for safety. Do not use without guidance from a health professional.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Red maple", "sci": "Acer rubrum", "dangerous": false, "tell": "Maple leaves sit in pairs across from each other on the twig and have 3 to 5 lobes. Sweetgum leaves alternate and are more star-like." }
+    ]
+  },
+  {
+    "sci": "Pinus taeda",
+    "common": "Loblolly pine",
+    "family": "Pine family (Pinaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "The most common pine in Louisiana: needles in bundles of 3, about 6 to 9 inches long.",
+    "desc": {
+      "leaves": "Needles 6 to 9 inches long in bundles of 3, a little twisted.",
+      "bark": "Dark and scaly when young; older trees have reddish-brown plates.",
+      "flowers": "Pollen cones in early spring that coat cars and puddles with yellow dust.",
+      "fruit": "Cones 3 to 6 inches long with a sharp prickle on each scale.",
+      "size": "60 to 100 feet tall with a tall straight trunk.",
+      "habitat": "Pine plantations, old fields and upland woods, especially north and central Louisiana.",
+      "season": "Green all year."
+    },
+    "lookalikes": [
+      { "name": "Longleaf pine", "sci": "Pinus palustris", "dangerous": false, "tell": "Longleaf needles are much longer (8 to 18 inches) and its cones are bigger (6 to 10 inches)." }
+    ]
+  },
+  {
+    "sci": "Pinus palustris",
+    "common": "Longleaf pine",
+    "family": "Pine family (Pinaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Very long needles (8 to 18 inches) in bundles of 3, and big cones. Young trees look like a green fountain of needles.",
+    "desc": {
+      "leaves": "Needles 8 to 18 inches long in bundles of 3, crowded at the branch tips like brushes.",
+      "bark": "Orange-brown, in thin scaly plates.",
+      "fruit": "Large cones, 6 to 10 inches long.",
+      "size": "80 to 110 feet tall.",
+      "habitat": "Open, sunny pine savannas that burn every few years, mostly in central and southwest Louisiana and the Florida parishes.",
+      "season": "Green all year. Seedlings spend years as a 'grass stage' tuft before shooting up."
+    },
+    "funFact": "Longleaf pine forests once covered about 90 million acres of the Southeast. Fire keeps them healthy."
+  },
+  {
+    "sci": "Acer rubrum",
+    "common": "Red maple",
+    "otherNames": ["Swamp maple"],
+    "family": "Soapberry family (Sapindaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "flower", "fruit"],
+    "spotIt": "Leaves with 3 to 5 toothed lobes in pairs, and red flowers and winged seeds in late winter.",
+    "desc": {
+      "leaves": "3 to 5 shallow lobes with toothed edges, set in pairs across from each other. Pale underneath. Red, orange or yellow in fall.",
+      "bark": "Smooth and light gray when young, darker and shaggy with age.",
+      "flowers": "Small red flowers in clusters in late winter, before the leaves.",
+      "fruit": "Paired winged seeds (helicopters), red to brown.",
+      "size": "40 to 70 feet tall.",
+      "habitat": "Swamps, wet woods, yards.",
+      "season": "One of the first trees to bloom, in January and February."
+    }
+  },
+  {
+    "sci": "Quercus nigra",
+    "common": "Water oak",
+    "family": "Beech family (Fagaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Spoon-shaped leaves, narrow at the base and wide at the tip, sometimes with 3 shallow lobes.",
+    "desc": {
+      "leaves": "2 to 4 inches, shaped like a spoon or duck's foot: narrow at the base, wider at the tip. Shape varies a lot. Many hang on until late winter.",
+      "bark": "Smooth gray-brown, becoming rough and dark with age.",
+      "fruit": "Small round acorns with a shallow cap.",
+      "size": "50 to 80 feet tall.",
+      "habitat": "Yards, streets, bottomlands and woods. Very common.",
+      "season": "Leaves are partly evergreen; they drop slowly over winter."
+    }
+  },
+  {
+    "sci": "Quercus phellos",
+    "common": "Willow oak",
+    "family": "Beech family (Fagaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "An oak with narrow, smooth-edged leaves that look like willow leaves.",
+    "desc": {
+      "leaves": "Long and narrow (2 to 5 inches by less than 1 inch), smooth edges, a tiny bristle at the tip.",
+      "bark": "Gray, with rough ridges on older trees.",
+      "fruit": "Very small acorns, about half an inch.",
+      "size": "60 to 90 feet tall.",
+      "habitat": "Streets, parks and wet bottomland woods.",
+      "season": "Leaves drop in fall."
+    },
+    "lookalikes": [
+      { "name": "Black willow", "sci": "Salix nigra", "dangerous": false, "tell": "Willow leaves have finely toothed edges; willow oak leaves have smooth edges and acorns." }
+    ]
+  },
+  {
+    "sci": "Quercus falcata",
+    "common": "Southern red oak",
+    "otherNames": ["Spanish oak"],
+    "family": "Beech family (Fagaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Leaves with 3 to 7 bristle-tipped lobes, the end lobe long and often curved, and a bell-shaped base.",
+    "desc": {
+      "leaves": "5 to 9 inches with deep, pointy, bristle-tipped lobes. The middle lobe is long and sickle-curved. Fuzzy underneath.",
+      "bark": "Dark gray with rough ridges.",
+      "fruit": "Small orange-brown acorns with a shallow cap.",
+      "size": "60 to 80 feet tall.",
+      "habitat": "Dry upland woods.",
+      "season": "Leaves drop in fall."
+    }
+  },
+  {
+    "sci": "Salix nigra",
+    "common": "Black willow",
+    "family": "Willow family (Salicaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "flower"],
+    "spotIt": "A leaning waterside tree with long, narrow, finely toothed leaves.",
+    "desc": {
+      "leaves": "Long and thin (3 to 6 inches), finely toothed, green on both sides.",
+      "bark": "Dark brown to black, deeply furrowed and often shaggy.",
+      "flowers": "Fuzzy yellow-green catkins in early spring.",
+      "fruit": "Tiny capsules that release cottony seeds.",
+      "size": "30 to 60 feet, often with several leaning trunks.",
+      "habitat": "Banks of rivers, bayous, ditches and sandbars.",
+      "season": "Leaves drop in fall."
+    },
+    "medicinal": { "summary": "Willow bark contains salicin, a natural chemical related to aspirin. People have used willow bark for pain and fever for thousands of years.", "hazards": "Not safe for people allergic to aspirin, children, or anyone on blood thinners. Talk to a doctor.", "reviewed": false }
+  },
+  {
+    "sci": "Celtis laevigata",
+    "common": "Sugarberry",
+    "otherNames": ["Sugar hackberry", "Hackberry"],
+    "family": "Hemp family (Cannabaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Smooth gray bark covered in corky warts, and leaves with a lopsided base.",
+    "desc": {
+      "leaves": "2 to 4 inches, narrow with a long pointed tip; the base is lopsided (one side lower than the other). Edges mostly smooth.",
+      "bark": "Smooth pale gray with odd corky bumps and warts.",
+      "fruit": "Small round berries, orange-red to purple, with a thin sweet skin around a big seed.",
+      "size": "50 to 70 feet tall.",
+      "habitat": "Yards, fence rows, bottomland woods. Very common in towns.",
+      "season": "Berries ripen in fall and stay into winter."
+    },
+    "edible": { "summary": "The thin, sweet flesh of the berries is edible, and birds love them. Native peoples ground the whole berry, seed and all.", "caution": "The seed is hard. Be sure of your identification.", "reviewed": false }
+  },
+  {
+    "sci": "Carya illinoinensis",
+    "common": "Pecan",
+    "family": "Walnut family (Juglandaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Long leaves made of 9 to 17 curved leaflets, and pecans in green husks.",
+    "desc": {
+      "leaves": "12 to 20 inches long, made of 9 to 17 narrow, toothed, slightly curved leaflets.",
+      "bark": "Light gray-brown with narrow, flaky ridges.",
+      "flowers": "Long hanging catkins in spring.",
+      "fruit": "Pecans inside a green husk with 4 ridges. Husks split open in fall.",
+      "size": "70 to 100 feet tall.",
+      "habitat": "Yards, orchards, river bottoms.",
+      "season": "Nuts drop October to December."
+    },
+    "funFact": "The word 'pecan' comes from an Algonquian word for a nut that needs a stone to crack.",
+    "edible": { "summary": "The nuts are delicious raw or roasted.", "caution": "Throw away any moldy or shriveled nuts.", "reviewed": false }
+  },
+  {
+    "sci": "Platanus occidentalis",
+    "common": "American sycamore",
+    "family": "Plane-tree family (Platanaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Patchy camouflage bark that peels to show white limbs, and big maple-like leaves.",
+    "desc": {
+      "leaves": "Very large (4 to 10 inches), with 3 to 5 shallow pointy lobes, like a giant maple leaf, but alternate on the twig.",
+      "bark": "Peels off in patches of brown, green and cream; upper branches are bright white.",
+      "fruit": "Round brown seed balls about 1 inch across, hanging on long stems all winter.",
+      "size": "70 to 100 feet; one of the biggest eastern trees.",
+      "habitat": "Stream banks, bottomlands, parks.",
+      "season": "Leaves drop in fall; the white limbs stand out all winter."
+    },
+    "lookalikes": [
+      { "name": "Sweetgum", "sci": "Liquidambar styraciflua", "dangerous": false, "tell": "Sweetgum leaves are star-shaped and its fruit balls are spiky; sycamore balls are soft and bumpy, and its bark peels in patches." }
+    ]
+  },
+  {
+    "sci": "Juniperus virginiana",
+    "common": "Eastern red cedar",
+    "family": "Cypress family (Cupressaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "A dense, cone-shaped evergreen with scaly leaves and small blue 'berries'.",
+    "desc": {
+      "leaves": "Tiny, overlapping scales on young shoots; sharp little needles on new growth.",
+      "bark": "Reddish-brown, peeling in long thin strips.",
+      "fruit": "Small, blue, waxy berry-like cones on female trees.",
+      "size": "30 to 50 feet, narrow and pointed.",
+      "habitat": "Fence rows, old fields, cemeteries.",
+      "season": "Green all year; turns a bit bronze in winter."
+    },
+    "funFact": "Its fragrant wood is used for cedar chests and pencils."
+  },
+  {
+    "sci": "Triadica sebifera",
+    "common": "Chinese tallow",
+    "otherNames": ["Popcorn tree"],
+    "family": "Spurge family (Euphorbiaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "invasive", "ease": 1,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Diamond- or heart-shaped leaves with a long pointed tip, and white 'popcorn' seeds in fall.",
+    "desc": {
+      "leaves": "Shaped like a diamond or a wide heart with a long thin tip, on a long stem. Turn brilliant red, orange and purple in fall.",
+      "bark": "Gray, with shallow cracks.",
+      "flowers": "Long dangling yellow-green spikes in spring.",
+      "fruit": "3-part capsules that open to show 3 waxy white seeds that look like popcorn.",
+      "size": "20 to 40 feet.",
+      "habitat": "Everywhere: ditches, fields, prairies, marsh edges, yards.",
+      "season": "Fall color in November; white seeds through winter."
+    },
+    "funFact": "Brought from China for its seed wax, it now takes over Louisiana's coastal prairies. Removing it helps native plants.",
+    "toxic": { "level": "poisonous", "note": "Sap, leaves and seeds are poisonous to people and can upset the stomach. The milky sap can irritate skin." }
+  },
+  {
+    "sci": "Melia azedarach",
+    "common": "Chinaberry",
+    "family": "Mahogany family (Meliaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Lacy, doubly-divided leaves, lilac flowers that smell sweet, and yellow marble-like berries in winter.",
+    "desc": {
+      "leaves": "Big (1 to 2 feet), divided twice into many small toothed leaflets. Smell bad when crushed.",
+      "bark": "Brown with shallow furrows.",
+      "flowers": "Loose clusters of small purple-lilac star flowers in spring, very fragrant.",
+      "fruit": "Round yellow berries about half an inch, hanging in bunches through winter.",
+      "size": "20 to 40 feet with an umbrella-like crown.",
+      "habitat": "Old home sites, fence rows, field edges, woods edges.",
+      "season": "Flowers April; berries hang on after leaves drop."
+    },
+    "toxic": { "level": "poisonous", "note": "The berries are poisonous to people, pets and livestock. A few can make a child very sick." }
+  },
+  {
+    "sci": "Cinnamomum camphora",
+    "common": "Camphor tree",
+    "family": "Laurel family (Lauraceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "non-native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Glossy evergreen leaves that smell like camphor (vapor rub) when you crush them.",
+    "desc": {
+      "leaves": "Shiny, oval with a pointed tip, 2 to 4 inches, with 3 main veins. Strong camphor smell when crushed.",
+      "bark": "Gray-brown with long vertical cracks.",
+      "flowers": "Tiny cream flowers in spring.",
+      "fruit": "Small, round, shiny black berries.",
+      "size": "40 to 60 feet, broad and dense.",
+      "habitat": "Planted in yards in south Louisiana and spreading into nearby woods.",
+      "season": "Green all year."
+    },
+    "toxic": { "level": "poisonous", "note": "Camphor oil is poisonous if swallowed, especially for children." }
+  },
+  {
+    "sci": "Prunus serotina",
+    "common": "Black cherry",
+    "family": "Rose family (Rosaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "flower", "fruit"],
+    "spotIt": "Bark like burnt potato chips, and shiny, finely toothed leaves.",
+    "desc": {
+      "leaves": "2 to 5 inches, narrow and shiny with tiny curved teeth. Often a line of rusty fuzz along the midrib underneath.",
+      "bark": "Smooth with thin lines on young trees; older bark breaks into dark, curled scales like burnt potato chips.",
+      "flowers": "Small white flowers on long dangling spikes in spring.",
+      "fruit": "Small cherries, red turning dark purple-black, in hanging clusters.",
+      "size": "40 to 70 feet.",
+      "habitat": "Fence rows, woods edges, yards.",
+      "season": "Flowers in spring; fruit in early summer."
+    },
+    "toxic": { "level": "poisonous", "note": "Leaves, twigs, bark and seeds contain chemicals that release cyanide. Wilted leaves are especially dangerous to livestock." },
+    "edible": { "summary": "The ripe, dark flesh of the cherries is edible but tart, and is used in jelly.", "caution": "Eat only the flesh of fully ripe fruit. Never crush or eat the pits, leaves or twigs.", "reviewed": false },
+    "medicinal": { "summary": "The inner bark was a traditional cough remedy.", "hazards": "The bark contains cyanide-forming compounds and can be poisonous.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Cherry laurel", "sci": "Prunus caroliniana", "dangerous": true, "tell": "Cherry laurel is evergreen with smooth-edged or few-toothed leaves, and its fruit is dry and not good to eat. Its leaves are also poisonous." }
+    ]
+  },
+  {
+    "sci": "Prunus caroliniana",
+    "common": "Carolina cherry laurel",
+    "otherNames": ["Cherry laurel"],
+    "family": "Rose family (Rosaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A glossy evergreen small tree whose crushed leaves smell like maraschino cherries or almonds.",
+    "desc": {
+      "leaves": "Shiny, dark green, 2 to 4 inches, smooth edges or a few small teeth. Crushed leaves smell like cherry or almond.",
+      "bark": "Smooth gray.",
+      "flowers": "Dense spikes of tiny creamy-white flowers in late winter.",
+      "fruit": "Shiny black, dry berries that hang on for months.",
+      "size": "20 to 40 feet.",
+      "habitat": "Yards, hedges, fence rows and woods. Birds spread it widely.",
+      "season": "Green all year. Flowers February to March."
+    },
+    "toxic": { "level": "poisonous", "note": "The almond smell comes from compounds that release cyanide. Leaves and seeds are poisonous, especially wilted leaves." }
+  },
+  {
+    "sci": "Cornus florida",
+    "common": "Flowering dogwood",
+    "family": "Dogwood family (Cornaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "flower", "fruit"],
+    "spotIt": "In spring, 4 big white 'petals' with notched tips; leaf veins curve toward the tip.",
+    "desc": {
+      "leaves": "Oval, 3 to 5 inches, in pairs. The side veins curve up along the edge toward the tip. Red in fall.",
+      "bark": "Gray, broken into small square blocks like alligator skin.",
+      "flowers": "What look like 4 white petals are really leaf-like bracts with a notch at the tip, around a button of tiny green flowers.",
+      "fruit": "Clusters of shiny red berries in fall.",
+      "size": "15 to 30 feet.",
+      "habitat": "Under taller trees in upland woods, and in yards.",
+      "season": "Blooms March to April."
+    }
+  },
+  {
+    "sci": "Cercis canadensis",
+    "common": "Eastern redbud",
+    "family": "Pea family (Fabaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "flower", "fruit"],
+    "spotIt": "Heart-shaped leaves, and bright pink-purple flowers right on the bare branches in late winter.",
+    "desc": {
+      "leaves": "Heart-shaped with smooth edges, 3 to 5 inches.",
+      "bark": "Smooth and dark on young trees, scaly on older ones.",
+      "flowers": "Small pea-like magenta-pink flowers crowded along bare branches and even the trunk.",
+      "fruit": "Flat brown pea pods, 2 to 4 inches long.",
+      "size": "15 to 30 feet.",
+      "habitat": "Woods edges, yards, roadsides.",
+      "season": "Blooms February to March, before leaves."
+    },
+    "edible": { "summary": "The flowers are edible raw and add color to salads. Young pods can be cooked.", "caution": "Eat only small amounts the first time to make sure they agree with you.", "reviewed": false }
+  },
+  {
+    "sci": "Magnolia virginiana",
+    "common": "Sweetbay magnolia",
+    "otherNames": ["Sweetbay"],
+    "family": "Magnolia family (Magnoliaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Leaves that are green on top and silvery-white underneath, flashing in the wind.",
+    "desc": {
+      "leaves": "3 to 6 inches, smooth edges, bright green on top and chalky white-silver underneath.",
+      "bark": "Smooth, light gray.",
+      "flowers": "Creamy white cup-shaped flowers, 2 to 3 inches, lemon-scented.",
+      "fruit": "Small cone-like pod with red seeds.",
+      "size": "20 to 50 feet, often several trunks.",
+      "habitat": "Wet woods, bayheads, pine savanna edges.",
+      "season": "Mostly evergreen in south Louisiana. Flowers late spring."
+    }
+  },
+  {
+    "sci": "Nyssa sylvatica",
+    "common": "Blackgum",
+    "otherNames": ["Black tupelo"],
+    "family": "Tupelo family (Nyssaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 4,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Shiny oval leaves that turn brilliant scarlet in early fall, and branches that stick out straight.",
+    "desc": {
+      "leaves": "Oval, glossy, 2 to 5 inches, smooth edges, often crowded at twig tips. Among the first to turn red in fall.",
+      "bark": "Dark gray, broken into blocks like alligator hide.",
+      "fruit": "Small dark blue berries that birds eat.",
+      "size": "40 to 70 feet.",
+      "habitat": "Upland woods and swamp edges.",
+      "season": "Scarlet in September and October."
+    }
+  },
+  {
+    "sci": "Fraxinus pennsylvanica",
+    "common": "Green ash",
+    "family": "Olive family (Oleaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 4,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Leaves of 5 to 9 leaflets in pairs across from each other, and bark with a tight diamond pattern.",
+    "desc": {
+      "leaves": "Compound leaves of 5 to 9 leaflets, set in pairs across from each other on the twig.",
+      "bark": "Gray with crisscrossing ridges forming diamond shapes.",
+      "fruit": "Single winged seeds like a canoe paddle, hanging in bunches.",
+      "size": "50 to 70 feet.",
+      "habitat": "Bottomland woods, stream banks, yards.",
+      "season": "Leaves drop early in fall."
+    },
+    "lookalikes": [
+      { "name": "Box elder", "sci": "Acer negundo", "dangerous": false, "tell": "Box elder usually has only 3 to 5 coarsely toothed leaflets and green twigs; its seeds come in pairs." }
+    ]
+  },
+  {
+    "sci": "Ulmus americana",
+    "common": "American elm",
+    "family": "Elm family (Ulmaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 4,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Double-toothed leaves with a lopsided base, and a vase-shaped crown.",
+    "desc": {
+      "leaves": "3 to 6 inches, rough on top, with double teeth (big teeth with small teeth on them) and a lopsided base.",
+      "bark": "Gray with interlacing ridges; a cut piece shows layers of brown and white.",
+      "fruit": "Flat, round, papery seeds with a notch at the tip, in late winter.",
+      "size": "60 to 80 feet, branching into a vase shape.",
+      "habitat": "Bottomlands, stream sides, old yards.",
+      "season": "Seeds in February and March."
+    }
+  },
+  {
+    "sci": "Ulmus alata",
+    "common": "Winged elm",
+    "family": "Elm family (Ulmaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark"],
+    "spotIt": "Twigs with two flat corky 'wings' along their sides, and small elm leaves.",
+    "desc": {
+      "leaves": "Small (1 to 3 inches), double-toothed, lopsided at the base.",
+      "bark": "Gray-brown with flat ridges. Twigs have wide corky wings on two sides.",
+      "fruit": "Tiny fuzzy oval seeds with a notch, in late winter.",
+      "size": "30 to 50 feet.",
+      "habitat": "Dry woods, fence rows, pastures.",
+      "season": "Leaves drop in fall; corky wings are easiest to see in winter."
+    },
+    "lookalikes": [
+      { "name": "Sweetgum", "sci": "Liquidambar styraciflua", "dangerous": false, "tell": "Sweetgum twigs can also be corky, but its leaves are star-shaped." }
+    ]
+  },
+  {
+    "sci": "Diospyros virginiana",
+    "common": "American persimmon",
+    "otherNames": ["Persimmon"],
+    "family": "Ebony family (Ebenaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Bark broken into thick, dark square blocks, and orange plum-sized fruit in fall.",
+    "desc": {
+      "leaves": "Oval, 3 to 6 inches, smooth edges, dark shiny green.",
+      "bark": "Nearly black, broken into small thick square blocks like alligator skin.",
+      "flowers": "Small, bell-shaped, cream-colored.",
+      "fruit": "Round orange fruits, 1 to 2 inches, soft and wrinkly when ripe.",
+      "size": "20 to 50 feet.",
+      "habitat": "Old fields, fence rows, woods edges.",
+      "season": "Fruit ripens September to November."
+    },
+    "edible": { "summary": "Fully ripe persimmons are sweet and taste a bit like dates. They are used in puddings and bread.", "caution": "Unripe fruit is very astringent (makes your mouth pucker). Wait until the fruit is soft and mushy.", "reviewed": false }
+  },
+  {
+    "sci": "Sassafras albidum",
+    "common": "Sassafras",
+    "family": "Laurel family (Lauraceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark"],
+    "spotIt": "Three leaf shapes on one tree: plain ovals, mittens, and three-fingered leaves. Twigs smell spicy.",
+    "desc": {
+      "leaves": "Three shapes on the same tree: oval, mitten-shaped (one thumb), and three-lobed. Smell spicy-sweet when crushed.",
+      "bark": "Reddish-brown with deep furrows. Young twigs are bright green.",
+      "flowers": "Small yellow-green clusters in early spring.",
+      "fruit": "Dark blue berries on red stalks.",
+      "size": "20 to 50 feet, often in thickets.",
+      "habitat": "Old fields, fence rows, upland woods.",
+      "season": "Orange, red and yellow in fall."
+    },
+    "funFact": "Dried, ground sassafras leaves make filé powder, used to thicken gumbo.",
+    "edible": { "summary": "Dried, ground leaves are filé powder, a gumbo seasoning.", "caution": "The roots and bark contain safrole, which can harm the liver; the FDA does not allow it as a food additive. Do not make root tea.", "reviewed": false },
+    "medicinal": { "summary": "Root bark tea was a widespread traditional spring tonic.", "hazards": "Safrole in the root and bark is linked to liver damage and cancer in animal studies.", "reviewed": false }
+  },
+  {
+    "sci": "Morus rubra",
+    "common": "Red mulberry",
+    "family": "Mulberry family (Moraceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Big rough leaves, some mitten-shaped, and blackberry-like fruit in spring.",
+    "desc": {
+      "leaves": "Large, rough like sandpaper on top, toothed, sometimes with 1 to 3 lobes like mittens.",
+      "bark": "Brown-gray with scaly ridges.",
+      "fruit": "Long berries like blackberries, red turning dark purple.",
+      "size": "30 to 50 feet.",
+      "habitat": "Woods edges, fence rows, yards.",
+      "season": "Fruit ripens April to June."
+    },
+    "edible": { "summary": "Ripe dark purple mulberries are sweet and juicy, eaten fresh or in pies and jam.", "caution": "Unripe berries, leaves and milky sap can upset your stomach. Eat only ripe fruit.", "reviewed": false },
+    "lookalikes": [
+      { "name": "White mulberry", "sci": "Morus alba", "dangerous": false, "tell": "A non-native mulberry with shiny, smooth leaves. Its fruit is also edible." }
+    ]
+  },
+  {
+    "sci": "Sabal minor",
+    "common": "Dwarf palmetto",
+    "otherNames": ["Palmetto"],
+    "family": "Palm family (Arecaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "native", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Big fan-shaped leaves rising straight from the ground in wet woods.",
+    "desc": {
+      "leaves": "Fan-shaped, 2 to 5 feet across, split into stiff pointed segments, on smooth stems with no teeth.",
+      "flowers": "Tall stalks of tiny white flowers rising above the leaves in summer.",
+      "fruit": "Small shiny black berries.",
+      "size": "3 to 6 feet tall; the trunk is usually underground.",
+      "habitat": "Swamps, bottomland woods and levee forests.",
+      "season": "Green all year."
+    },
+    "funFact": "It is Louisiana's most common native palm. Palmetto fans were used for thatch roofs and baskets.",
+    "lookalikes": [
+      { "name": "Saw palmetto", "sci": "Serenoa repens", "dangerous": false, "tell": "Saw palmetto has sharp saw teeth along its leaf stems and a creeping trunk; it is rare in Louisiana." }
+    ]
+  },
+  {
+    "sci": "Acer negundo",
+    "common": "Box elder",
+    "family": "Soapberry family (Sapindaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "A maple with leaves of 3 to 5 leaflets and bright green twigs.",
+    "desc": {
+      "leaves": "Made of 3 to 5 coarsely toothed leaflets, set in pairs across from each other.",
+      "bark": "Light brown with shallow furrows. Twigs are green, sometimes with a white waxy coating.",
+      "fruit": "Paired winged seeds that hang in long clusters.",
+      "size": "30 to 50 feet, often leaning.",
+      "habitat": "Riverbanks, bottomlands, disturbed lots.",
+      "season": "Leaves drop in fall."
+    },
+    "lookalikes": [
+      { "name": "Poison ivy", "sci": "Toxicodendron radicans", "dangerous": true, "tell": "Young box elders with 3 leaflets can look like poison ivy. Box elder leaves sit in pairs across from each other on the stem; poison ivy leaves alternate, one at a time." }
+    ]
+  },
+  {
+    "sci": "Albizia julibrissin",
+    "common": "Mimosa",
+    "otherNames": ["Silk tree"],
+    "family": "Pea family (Fabaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "invasive", "ease": 1,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Feathery fern-like leaves and fluffy pink powder-puff flowers.",
+    "desc": {
+      "leaves": "Feathery, divided twice into tiny leaflets that fold up at night.",
+      "bark": "Smooth, light brown-gray.",
+      "flowers": "Pink and white puffs of long silky threads, sweet-smelling.",
+      "fruit": "Flat tan pea pods, 5 to 7 inches, hanging in bunches.",
+      "size": "20 to 40 feet with a flat, spreading top.",
+      "habitat": "Roadsides, woods edges, yards, stream banks.",
+      "season": "Blooms May to July."
+    }
+  },
+  {
+    "sci": "Lagerstroemia indica",
+    "common": "Crape myrtle",
+    "otherNames": ["Crepe myrtle"],
+    "family": "Loosestrife family (Lythraceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "non-native", "ease": 1,
+    "views": ["whole", "leaf", "bark", "flower"],
+    "spotIt": "Smooth, muscular, peeling bark and big clusters of crinkled pink, red, purple or white flowers.",
+    "desc": {
+      "leaves": "Small, oval, smooth-edged, mostly in pairs.",
+      "bark": "Smooth and mottled tan, gray and cinnamon; peels in thin sheets.",
+      "flowers": "Large cone-shaped clusters of ruffled, crinkly flowers.",
+      "fruit": "Small round brown capsules that stay through winter.",
+      "size": "10 to 30 feet, usually with several trunks.",
+      "habitat": "Planted everywhere: yards, streets, parking lots. Rarely spreads on its own.",
+      "season": "Blooms all summer."
+    }
+  },
+  {
+    "sci": "Ilex opaca",
+    "common": "American holly",
+    "family": "Holly family (Aquifoliaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Stiff evergreen leaves with sharp spines on the edges, and red berries in winter.",
+    "desc": {
+      "leaves": "Thick, dull green, 2 to 4 inches, with sharp spiny points along the edges.",
+      "bark": "Smooth and light gray, often with warty bumps.",
+      "fruit": "Bright red berries on female trees in fall and winter.",
+      "size": "15 to 40 feet, pyramid-shaped.",
+      "habitat": "Woods and yards.",
+      "season": "Green all year; berries in winter."
+    },
+    "toxic": { "level": "poisonous", "note": "The berries can cause vomiting and diarrhea, especially in children." }
+  },
+  {
+    "sci": "Ligustrum sinense",
+    "common": "Chinese privet",
+    "family": "Olive family (Oleaceae)",
+    "group": "shrub", "woody": true, "weed": false, "status": "invasive", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A thicket-forming shrub with small paired oval leaves, smelly white flower clusters, and blue-black berries.",
+    "desc": {
+      "leaves": "Small (1 to 2 inches), oval, in pairs. Fuzzy twigs. Partly evergreen.",
+      "bark": "Smooth gray-brown.",
+      "flowers": "Fluffy clusters of small white flowers with a strong, sour-sweet smell.",
+      "fruit": "Small dark blue-black berries in winter.",
+      "size": "5 to 20 feet, forming dense thickets.",
+      "habitat": "Bottomland woods, fence rows, stream banks. One of the worst invaders of Louisiana forests.",
+      "season": "Flowers April to May."
+    },
+    "toxic": { "level": "poisonous", "note": "Berries and leaves can make people sick." },
+    "lookalikes": [
+      { "name": "Glossy privet", "sci": "Ligustrum lucidum", "dangerous": false, "tell": "Glossy privet grows into a tree with much bigger (3 to 6 inch) shiny leaves." }
+    ]
+  },
+  {
+    "sci": "Ligustrum lucidum",
+    "common": "Glossy privet",
+    "otherNames": ["Tree privet"],
+    "family": "Olive family (Oleaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "invasive", "ease": 3,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "A small evergreen tree with big glossy paired leaves and huge sprays of creamy flowers, then blue-black berries.",
+    "desc": {
+      "leaves": "3 to 6 inches, thick, glossy, pointed, in pairs.",
+      "bark": "Smooth light gray with small bumps.",
+      "flowers": "Large cone-shaped sprays of tiny cream flowers with a heavy smell.",
+      "fruit": "Big clusters of blue-black berries in winter.",
+      "size": "15 to 35 feet.",
+      "habitat": "Yards, vacant lots, woods edges, especially in towns.",
+      "season": "Green all year. Flowers in early summer."
+    },
+    "toxic": { "level": "poisonous", "note": "Berries can make people sick." }
+  },
+  {
+    "sci": "Populus deltoides",
+    "common": "Eastern cottonwood",
+    "family": "Willow family (Salicaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 3,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Triangle-shaped leaves on flat stems that flutter in the breeze, and cottony seeds in spring.",
+    "desc": {
+      "leaves": "Triangle-shaped with coarse curved teeth, 3 to 6 inches, on flattened stems that make them shimmer.",
+      "bark": "Smooth yellow-green when young, then thick, gray and deeply furrowed.",
+      "fruit": "Strings of capsules that release fluffy white cotton in spring.",
+      "size": "70 to 100 feet, fast-growing.",
+      "habitat": "Riverbanks, sandbars, levees.",
+      "season": "Cotton flies in April and May."
+    }
+  },
+  {
+    "sci": "Gleditsia triacanthos",
+    "common": "Honey locust",
+    "family": "Pea family (Fabaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "native", "ease": 2,
+    "views": ["whole", "leaf", "bark", "fruit"],
+    "spotIt": "Huge branched thorns on the trunk, and long twisted brown pods.",
+    "desc": {
+      "leaves": "Feathery, made of many small leaflets, sometimes divided twice.",
+      "bark": "Dark with large, branching, very sharp thorns (wild trees; planted ones are often thornless).",
+      "fruit": "Long (8 to 16 inches), flat, twisted, reddish-brown pods.",
+      "size": "40 to 70 feet.",
+      "habitat": "Bottomlands, pastures, fence rows.",
+      "season": "Pods drop in fall and winter."
+    },
+    "edible": { "summary": "The sticky pulp inside young pods is sweet and was eaten by Native peoples.", "caution": "Do not eat the seeds. Be very sure it is not black locust or Kentucky coffeetree, whose pods and seeds are poisonous.", "reviewed": false },
+    "lookalikes": [
+      { "name": "Black locust", "sci": "Robinia pseudoacacia", "dangerous": true, "tell": "Black locust has short paired thorns at the leaf base (not big branched trunk thorns), oval leaflets, and short thin pods. Its seeds and bark are poisonous." }
+    ]
+  },
+  {
+    "sci": "Eriobotrya japonica",
+    "common": "Loquat",
+    "otherNames": ["Japanese plum"],
+    "family": "Rose family (Rosaceae)",
+    "group": "tree", "woody": true, "weed": false, "status": "non-native", "ease": 2,
+    "views": ["whole", "leaf", "flower", "fruit"],
+    "spotIt": "Long, stiff, deeply veined evergreen leaves with fuzzy undersides, and orange fruit in early spring.",
+    "desc": {
+      "leaves": "Large (6 to 12 inches), stiff, wrinkly with deep parallel veins, toothed, rusty-fuzzy underneath.",
+      "flowers": "Fuzzy clusters of small, fragrant white flowers in late fall and winter.",
+      "fruit": "Small yellow-orange oval fruits in clusters, ripe in early spring.",
+      "size": "15 to 25 feet, rounded.",
+      "habitat": "Yards and lots in south Louisiana; sometimes escapes into woods.",
+      "season": "Flowers in winter; fruit March to April."
+    },
+    "edible": { "summary": "The ripe fruit is sweet and tangy, eaten fresh or in jam.", "caution": "The large seeds contain cyanide-forming compounds. Do not eat them.", "reviewed": false }
+  }
+]
