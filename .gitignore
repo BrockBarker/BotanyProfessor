@@ -45,3 +45,4 @@ example
 # deck builder
 builder/.cache/
 builder/out/
+dist-preview/
