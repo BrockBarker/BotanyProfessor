@@ -6,8 +6,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Button, Card, H2, Muted, ProgressBar } from '@/components/ui';
 import { C, R, S } from '@/constants/theme';
 import { DATA_MODE, DECKS, PLANTS } from '@/lib/data';
-import { levelFor } from '@/lib/progress';
-import { planSession } from '@/lib/srs';
+import { CATEGORY_INFO } from '@/lib/categories';
+import { familiesInDeck, planDaily } from '@/lib/families';
+import { CATEGORY_LABEL, levelFor, visibleCategories } from '@/lib/progress';
 import { useStore } from '@/lib/store';
 
 export default function Home() {
@@ -17,7 +18,8 @@ export default function Home() {
   const [now, setNow] = useState(() => Date.now());
   // Recheck what is due whenever the home screen comes back into view.
   useFocusEffect(useCallback(() => setNow(Date.now()), []));
-  const plan = useMemo(() => planSession(deck, PLANTS, study.plants, now), [deck, study.plants, now]);
+  const plan = useMemo(() => planDaily(deck, PLANTS, study.plants, now), [deck, study.plants, now]);
+  const familyCount = useMemo(() => familiesInDeck(deck, PLANTS).length, [deck]);
 
   if (!loaded) {
     return (
@@ -91,30 +93,67 @@ export default function Home() {
         <Card style={{ gap: S.md }}>
           <H2>Today</H2>
           {nothingToDo ? (
-            <Muted>
-              You are all caught up. Plants come back when it is time to review them. Come back tomorrow, or browse your plants
-              below.
-            </Muted>
+            <Muted>Pick a group below to start learning.</Muted>
+          ) : plan.practice ? (
+            <Muted>You have met every local plant. Practice them any time, or pick a group below.</Muted>
+          ) : plan.extra ? (
+            <Muted>You are caught up on reviews for today. Want more? Keep going with new plants, or pick a group below.</Muted>
           ) : (
             <Muted>
               {plan.dueCount ? `${plan.dueCount} to review` : 'No reviews due'}
               {plan.newCount ? ` · ${plan.newCount} new ${plan.newCount === 1 ? 'plant' : 'plants'}` : ''}
-              {stats.learning >= 12 && !plan.newCount ? ' · Master some of the plants you are learning to unlock new ones.' : ''}
             </Muted>
           )}
-          <Button
-            label={nothingToDo ? 'All done for now' : 'Start'}
-            onPress={() => router.push('/study')}
-            disabled={nothingToDo}
-          />
+          {nothingToDo ? null : (
+            <Button
+              label={plan.practice ? 'Practice' : plan.extra ? `Keep learning: ${plan.newCount} new plants` : 'Start'}
+              onPress={() => router.push('/study')}
+            />
+          )}
         </Card>
 
+        <View style={{ gap: S.sm }}>
+          <H2>Learn by</H2>
+          <View style={styles.grid}>
+            <Tile
+              icon="🧬"
+              label="Plant family"
+              detail={`${familyCount} local families`}
+              onPress={() => router.push('/families')}
+            />
+            {visibleCategories(settings.kidMode).map((c) => (
+              <Tile
+                key={c}
+                icon={CATEGORY_INFO[c].icon}
+                label={CATEGORY_LABEL[c].label}
+                detail={`${stats.byCategory[c].known} of ${stats.byCategory[c].total} known`}
+                onPress={() => router.push(`/category/${c}`)}
+              />
+            ))}
+          </View>
+        </View>
+
         <View style={styles.links}>
-          <Button kind="secondary" label="Your plants" onPress={() => router.push('/plants')} style={{ flex: 1 }} />
-          <Button kind="secondary" label="Goals" onPress={() => router.push('/progress')} style={{ flex: 1 }} />
+          <Button kind="secondary" label="All my plants" onPress={() => router.push('/plants')} style={styles.link} />
+          <Button kind="secondary" label="Goals" onPress={() => router.push('/progress')} style={styles.link} />
         </View>
       </ScrollView>
     </SafeAreaView>
+  );
+}
+
+function Tile({ icon, label, detail, onPress }: { icon: string; label: string; detail: string; onPress: () => void }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      style={({ pressed }) => [styles.tile, pressed && { opacity: 0.8 }]}
+      accessibilityRole="button"
+      accessibilityLabel={`Learn by ${label}, ${detail}`}
+    >
+      <Text style={styles.tileIcon}>{icon}</Text>
+      <Text style={styles.tileLabel}>{label}</Text>
+      <Text style={styles.tileDetail}>{detail}</Text>
+    </Pressable>
   );
 }
 
@@ -152,5 +191,20 @@ const styles = StyleSheet.create({
   },
   statValue: { fontSize: 26, fontWeight: '800', color: C.forest },
   statLabel: { fontSize: 12, color: C.muted, textAlign: 'center' },
-  links: { flexDirection: 'row', gap: S.md },
+  links: { flexDirection: 'row', gap: S.sm },
+  link: { flex: 1, paddingHorizontal: S.xs },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: S.sm },
+  tile: {
+    width: '48%',
+    flexGrow: 1,
+    backgroundColor: C.card,
+    borderRadius: R.md,
+    borderWidth: 1,
+    borderColor: C.line,
+    padding: S.md,
+    gap: 2,
+  },
+  tileIcon: { fontSize: 26 },
+  tileLabel: { fontSize: 16, fontWeight: '800', color: C.ink },
+  tileDetail: { fontSize: 13, color: C.muted },
 });

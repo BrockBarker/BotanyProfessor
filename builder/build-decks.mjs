@@ -8,7 +8,7 @@
 //     (public domain, CC0, CC BY, CC BY-SA) and recording credit for each;
 //   - an optional C-value list (content/fqa/louisiana.csv).
 //
-// Writes the files the app bundles: src/data/species.json, src/data/decks.json,
+// Writes the files the app bundles: src/data/species.json, src/data/decks.json, src/data/families.json,
 // src/data/regions.json, plus builder/out/report.md and builder/out/photo-review.html.
 //
 // Usage:
@@ -82,12 +82,16 @@ export function loadContent() {
     if (bySci.has(s.sci)) throw new Error(`Duplicate species in content: ${s.sci}`);
     bySci.set(s.sci, s);
   }
+  // Leaf arrangement and type live in their own file so the species files stay easy to read.
+  const leafTraits = JSON.parse(readFileSync(join(CONTENT, 'leaf-traits.json'), 'utf8')).species ?? {};
+  for (const s of bySci.values()) if (leafTraits[s.sci] && !s.leaf) s.leaf = leafTraits[s.sci];
   return {
     species: bySci,
     regions: JSON.parse(readFileSync(join(CONTENT, 'regions.json'), 'utf8')),
     invasive: new Set(JSON.parse(readFileSync(join(CONTENT, 'invasive-louisiana.json'), 'utf8')).species),
     photoTags: JSON.parse(readFileSync(join(CONTENT, 'photo-tags.json'), 'utf8')).species ?? {},
     fqa: loadFqa(join(CONTENT, 'fqa', 'louisiana.csv')),
+    families: JSON.parse(readFileSync(join(CONTENT, 'families.json'), 'utf8')).families ?? {},
   };
 }
 
@@ -306,6 +310,26 @@ function establishmentFromTaxon(t, placeId) {
   return ['native', 'endemic'].includes(em) ? 'native' : 'non-native';
 }
 
+/** "Pea family (Fabaceae)" -> { sci: "Fabaceae", common: "Pea family" }; a bare "Fabaceae" works too. */
+export function parseFamily(text) {
+  const m = /^(.*?)\s*\(([^)]+)\)\s*$/.exec(text ?? '');
+  if (m) return { sci: m[2].trim(), common: m[1].trim() };
+  const sci = (text ?? '').trim();
+  return sci ? { sci, common: '' } : null;
+}
+
+/** Family traits for the families that have at least one plant in the decks. */
+export function familiesFor(species, traits) {
+  const out = {};
+  for (const card of Object.values(species)) {
+    const f = parseFamily(card.family);
+    if (!f || out[f.sci]) continue;
+    const t = traits[f.sci];
+    out[f.sci] = { sci: f.sci, common: f.common, spotIt: t?.spotIt ?? null, traits: t?.traits ?? [], funFact: t?.funFact ?? null };
+  }
+  return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
+}
+
 function familyFromTaxon(t) {
   const fam = t?.ancestors?.find((a) => a.rank === 'family');
   if (!fam) return null;
@@ -350,6 +374,7 @@ export function buildCard(content, { invasive, fqa, taxon = null, placeId = null
     views: content.views ?? ['whole', 'leaf'],
     spotIt: content.spotIt ?? '',
     desc: content.desc ?? {},
+    leaf: { arrangement: content.leaf?.arrangement ?? null, type: content.leaf?.type ?? null },
     funFact: content.funFact ?? null,
     toxic: content.toxic ?? null,
     edible: content.edible ?? null,
@@ -492,8 +517,9 @@ async function main() {
 
   mkdirSync(OUT_APP, { recursive: true });
   mkdirSync(OUT_BUILD, { recursive: true });
-  writeFileSync(join(OUT_APP, 'species.json'), JSON.stringify({ builtAt, mode: args.offline ? "offline" : "online", species: speciesOut }));
-  writeFileSync(join(OUT_APP, 'decks.json'), JSON.stringify({ builtAt, decks }));
+  writeFileSync(join(OUT_APP, 'species.json'), JSON.stringify({ builtAt, mode: args.offline ? "offline" : "online", species: speciesOut }, null, 1));
+  writeFileSync(join(OUT_APP, 'decks.json'), JSON.stringify({ builtAt, decks }, null, 1));
+  writeFileSync(join(OUT_APP, 'families.json'), JSON.stringify({ families: familiesFor(speciesOut, content.families) }, null, 1));
   writeFileSync(join(OUT_APP, 'regions.json'), JSON.stringify({
     state: content.regions.state,
     regions: content.regions.regions.map(({ id, name, zip3 }) => ({ id, name, zip3 })),

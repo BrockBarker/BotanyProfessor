@@ -37,6 +37,9 @@ export default function RootLayout() {
         <Stack.Screen name="study" options={{ title: "Today's plants" }} />
         <Stack.Screen name="plants" options={{ title: 'Your local plants' }} />
         <Stack.Screen name="plant/[id]" options={{ title: '' }} />
+        <Stack.Screen name="families" options={{ title: 'Plant families' }} />
+        <Stack.Screen name="family/[id]" options={{ title: '' }} />
+        <Stack.Screen name="category/[id]" options={{ title: '' }} />
         <Stack.Screen name="progress" options={{ title: 'Progress and goals' }} />
         <Stack.Screen name="settings" options={{ title: 'Settings' }} />
       </Stack>

@@ -14,10 +14,19 @@ decks, 128 hand-written plant cards).
 - **Zip code to deck.** The first three digits of a Louisiana zip pick one of nine
   regions. Each region's deck lists the written-up plants that people actually
   photograph there on iNaturalist, ordered easy and common first.
-- **Flash cards.** Front: one or two photos of a single view (whole plant, leaves,
-  bark, flower or fruit) and "Do you know this one?". Tap to see the back: name,
-  family, native / non-native / invasive badge, C-value with a plain meaning, a
-  "how to spot it" line, a description list, a fun fact and look-alikes.
+- **Learn, then quiz.** Each round starts with a short slideshow per plant, one photo
+  and one idea per slide: "This is Sweetgum", its leaves (leaf type and arrangement,
+  explained), bark, flowers, fruit, where to find it, its family, safety warnings and
+  a fun fact. Then a multiple-choice quiz on those plants: pick the name for a photo of
+  one view (whole plant, leaves, bark, flower or fruit), or pick the photo for a name.
+- **Learn by group.** Home has "Learn by" tiles: plant family (with plain-language
+  family traits in `content/families.json`), trees and woody, herbaceous, weeds,
+  invasives, natives, edibles and medicinals. Each runs the same rounds on just that
+  group. Leaf type and arrangement per species live in `content/leaf-traits.json`.
+- **Never a dead end.** When today's paced plan is done, "Keep learning" carries on
+  with more new plants, and once every local plant is met it offers practice.
+- **Plant pages.** Name, family, native / non-native / invasive badge, C-value with a
+  plain meaning, a "how to spot it" line, a description list, a fun fact and look-alikes.
 - **Safety.** Food and medicine sections stay closed until tapped and open with
   "Never eat or use a wild plant based on this app. Check with a local expert first."
   Poisonous plants carry a badge on the card front and a Poison Control link.
