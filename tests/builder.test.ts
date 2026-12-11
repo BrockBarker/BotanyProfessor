@@ -76,9 +76,13 @@ test('every species has leaf traits, and family traits match real families', asy
     assert.ok(types.includes(card.leaf.type), `${s.sci} leaf type ${card.leaf.type}`);
     familiesInContent.add(parseFamily(card.family).sci);
   }
-  for (const [sci, f] of Object.entries(content.families) as [string, { spotIt: string; traits: string[] }][]) {
+  for (const [sci, f] of Object.entries(content.families) as [
+    string,
+    { spotIt?: string; traits?: string[]; formerly?: { name: string; common: string; genera?: string[] }[] },
+  ][]) {
     assert.ok(familiesInContent.has(sci), `families.json has ${sci} but no species uses it`);
-    assert.ok(f.spotIt.length > 10 && f.traits.length >= 2, sci);
+    if (f.spotIt) assert.ok(f.spotIt.length > 10 && (f.traits?.length ?? 0) >= 2, sci);
+    for (const old of f.formerly ?? []) assert.ok(old.name && old.common, `${sci} formerly entry`);
   }
   assert.deepEqual(parseFamily('Pea family (Fabaceae)'), { sci: 'Fabaceae', common: 'Pea family' });
   assert.deepEqual(parseFamily('Fabaceae'), { sci: 'Fabaceae', common: '' });

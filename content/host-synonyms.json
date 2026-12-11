@@ -1,0 +1,26 @@
+{
+  "_note": "Older scientific names for our plants, so caterpillar host records filed under an old name still match. Only list names that refer to the same species.",
+  "species": {
+    "Toxicodendron radicans": ["Rhus radicans"],
+    "Pontederia crassipes": ["Eichhornia crassipes"],
+    "Morella cerifera": ["Myrica cerifera"],
+    "Nekemias arborea": ["Ampelopsis arborea"],
+    "Citrus trifoliata": ["Poncirus trifoliata"],
+    "Pleopeltis polypodioides": ["Polypodium polypodioides"],
+    "Osmundastrum cinnamomeum": ["Osmunda cinnamomea"],
+    "Osmunda spectabilis": ["Osmunda regalis"],
+    "Nuttallanthus texanus": ["Linaria texana"],
+    "Triadica sebifera": ["Sapium sebiferum"],
+    "Chamaecrista fasciculata": ["Cassia fasciculata"],
+    "Pueraria montana": ["Pueraria lobata", "Pueraria thunbergiana"],
+    "Sambucus canadensis": ["Sambucus nigra"],
+    "Ligustrum sinense": ["Ligustrum sinensis"],
+    "Cinnamomum camphora": ["Camphora officinarum"],
+    "Pontederia cordata": ["Pontederia lanceolata"],
+    "Nymphaea odorata": ["Castalia odorata"],
+    "Phyla nodiflora": ["Lippia nodiflora"],
+    "Sesbania punicea": ["Daubentonia punicea"],
+    "Bignonia capreolata": ["Anisostichus capreolata"],
+    "Sorghum halepense": ["Holcus halepensis"]
+  }
+}

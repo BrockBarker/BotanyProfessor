@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-11T02:14:03.478Z",
+ "builtAt": "2026-12-11T03:02:04.804Z",
  "mode": "offline",
  "species": {
   "Acer negundo": {
@@ -174,7 +174,7 @@
     "Meadow garlic",
     "Wild onion"
    ],
-   "family": "Onion family (Amaryllidaceae)",
+   "family": "Amaryllis family (Amaryllidaceae)",
    "group": "wildflower",
    "woody": false,
    "weed": true,
@@ -2259,7 +2259,7 @@
     "Dollarweed",
     "Water pennywort"
    ],
-   "family": "Pennywort family (Araliaceae)",
+   "family": "Ginseng family (Araliaceae)",
    "group": "wildflower",
    "woody": false,
    "weed": true,

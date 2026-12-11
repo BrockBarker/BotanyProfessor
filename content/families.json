@@ -1,5 +1,5 @@
 {
-  "_note": "Plain-language family traits shown on the Families screens. Keyed by the scientific family name used in each species' `family` field. Draft text: have a botanist review before charging. Families with no entry still appear in the app, just without a traits card.",
+  "_note": "Plain-language family traits shown on the Families screens. Keyed by the scientific family name used in each species' `family` field. Draft text: have a botanist review before charging. Families with no entry still appear in the app, just without a traits card. `formerly` lists older family names you may see in older field guides; `genera` limits a note to those genera (no `genera` = another name for the whole family). Families follow APG IV.",
   "families": {
     "Asteraceae": {
       "spotIt": "What looks like one flower is really a head of many tiny flowers packed together.",
@@ -9,7 +9,13 @@
         "Seeds often carry a fluffy parachute (dandelion, sow thistle) or little hooks and barbs (Spanish needles).",
         "One of the biggest plant families on Earth, full of wildflowers and roadside weeds."
       ],
-      "funFact": "A single sunflower head can hold over a thousand tiny flowers."
+      "funFact": "A single sunflower head can hold over a thousand tiny flowers.",
+      "formerly": [
+        {
+          "name": "Compositae",
+          "common": "another accepted name for this family"
+        }
+      ]
     },
     "Fabaceae": {
       "spotIt": "Seeds grow in a pod, like a pea or bean.",
@@ -19,7 +25,13 @@
         "Flowers are often pea-shaped, with a big top petal, two side wings and a boat-shaped keel. Some, like mimosa, are fluffy powder-puffs instead.",
         "Many have root bumps full of bacteria that pull nitrogen from the air and feed the soil."
       ],
-      "funFact": "Peanuts, beans and peas are all in this family."
+      "funFact": "Peanuts, beans and peas are all in this family.",
+      "formerly": [
+        {
+          "name": "Leguminosae",
+          "common": "another accepted name for this family"
+        }
+      ]
     },
     "Poaceae": {
       "spotIt": "Round, usually hollow stems with hard knee-like joints.",
@@ -29,7 +41,13 @@
         "Flowers are tiny and green with no showy petals, packed into little spikes (spikelets).",
         "Rhyme to tell them apart: sedges have edges, rushes are round, grasses have joints all the way to the ground."
       ],
-      "funFact": "Rice, wheat, corn, sugarcane and bamboo are all grasses."
+      "funFact": "Rice, wheat, corn, sugarcane and bamboo are all grasses.",
+      "formerly": [
+        {
+          "name": "Gramineae",
+          "common": "another accepted name for this family"
+        }
+      ]
     },
     "Rosaceae": {
       "spotIt": "Flowers with 5 round petals and a fuzzy center of many stamens.",
@@ -49,7 +67,20 @@
         "Many smell strong when you crush a leaf.",
         "Flowers are often tube-shaped with an upper and lower lip."
       ],
-      "funFact": "Basil, rosemary, oregano and lavender are all mints."
+      "funFact": "Basil, rosemary, oregano and lavender are all mints.",
+      "formerly": [
+        {
+          "name": "Labiatae",
+          "common": "another accepted name for this family"
+        },
+        {
+          "name": "Verbenaceae",
+          "common": "verbena family",
+          "genera": [
+            "Callicarpa"
+          ]
+        }
+      ]
     },
     "Fagaceae": {
       "spotIt": "Nuts that sit in a cup or spiny husk, like acorns.",
@@ -86,7 +117,23 @@
         "Seeds come in joined pairs, each with a papery wing (samaras) that spins as it falls.",
         "Maple leaves have pointed lobes like a hand. Box elder leaves are split into 3 to 7 leaflets."
       ],
-      "funFact": "Maple syrup comes from this family, and so does the lychee fruit."
+      "funFact": "Maple syrup comes from this family, and so does the lychee fruit.",
+      "formerly": [
+        {
+          "name": "Aceraceae",
+          "common": "maple family",
+          "genera": [
+            "Acer"
+          ]
+        },
+        {
+          "name": "Hippocastanaceae",
+          "common": "buckeye family",
+          "genera": [
+            "Aesculus"
+          ]
+        }
+      ]
     },
     "Bignoniaceae": {
       "spotIt": "Big trumpet-shaped flowers on climbing vines or trees.",
@@ -114,7 +161,13 @@
         "Leaves are often finely cut and lacy, and smell like carrot or parsley when crushed.",
         "Safety: this family holds some of the deadliest plants in North America, like water hemlock and poison hemlock. Never eat a wild plant from it."
       ],
-      "funFact": "Carrots, parsley, celery, dill and cilantro are all in this family."
+      "funFact": "Carrots, parsley, celery, dill and cilantro are all in this family.",
+      "formerly": [
+        {
+          "name": "Umbelliferae",
+          "common": "another accepted name for this family"
+        }
+      ]
     },
     "Lauraceae": {
       "spotIt": "Crush a leaf or twig: it smells spicy.",
@@ -159,7 +212,16 @@
         "Cones are small and round: woody balls on cypress, waxy blue berries on red cedar.",
         "Bark is often reddish and peels in long strips."
       ],
-      "funFact": "The tallest and oldest trees on Earth, redwoods and giant sequoias, are in this family."
+      "funFact": "The tallest and oldest trees on Earth, redwoods and giant sequoias, are in this family.",
+      "formerly": [
+        {
+          "name": "Taxodiaceae",
+          "common": "bald cypress family",
+          "genera": [
+            "Taxodium"
+          ]
+        }
+      ]
     },
     "Verbenaceae": {
       "spotIt": "Small flowers in a tight cluster or ring that blooms from the outside in.",
@@ -195,7 +257,17 @@
         "Plantains have leaves in a flat ground rosette with strong parallel veins and a tight flower spike on a bare stalk.",
         "Toadflaxes have two-lipped flowers with a spur, a bit like small snapdragons."
       ],
-      "funFact": "Snapdragons and foxglove are in this family now."
+      "funFact": "Snapdragons and foxglove are in this family now.",
+      "formerly": [
+        {
+          "name": "Scrophulariaceae",
+          "common": "figwort family",
+          "genera": [
+            "Nuttallanthus",
+            "Linaria"
+          ]
+        }
+      ]
     },
     "Osmundaceae": {
       "spotIt": "Big ferns whose spores grow on separate fertile fronds or tips, not on the backs of leaves.",
@@ -250,6 +322,142 @@
         "Seeds are flat and round with a papery wing all around, and fall in early spring."
       ],
       "funFact": "Dutch elm disease, spread by beetles, killed most of America's big street elms in the 1900s."
+    },
+    "Arecaceae": {
+      "formerly": [
+        {
+          "name": "Palmae",
+          "common": "another accepted name for this family"
+        }
+      ]
+    },
+    "Apocynaceae": {
+      "formerly": [
+        {
+          "name": "Asclepiadaceae",
+          "common": "milkweed family",
+          "genera": [
+            "Asclepias"
+          ]
+        }
+      ]
+    },
+    "Altingiaceae": {
+      "formerly": [
+        {
+          "name": "Hamamelidaceae",
+          "common": "witch-hazel family",
+          "genera": [
+            "Liquidambar"
+          ]
+        }
+      ]
+    },
+    "Amaryllidaceae": {
+      "formerly": [
+        {
+          "name": "Alliaceae",
+          "common": "onion family",
+          "genera": [
+            "Allium"
+          ]
+        },
+        {
+          "name": "Liliaceae",
+          "common": "lily family",
+          "genera": [
+            "Allium"
+          ]
+        }
+      ]
+    },
+    "Santalaceae": {
+      "formerly": [
+        {
+          "name": "Viscaceae",
+          "common": "mistletoe family",
+          "genera": [
+            "Phoradendron"
+          ]
+        }
+      ]
+    },
+    "Gelsemiaceae": {
+      "formerly": [
+        {
+          "name": "Loganiaceae",
+          "common": "logania family",
+          "genera": [
+            "Gelsemium"
+          ]
+        }
+      ]
+    },
+    "Araliaceae": {
+      "formerly": [
+        {
+          "name": "Apiaceae",
+          "common": "carrot family",
+          "genera": [
+            "Hydrocotyle"
+          ]
+        }
+      ]
+    },
+    "Adoxaceae": {
+      "formerly": [
+        {
+          "name": "Caprifoliaceae",
+          "common": "honeysuckle family",
+          "genera": [
+            "Sambucus"
+          ]
+        }
+      ]
+    },
+    "Smilacaceae": {
+      "formerly": [
+        {
+          "name": "Liliaceae",
+          "common": "lily family",
+          "genera": [
+            "Smilax"
+          ]
+        }
+      ]
+    },
+    "Nyssaceae": {
+      "formerly": [
+        {
+          "name": "Cornaceae",
+          "common": "dogwood family",
+          "genera": [
+            "Nyssa"
+          ]
+        }
+      ]
+    },
+    "Cannabaceae": {
+      "formerly": [
+        {
+          "name": "Ulmaceae",
+          "common": "elm family",
+          "genera": [
+            "Celtis"
+          ]
+        }
+      ]
+    },
+    "Lygodiaceae": {
+      "formerly": [
+        {
+          "name": "Schizaeaceae",
+          "common": "curly-grass fern family",
+          "genera": [
+            "Lygodium"
+          ]
+        }
+      ]
     }
   }
 }

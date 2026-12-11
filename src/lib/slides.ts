@@ -1,10 +1,21 @@
 // The Learn part of each round: a short slideshow per plant, one photo and one idea per
 // slide. Pure functions, no React, so they can be unit tested.
 
-import { familyName, parseFamily } from './families';
+import { familyName, formerFamilyLine, parseFamily } from './families';
 import type { FamilyInfo, LeafArrangement, LeafType, Photo, Plant, View } from './types';
 
-export type SlideKind = 'intro' | 'leaves' | 'bark' | 'flowers' | 'fruit' | 'where' | 'family' | 'safety' | 'lookalikes' | 'fun';
+export type SlideKind =
+  | 'intro'
+  | 'leaves'
+  | 'bark'
+  | 'flowers'
+  | 'fruit'
+  | 'where'
+  | 'family'
+  | 'wildlife'
+  | 'safety'
+  | 'lookalikes'
+  | 'fun';
 
 export type Chip = { label: string; explain: string };
 
@@ -106,10 +117,19 @@ export function buildSlides(plant: Plant, opts: { family?: FamilyInfo; siblings?
     const lines = [
       `${plant.common} is in the ${name}${name.toLowerCase().includes(fam.sci.toLowerCase()) ? '' : ` (${fam.sci})`}.`,
     ];
+    const older = formerFamilyLine(plant.sci.split(' ')[0], opts.family?.formerly);
+    if (older) lines.push(older);
     if (opts.family?.spotIt) lines.push(`Family trait: ${opts.family.spotIt}`);
     const sib = (opts.siblings ?? []).filter((s) => s !== plant.common).slice(0, 4);
     if (sib.length) lines.push(`Local relatives: ${sib.join(', ')}.`);
     slides.push({ kind: 'family', title: 'Its family', lines, icon: '🌳' });
+  }
+
+  if (plant.hosts?.length) {
+    const lines = [`${plant.common} is a host plant: caterpillars of these feed on it.`];
+    for (const h of plant.hosts.slice(0, 5))
+      lines.push(`${h.kind === 'butterfly' ? '🦋' : '🐛'} ${h.common ?? h.sci} (${h.kind})`);
+    slides.push({ kind: 'wildlife', title: 'Food for caterpillars', lines, icon: '🐛' });
   }
 
   const dangerous = plant.lookalikes.filter((l) => l.dangerous);

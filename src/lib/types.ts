@@ -55,6 +55,7 @@ export type Plant = {
   edible: SafetyText | null;
   medicinal: SafetyText | null;
   lookalikes: Lookalike[];
+  hosts?: CaterpillarHost[];
   curated: boolean;
   inatTaxonId: number | null;
   photos: Photo[];
@@ -65,7 +66,20 @@ export type Plant = {
 };
 
 /** Plain-language traits for a plant family, keyed by its scientific name. */
-export type FamilyInfo = { sci: string; common: string; spotIt: string | null; traits: string[]; funFact: string | null };
+export type FormerFamily = { name: string; common: string; genera?: string[] };
+
+export type FamilyInfo = {
+  sci: string;
+  common: string;
+  spotIt: string | null;
+  traits: string[];
+  funFact: string | null;
+  /** Older family names (pre-APG IV) you may meet in older field guides. */
+  formerly?: FormerFamily[];
+};
+
+/** A butterfly or moth whose caterpillars eat this plant (HOSTS records, seen in Louisiana). */
+export type CaterpillarHost = { sci: string; common: string | null; kind: 'butterfly' | 'moth'; count: number };
 
 export type DeckEntry = { sci: string; count: number };
 export type Deck = { name: string; species: DeckEntry[] };
