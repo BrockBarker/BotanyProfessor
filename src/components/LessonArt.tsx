@@ -120,7 +120,7 @@ const DRAWINGS: Record<ArtKey, (bare: boolean) => ReactNode> = {
     <>
       <Stem x1={50} y1={20} x2={50} y2={170} w={6} />
       <Line x1={50} y1={110} x2={95} y2={95} stroke={DARK} strokeWidth={3} />
-      <Bud x={58} y={118} r={5} />
+      <Bud x={56} y={100} r={5} />
       <Leaf x={95} y={95} a={-14} len={150} w={42} />
       {[0.3, 0.5, 0.7].map((t) => (
         <G key={t} transform="translate(95 95) rotate(-14)">
@@ -135,7 +135,7 @@ const DRAWINGS: Record<ArtKey, (bare: boolean) => ReactNode> = {
       <Label x={270} y={128}>midrib</Label>
       <Line x1={255} y1={118} x2={230} y2={66} stroke={INK} strokeWidth={1} />
       <Label x={20} y={160} anchor="middle" color={BUD}>bud</Label>
-      <Line x1={36} y1={150} x2={55} y2={122} stroke={BUD} strokeWidth={1.2} />
+      <Line x1={24} y1={148} x2={52} y2={106} stroke={BUD} strokeWidth={1.2} />
     </>
   ),
   simple: () => (
@@ -155,7 +155,7 @@ const DRAWINGS: Record<ArtKey, (bare: boolean) => ReactNode> = {
   compound: (bare) => (
     <>
       <Stem x1={30} y1={40} x2={30} y2={160} w={5} />
-      <Bud x={39} y={106} r={5} />
+      <Bud x={38} y={89} r={5} />
       <Compound x={32} y={98} len={250} pairs={4} size={34} />
       {bare ? null : <Label x={160} y={172}>one leaf, nine leaflets</Label>}
     </>
@@ -164,11 +164,11 @@ const DRAWINGS: Record<ArtKey, (bare: boolean) => ReactNode> = {
     <>
       <Stem x1={30} y1={30} x2={30} y2={160} w={5} />
       <Compound x={32} y={90} len={250} pairs={3} size={34} />
-      <Bud x={40} y={98} r={5} />
-      <Circle cx={40} cy={98} r={14} fill="none" stroke={DARK} strokeWidth={2} />
+      <Bud x={38} y={81} r={5} />
+      <Circle cx={38} cy={81} r={14} fill="none" stroke={DARK} strokeWidth={2} />
       <Label x={48} y={150} color={DARK} anchor="start">bud ✓</Label>
       <Label x={48} y={166} size={11} color={DARK} anchor="start">a whole leaf</Label>
-      <Line x1={52} y1={138} x2={44} y2={110} stroke={DARK} strokeWidth={1} />
+      <Line x1={52} y1={138} x2={42} y2={96} stroke={DARK} strokeWidth={1} />
       <Circle cx={124} cy={90} r={12} fill="none" stroke={RED} strokeWidth={2} strokeDasharray="4 3" />
       <Label x={150} y={28} color={RED} anchor="start">no bud ✗</Label>
       <Label x={150} y={44} size={11} color={RED} anchor="start">just a leaflet</Label>
