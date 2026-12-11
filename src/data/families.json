@@ -1,0 +1,602 @@
+{
+ "families": {
+  "Adoxaceae": {
+   "sci": "Adoxaceae",
+   "common": "Moschatel family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Altingiaceae": {
+   "sci": "Altingiaceae",
+   "common": "Sweetgum family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Amaranthaceae": {
+   "sci": "Amaranthaceae",
+   "common": "Amaranth family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Amaryllidaceae": {
+   "sci": "Amaryllidaceae",
+   "common": "Onion family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Anacardiaceae": {
+   "sci": "Anacardiaceae",
+   "common": "Cashew family",
+   "spotIt": "Leaves split into leaflets, and small berry-like fruits in clusters.",
+   "traits": [
+    "Leaves are often compound, split into leaflets: 3 in poison ivy, many in sumacs.",
+    "Small flowers and clusters of small dry berry-like fruits.",
+    "Safety: many members have an oil (urushiol) that gives people an itchy rash. Learn poison ivy first."
+   ],
+   "funFact": "Mangoes, cashews and pistachios are in this family. Mango skin can bother people allergic to poison ivy."
+  },
+  "Apiaceae": {
+   "sci": "Apiaceae",
+   "common": "Carrot family",
+   "spotIt": "Tiny flowers in flat-topped umbrellas, on stems that are often hollow.",
+   "traits": [
+    "Many tiny flowers on stalks that all spread from one point, like the ribs of an umbrella (umbels).",
+    "Stems are often hollow and ridged.",
+    "Leaves are often finely cut and lacy, and smell like carrot or parsley when crushed.",
+    "Safety: this family holds some of the deadliest plants in North America, like water hemlock and poison hemlock. Never eat a wild plant from it."
+   ],
+   "funFact": "Carrots, parsley, celery, dill and cilantro are all in this family."
+  },
+  "Apocynaceae": {
+   "sci": "Apocynaceae",
+   "common": "Dogbane family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Aquifoliaceae": {
+   "sci": "Aquifoliaceae",
+   "common": "Holly family",
+   "spotIt": "Shiny evergreen leaves and red berries on female plants.",
+   "traits": [
+    "Evergreen leaves, tough and shiny; some have spiny teeth, some are smooth or round-toothed.",
+    "Separate male and female plants: only females have berries.",
+    "Berries are usually red and stay on through winter. Holly berries are poisonous to people."
+   ],
+   "funFact": "Yaupon leaves have caffeine, and people in the Southeast have brewed them into tea for centuries."
+  },
+  "Araceae": {
+   "sci": "Araceae",
+   "common": "Arum family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Araliaceae": {
+   "sci": "Araliaceae",
+   "common": "Pennywort family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Arecaceae": {
+   "sci": "Arecaceae",
+   "common": "Palm family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Asteraceae": {
+   "sci": "Asteraceae",
+   "common": "Aster family",
+   "spotIt": "What looks like one flower is really a head of many tiny flowers packed together.",
+   "traits": [
+    "Daisy-type heads: a ring of petal-like ray flowers around a button of tiny disk flowers. Some, like dandelion, have only rays; some, like thistles, have only disks.",
+    "A cup of small green scales (bracts) holds each flower head from below.",
+    "Seeds often carry a fluffy parachute (dandelion, sow thistle) or little hooks and barbs (Spanish needles).",
+    "One of the biggest plant families on Earth, full of wildflowers and roadside weeds."
+   ],
+   "funFact": "A single sunflower head can hold over a thousand tiny flowers."
+  },
+  "Berberidaceae": {
+   "sci": "Berberidaceae",
+   "common": "Barberry family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Bignoniaceae": {
+   "sci": "Bignoniaceae",
+   "common": "Trumpet-creeper family",
+   "spotIt": "Big trumpet-shaped flowers on climbing vines or trees.",
+   "traits": [
+    "Large tube or trumpet-shaped flowers, often orange or red, that hummingbirds love.",
+    "Leaves grow in pairs across from each other (opposite), often split into leaflets.",
+    "Fruits are long pods full of flat, papery winged seeds."
+   ],
+   "funFact": "Catalpa trees, with their long bean-like pods, are in this family too."
+  },
+  "Bromeliaceae": {
+   "sci": "Bromeliaceae",
+   "common": "Pineapple family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Campanulaceae": {
+   "sci": "Campanulaceae",
+   "common": "Bellflower family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Cannabaceae": {
+   "sci": "Cannabaceae",
+   "common": "Hemp family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Caprifoliaceae": {
+   "sci": "Caprifoliaceae",
+   "common": "Honeysuckle family",
+   "spotIt": "Leaves in pairs and tube-shaped flowers, often in pairs too.",
+   "traits": [
+    "Leaves grow in pairs across from each other (opposite).",
+    "Flowers are long tubes, often sweet-smelling, made for long-tongued visitors.",
+    "Fruits are small berries."
+   ],
+   "funFact": "Honeysuckles got their name from the drop of sweet nectar you can pull out of each flower."
+  },
+  "Caryophyllaceae": {
+   "sci": "Caryophyllaceae",
+   "common": "Pink family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Commelinaceae": {
+   "sci": "Commelinaceae",
+   "common": "Spiderwort family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Cornaceae": {
+   "sci": "Cornaceae",
+   "common": "Dogwood family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Cupressaceae": {
+   "sci": "Cupressaceae",
+   "common": "Cypress family",
+   "spotIt": "Scale-like or flat feathery needles, and small round cones.",
+   "traits": [
+    "Leaves are tiny scales pressed on the twig (cedars) or short flat needles in feathery rows (bald cypress).",
+    "Cones are small and round: woody balls on cypress, waxy blue berries on red cedar.",
+    "Bark is often reddish and peels in long strips."
+   ],
+   "funFact": "The tallest and oldest trees on Earth, redwoods and giant sequoias, are in this family."
+  },
+  "Cyperaceae": {
+   "sci": "Cyperaceae",
+   "common": "Sedge family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Dioscoreaceae": {
+   "sci": "Dioscoreaceae",
+   "common": "Yam family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Ebenaceae": {
+   "sci": "Ebenaceae",
+   "common": "Ebony family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Euphorbiaceae": {
+   "sci": "Euphorbiaceae",
+   "common": "Spurge family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Fabaceae": {
+   "sci": "Fabaceae",
+   "common": "Pea family",
+   "spotIt": "Seeds grow in a pod, like a pea or bean.",
+   "traits": [
+    "Fruit is a pod that usually splits open along two seams.",
+    "Leaves are often compound: split into many leaflets, sometimes feather-like (mimosa, honey locust) or in threes (clover, kudzu).",
+    "Flowers are often pea-shaped, with a big top petal, two side wings and a boat-shaped keel. Some, like mimosa, are fluffy powder-puffs instead.",
+    "Many have root bumps full of bacteria that pull nitrogen from the air and feed the soil."
+   ],
+   "funFact": "Peanuts, beans and peas are all in this family."
+  },
+  "Fagaceae": {
+   "sci": "Fagaceae",
+   "common": "Beech family",
+   "spotIt": "Nuts that sit in a cup or spiny husk, like acorns.",
+   "traits": [
+    "Fruit is a nut held in a scaly cup or a husk: acorns on oaks.",
+    "Big trees with leaves that grow one at a time along the twig (alternate).",
+    "Oak leaves crowd at the twig tips, and oak twigs end in a cluster of buds.",
+    "Spring flowers hang in thin dangling strings called catkins."
+   ],
+   "funFact": "One big oak can drop thousands of acorns in a good year, feeding deer, squirrels, turkeys and jays."
+  },
+  "Gelsemiaceae": {
+   "sci": "Gelsemiaceae",
+   "common": "Jessamine family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Geraniaceae": {
+   "sci": "Geraniaceae",
+   "common": "Geranium family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Iridaceae": {
+   "sci": "Iridaceae",
+   "common": "Iris family",
+   "spotIt": "Flat, sword-shaped leaves in a fan, and flowers with parts in threes.",
+   "traits": [
+    "Leaves are flat and sword-shaped and stand in a flat fan.",
+    "Flower parts come in threes: 3 or 6 petal-like parts.",
+    "Grows from underground rhizomes, bulb-like corms or fibrous roots."
+   ],
+   "funFact": "Saffron comes from the dried flower parts of a crocus in this family."
+  },
+  "Juglandaceae": {
+   "sci": "Juglandaceae",
+   "common": "Walnut family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Lamiaceae": {
+   "sci": "Lamiaceae",
+   "common": "Mint family",
+   "spotIt": "Roll the stem between your fingers: it is square.",
+   "traits": [
+    "Stems are square, with four flat sides.",
+    "Leaves grow in pairs across from each other (opposite).",
+    "Many smell strong when you crush a leaf.",
+    "Flowers are often tube-shaped with an upper and lower lip."
+   ],
+   "funFact": "Basil, rosemary, oregano and lavender are all mints."
+  },
+  "Lauraceae": {
+   "sci": "Lauraceae",
+   "common": "Laurel family",
+   "spotIt": "Crush a leaf or twig: it smells spicy.",
+   "traits": [
+    "Leaves, twigs and bark smell spicy or sweet when crushed.",
+    "Flowers are small, yellow-green and easy to miss.",
+    "Fruits are dark berry-like drupes, often on a red or colored stalk."
+   ],
+   "funFact": "Cinnamon, bay leaves and avocados come from this family."
+  },
+  "Lygodiaceae": {
+   "sci": "Lygodiaceae",
+   "common": "Climbing fern family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Lythraceae": {
+   "sci": "Lythraceae",
+   "common": "Loosestrife family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Magnoliaceae": {
+   "sci": "Magnoliaceae",
+   "common": "Magnolia family",
+   "spotIt": "Big flowers with many petals, and cone-like fruits with red seeds.",
+   "traits": [
+    "Large flowers with many petal-like parts.",
+    "Fruit is a cone-like cluster that splits to show bright red seeds.",
+    "A ring scar circles the twig at every leaf."
+   ],
+   "funFact": "Magnolias are one of the oldest flowering plant families. They were around before bees and are pollinated by beetles."
+  },
+  "Malvaceae": {
+   "sci": "Malvaceae",
+   "common": "Mallow family",
+   "spotIt": "A column of stamens sticking up from the middle of the flower.",
+   "traits": [
+    "The stamens join into a tube that sticks up out of the middle of the flower.",
+    "Flowers usually have 5 petals, often showy and hibiscus-like.",
+    "Leaves and stems are often soft, and some feel a little slimy when crushed."
+   ],
+   "funFact": "Cotton, okra and cacao (chocolate) are in this family."
+  },
+  "Meliaceae": {
+   "sci": "Meliaceae",
+   "common": "Mahogany family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Moraceae": {
+   "sci": "Moraceae",
+   "common": "Mulberry family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Myricaceae": {
+   "sci": "Myricaceae",
+   "common": "Bayberry family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Nelumbonaceae": {
+   "sci": "Nelumbonaceae",
+   "common": "Lotus family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Nymphaeaceae": {
+   "sci": "Nymphaeaceae",
+   "common": "Water lily family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Nyssaceae": {
+   "sci": "Nyssaceae",
+   "common": "Tupelo family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Oleaceae": {
+   "sci": "Oleaceae",
+   "common": "Olive family",
+   "spotIt": "Leaves in pairs across from each other, and small 4-part flowers.",
+   "traits": [
+    "Leaves grow in pairs across from each other (opposite).",
+    "Flowers are small with 4 parts; privet's are white and strong-smelling. Ash flowers have no petals at all.",
+    "Fruits are small dark berries (privets) or winged seeds like a canoe paddle (ash)."
+   ],
+   "funFact": "Olives, lilacs and jasmine are in this family."
+  },
+  "Onagraceae": {
+   "sci": "Onagraceae",
+   "common": "Evening primrose family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Osmundaceae": {
+   "sci": "Osmundaceae",
+   "common": "Royal fern family",
+   "spotIt": "Big ferns whose spores grow on separate fertile fronds or tips, not on the backs of leaves.",
+   "traits": [
+    "Large ferns growing in clumps in wet ground.",
+    "Spores form on special fertile fronds or frond tips that look nothing like the green leaves. Most ferns carry spores on the leaf undersides.",
+    "Fiddleheads in spring are covered in fuzz."
+   ],
+   "funFact": "Fossils of this fern family go back more than 200 million years."
+  },
+  "Passifloraceae": {
+   "sci": "Passifloraceae",
+   "common": "Passionflower family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Phytolaccaceae": {
+   "sci": "Phytolaccaceae",
+   "common": "Pokeweed family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Pinaceae": {
+   "sci": "Pinaceae",
+   "common": "Pine family",
+   "spotIt": "Needles in bundles, and woody cones with scales.",
+   "traits": [
+    "Pines have long needles in bundles of 2 to 5, wrapped together at the base.",
+    "Cones are woody with overlapping scales, and seeds sit under the scales.",
+    "Sticky, sweet-smelling resin (sap)."
+   ],
+   "funFact": "Longleaf pine forests once covered about 90 million acres of the South."
+  },
+  "Plantaginaceae": {
+   "sci": "Plantaginaceae",
+   "common": "Plantain family",
+   "spotIt": "A mixed family: look at the flower and leaves together.",
+   "traits": [
+    "DNA studies grouped some very different-looking plants into this family, so members don't share one look.",
+    "Plantains have leaves in a flat ground rosette with strong parallel veins and a tight flower spike on a bare stalk.",
+    "Toadflaxes have two-lipped flowers with a spur, a bit like small snapdragons."
+   ],
+   "funFact": "Snapdragons and foxglove are in this family now."
+  },
+  "Platanaceae": {
+   "sci": "Platanaceae",
+   "common": "Plane-tree family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Poaceae": {
+   "sci": "Poaceae",
+   "common": "Grass family",
+   "spotIt": "Round, usually hollow stems with hard knee-like joints.",
+   "traits": [
+    "Stems are round and usually hollow, with solid joints (nodes) along them.",
+    "Long narrow leaves grow in two rows, and each leaf wraps the stem in a sheath at its base.",
+    "Flowers are tiny and green with no showy petals, packed into little spikes (spikelets).",
+    "Rhyme to tell them apart: sedges have edges, rushes are round, grasses have joints all the way to the ground."
+   ],
+   "funFact": "Rice, wheat, corn, sugarcane and bamboo are all grasses."
+  },
+  "Polypodiaceae": {
+   "sci": "Polypodiaceae",
+   "common": "Polypody fern family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Pontederiaceae": {
+   "sci": "Pontederiaceae",
+   "common": "Pickerelweed family",
+   "spotIt": "Water plants with glossy leaves and spikes of blue or purple flowers.",
+   "traits": [
+    "Grow in water, rooted in mud or floating.",
+    "Shiny heart- or round-shaped leaves on long, sometimes puffy stalks.",
+    "Flower spikes are blue to purple, often with a yellow spot on one petal."
+   ],
+   "funFact": "Water hyacinth can double its patch in about two weeks."
+  },
+  "Rosaceae": {
+   "sci": "Rosaceae",
+   "common": "Rose family",
+   "spotIt": "Flowers with 5 round petals and a fuzzy center of many stamens.",
+   "traits": [
+    "Flowers usually have 5 petals and lots of stamens in the middle.",
+    "Leaves grow one at a time (alternate) and are often toothed, often with tiny leafy flaps where the leaf meets the stem.",
+    "Fruits are often ones people eat: plums and cherries, loquats and apples, blackberries and dewberries.",
+    "Many have thorns or prickles (roses, dewberries). Leaves, bark and seeds of cherries and plums can be poisonous."
+   ],
+   "funFact": "Apples, pears, peaches, strawberries and almonds are all in the rose family."
+  },
+  "Rubiaceae": {
+   "sci": "Rubiaceae",
+   "common": "Coffee family",
+   "spotIt": "Leaves in pairs or in rings around the stem, with a small flap between them.",
+   "traits": [
+    "Leaves grow in opposite pairs or in whorls (rings) around the stem.",
+    "A small flap or line of tissue (stipule) joins the leaf bases across the stem.",
+    "Flowers are small, often with 4 petals joined at the base into a tube."
+   ],
+   "funFact": "Coffee and gardenias are in this family."
+  },
+  "Rutaceae": {
+   "sci": "Rutaceae",
+   "common": "Citrus family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Salicaceae": {
+   "sci": "Salicaceae",
+   "common": "Willow family",
+   "spotIt": "Fast-growing trees by water, with seeds on cottony fluff.",
+   "traits": [
+    "Love wet ground: riverbanks, ditches, swamps.",
+    "Flowers are dangling catkins, and male and female flowers are on separate trees.",
+    "Seeds float away on white cottony fluff in spring."
+   ],
+   "funFact": "Willow bark was used for pain for thousands of years and led to the invention of aspirin."
+  },
+  "Salviniaceae": {
+   "sci": "Salviniaceae",
+   "common": "Floating fern family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Santalaceae": {
+   "sci": "Santalaceae",
+   "common": "Sandalwood family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Sapindaceae": {
+   "sci": "Sapindaceae",
+   "common": "Soapberry family",
+   "spotIt": "Paired winged seeds that spin like helicopters.",
+   "traits": [
+    "Maples and box elder have leaves in pairs across from each other (opposite).",
+    "Seeds come in joined pairs, each with a papery wing (samaras) that spins as it falls.",
+    "Maple leaves have pointed lobes like a hand. Box elder leaves are split into 3 to 7 leaflets."
+   ],
+   "funFact": "Maple syrup comes from this family, and so does the lychee fruit."
+  },
+  "Saururaceae": {
+   "sci": "Saururaceae",
+   "common": "Lizard's-tail family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Smilacaceae": {
+   "sci": "Smilacaceae",
+   "common": "Greenbrier family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Typhaceae": {
+   "sci": "Typhaceae",
+   "common": "Cattail family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Ulmaceae": {
+   "sci": "Ulmaceae",
+   "common": "Elm family",
+   "spotIt": "Leaves with a lopsided base and straight side veins.",
+   "traits": [
+    "Leaves are toothed, and one side of the base sits lower than the other.",
+    "Straight side veins run in neat parallel lines to the leaf edge.",
+    "Seeds are flat and round with a papery wing all around, and fall in early spring."
+   ],
+   "funFact": "Dutch elm disease, spread by beetles, killed most of America's big street elms in the 1900s."
+  },
+  "Verbenaceae": {
+   "sci": "Verbenaceae",
+   "common": "Verbena family",
+   "spotIt": "Small flowers in a tight cluster or ring that blooms from the outside in.",
+   "traits": [
+    "Many small tube-shaped flowers bunched into a head or spike.",
+    "Leaves grow in pairs across from each other (opposite), usually toothed.",
+    "Stems are often square-ish, like the mint family's."
+   ],
+   "funFact": "Lemon verbena, used in teas and perfumes, is in this family."
+  },
+  "Violaceae": {
+   "sci": "Violaceae",
+   "common": "Violet family",
+   "spotIt": null,
+   "traits": [],
+   "funFact": null
+  },
+  "Vitaceae": {
+   "sci": "Vitaceae",
+   "common": "Grape family",
+   "spotIt": "Climbing vines with tendrils, and berries in bunches like grapes.",
+   "traits": [
+    "Woody vines that climb with curly tendrils that grow across from a leaf.",
+    "Fruits are small berries in grape-like bunches.",
+    "Leaves are either broad and toothed (grapes) or split into leaflets (Virginia creeper, pepper vine)."
+   ],
+   "funFact": "Every kind of grape, wild or grown for wine and jelly, belongs here."
+  }
+ }
+}

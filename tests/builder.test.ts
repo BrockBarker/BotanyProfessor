@@ -61,3 +61,28 @@ test('deck order: easy, common plants first', () => {
   ).map((e: { sci: string }) => e.sci);
   assert.deepEqual(order, ['a', 'd', 'b', 'c']);
 });
+
+test('every species has leaf traits, and family traits match real families', async () => {
+  // @ts-expect-error plain JavaScript module
+  const { familiesFor, parseFamily } = await import('../builder/build-decks.mjs');
+  const content = loadContent();
+  const arrangements = ['alternate', 'opposite', 'whorled', 'basal', 'bundles', null];
+  const types = ['simple', 'lobed', 'compound', 'twice-compound', 'three', 'palmate', 'finely-cut', 'needles', 'scales', 'grasslike', 'fern', 'fan', null];
+  const familiesInContent = new Set<string>();
+  for (const s of content.species.values()) {
+    const card = buildCard(s, content);
+    assert.ok(s.leaf, `${s.sci} needs an entry in content/leaf-traits.json`);
+    assert.ok(arrangements.includes(card.leaf.arrangement), `${s.sci} arrangement ${card.leaf.arrangement}`);
+    assert.ok(types.includes(card.leaf.type), `${s.sci} leaf type ${card.leaf.type}`);
+    familiesInContent.add(parseFamily(card.family).sci);
+  }
+  for (const [sci, f] of Object.entries(content.families) as [string, { spotIt: string; traits: string[] }][]) {
+    assert.ok(familiesInContent.has(sci), `families.json has ${sci} but no species uses it`);
+    assert.ok(f.spotIt.length > 10 && f.traits.length >= 2, sci);
+  }
+  assert.deepEqual(parseFamily('Pea family (Fabaceae)'), { sci: 'Fabaceae', common: 'Pea family' });
+  assert.deepEqual(parseFamily('Fabaceae'), { sci: 'Fabaceae', common: '' });
+  const out = familiesFor({ a: { family: 'Pea family (Fabaceae)' } }, content.families);
+  assert.equal(out.Fabaceae.common, 'Pea family');
+  assert.ok(out.Fabaceae.traits.length > 0);
+});

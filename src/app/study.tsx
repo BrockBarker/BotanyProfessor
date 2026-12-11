@@ -1,28 +1,38 @@
 import * as Haptics from 'expo-haptics';
 import { Image } from 'expo-image';
-import { router } from 'expo-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { useEffect, useMemo, useState } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { PlantDetails, ToxicBadge } from '@/components/PlantDetails';
+import { ToxicBadge } from '@/components/PlantDetails';
 import { PlantPhoto } from '@/components/PlantPhoto';
-import { SwipeCard, type SwipeCardHandle, type SwipeDir } from '@/components/SwipeCard';
+import { Slideshow } from '@/components/Slideshow';
 import { Body, Button, Card, H1, Muted } from '@/components/ui';
 import { C, R, S } from '@/constants/theme';
-import { photoUrl, PLANTS, sightings } from '@/lib/data';
+import { FAMILIES, photoUrl, PLANTS } from '@/lib/data';
+import {
+  categoryMembers,
+  familiesInDeck,
+  familyName,
+  type FamilyGroup,
+  parseFamily,
+  planDaily,
+  planGroupSession,
+} from '@/lib/families';
 import { buildQuestion, lookalikeTip, type Question } from '@/lib/quiz';
-import type { Achievement } from '@/lib/progress';
+import { type Achievement, CATEGORY_LABEL, CATEGORY_ORDER } from '@/lib/progress';
+import { buildSlides, type Slide } from '@/lib/slides';
 import {
   chooseQuizKey,
   introPhotos,
   isKnown,
-  planSession,
   requiredSteps,
   VIEW_LABEL,
   carryMissed,
   type QueueItem,
   type Round,
+  type SessionPlan,
 } from '@/lib/srs';
 import { useStore } from '@/lib/store';
 import type { Photo, Plant, PlantProgress, View as PlantView } from '@/lib/types';
@@ -66,23 +76,57 @@ function startRound(rounds: Round[], round: number): Session {
   };
 }
 
-function newSession(deck: string[], plants: Record<string, PlantProgress>): Session | null {
-  const plan = planSession(deck, PLANTS, plants, Date.now());
-  return plan.rounds.length ? startRound(plan.rounds, 0) : null;
+/** What to study: the whole local deck, or one family's plants. */
+type Scope = {
+  deck: string[];
+  /** Set when studying one family or category; otherwise the daily session. */
+  members?: string[];
+  title: string;
+  backLabel: string;
+};
+
+function planFor(scope: Scope, plants: Record<string, PlantProgress>): SessionPlan & { practice?: boolean } {
+  const now = Date.now();
+  return scope.members ? planGroupSession(scope.members, PLANTS, plants, now) : planDaily(scope.deck, PLANTS, plants, now);
+}
+
+function scopeFor(deck: string[], families: FamilyGroup[], family?: string, category?: string): Scope {
+  const group = family ? families.find((g) => g.sci === family) : undefined;
+  if (group) {
+    const name = familyName(group);
+    return { deck, members: group.members, title: name, backLabel: `Back to the ${name.toLowerCase()}` };
+  }
+  const cat = CATEGORY_ORDER.find((c) => c === category);
+  if (cat) {
+    const label = CATEGORY_LABEL[cat].label;
+    return { deck, members: categoryMembers(deck, PLANTS, cat), title: label, backLabel: `Back to ${label.toLowerCase()}` };
+  }
+  return { deck, title: "Today's plants", backLabel: 'Back to home' };
+}
+
+function newSession(scope: Scope, plants: Record<string, PlantProgress>): Session | null {
+  const { rounds } = planFor(scope, plants);
+  return rounds.length ? startRound(rounds, 0) : null;
 }
 
 export default function Study() {
-  const { deck, study, settings, meet, answer } = useStore();
+  const { deck, study, meet, answer } = useStore();
+  // Opened from a family page: study just that family's plants.
+  const { family, category } = useLocalSearchParams<{ family?: string; category?: string }>();
+  const families = useMemo(() => familiesInDeck(deck, PLANTS), [deck]);
+  const scope = scopeFor(deck, families, family, category);
+  const pool = scope.members && scope.members.length >= 4 ? scope.members : deck;
+  const title = scope.title;
   const pick = (s: Session | null): Current | null => {
     const sci = s && !s.pause ? s.queue[0] : undefined;
     if (!s || !sci) return null;
     if (s.phase === 'teach') return { sci, mode: 'intro', key: 'intro' };
     const key = chooseQuizKey(PLANTS[sci], study.plants[sci]);
     const met = new Set([...Object.keys(study.plants), ...s.rounds.flatMap((r) => r.teach)]);
-    const question = buildQuestion(PLANTS[sci], key, deck, PLANTS, { met });
+    const question = buildQuestion(PLANTS[sci], key, pool, PLANTS, { met });
     return { sci, mode: 'quiz', key, question };
   };
-  const [session, setSession] = useState<Session | null>(() => newSession(deck, study.plants));
+  const [session, setSession] = useState<Session | null>(() => newSession(scope, study.plants));
   const [current, setCurrent] = useState<Current | null>(() => pick(session));
   const [picked, setPicked] = useState<string | null>(null);
   const [retries, setRetries] = useState<Record<string, number>>({});
@@ -91,7 +135,6 @@ export default function Study() {
   const [toast, setToast] = useState<Achievement | null>(null);
   const [turn, setTurn] = useState(0);
   const [started, setStarted] = useState(() => !!session);
-  const cardRef = useRef<SwipeCardHandle>(null);
 
   const go = (next: Session | null) => {
     const c = pick(next);
@@ -129,14 +172,14 @@ export default function Study() {
     go(next);
   };
 
-  const onSwiped = (dir: SwipeDir) => {
+  const onLearnDone = (again: boolean) => {
     if (!current || !session || current.mode !== 'intro') return;
     if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
-    if (dir === 'right' && !session.rounds[session.round].refresh.includes(current.sci)) {
+    if (!again && !session.rounds[session.round].refresh.includes(current.sci)) {
       setTally((t) => ({ ...t, met: t.met + 1 }));
     }
-    // "Again" shows the card once more at the end of this teaching round.
-    advance(session, dir === 'left');
+    // "Again" shows the slides once more at the end of this teaching round.
+    advance(session, again);
   };
 
   const onPick = (sci: string) => {
@@ -172,18 +215,29 @@ export default function Study() {
   };
 
   const keepGoing = () => {
-    const next = newSession(deck, study.plants);
+    const next = newSession(scope, study.plants);
     if (next) setStarted(true);
     go(next);
   };
 
   const plant = current ? PLANTS[current.sci] : null;
 
+  const header = <Stack.Screen options={{ title }} />;
   if (session?.pause) {
-    return <Pause session={session} onContinue={continueSession} onStop={() => go(null)} />;
+    return (
+      <>
+        {header}
+        <Pause session={session} onContinue={continueSession} onStop={() => go(null)} />
+      </>
+    );
   }
   if (!current) {
-    return <Summary tally={tally} earned={earned} started={started} onKeepGoing={keepGoing} />;
+    return (
+      <>
+        {header}
+        <Summary tally={tally} earned={earned} started={started} onKeepGoing={keepGoing} scope={scope} />
+      </>
+    );
   }
   if (!plant || !session) return <View style={{ flex: 1, backgroundColor: C.cream }} />;
 
@@ -195,6 +249,7 @@ export default function Study() {
 
   return (
     <SafeAreaView style={styles.screen} edges={['bottom', 'left', 'right']}>
+      {header}
       {toast ? (
         <View style={styles.toast} accessibilityLiveRegion="polite">
           <Text style={styles.toastTitle}>🏆 {toast.title}</Text>
@@ -211,43 +266,14 @@ export default function Study() {
       </View>
 
       {isIntro ? (
-        <>
-          <View style={styles.cardArea}>
-            <SwipeCard
-              key={`${current.sci}-intro-${turn}`}
-              ref={cardRef}
-              onSwiped={onSwiped}
-              rightLabel="GOT IT"
-              leftLabel="AGAIN"
-            >
-              <ScrollView contentContainerStyle={styles.backContent}>
-                <Text style={[styles.newRibbon, isRefresh && { backgroundColor: C.forest }]}>
-                  {isRefresh ? 'ONE MORE LOOK' : 'NEW PLANT'}
-                </Text>
-                <PhotoPair photos={introPhotos(plant)} plant={plant} height={260} />
-                <PlantDetails
-                  plant={plant}
-                  kidMode={settings.kidMode}
-                  showGallery={false}
-                  sightings={sightings(settings.regionId, plant.sci)}
-                />
-              </ScrollView>
-            </SwipeCard>
-          </View>
-          <View style={styles.buttons}>
-            <Button
-              kind="secondary"
-              label="↺ Again"
-              onPress={() => cardRef.current?.swipe('left')}
-              style={[styles.answerBtn, { borderColor: C.notYet }]}
-            />
-            <Button
-              label="Got it →"
-              onPress={() => cardRef.current?.swipe('right')}
-              style={[styles.answerBtn, { backgroundColor: C.know }]}
-            />
-          </View>
-        </>
+        <Slideshow
+          key={`${current.sci}-intro-${turn}`}
+          plant={plant}
+          slides={slidesFor(plant, families)}
+          ribbon={isRefresh ? 'ONE MORE LOOK' : 'NEW PLANT'}
+          ribbonColor={isRefresh ? C.forest : C.gold}
+          onDone={onLearnDone}
+        />
       ) : current.question ? (
         <QuizCard
           key={`${current.sci}-quiz-${turn}`}
@@ -260,6 +286,16 @@ export default function Study() {
       ) : null}
     </SafeAreaView>
   );
+}
+
+function slidesFor(plant: Plant, families: FamilyGroup[]): Slide[] {
+  const fam = parseFamily(plant.family);
+  const group = fam ? families.find((g) => g.sci === fam.sci) : undefined;
+  return buildSlides(plant, {
+    family: fam ? FAMILIES[fam.sci] : undefined,
+    siblings: group?.members.filter((s) => s !== plant.sci).map((s) => PLANTS[s].common),
+    intro: introPhotos(plant)[0],
+  });
 }
 
 function QuizCard({
@@ -460,15 +496,17 @@ function Summary({
   earned,
   started,
   onKeepGoing,
+  scope,
 }: {
   tally: { right: number; notYet: number; met: number };
   earned: Achievement[];
   started: boolean;
   onKeepGoing: () => void;
+  scope: Scope;
 }) {
-  const { stats, deck, study } = useStore();
-  const [now] = useState(() => Date.now());
-  const more = useMemo(() => planSession(deck, PLANTS, study.plants, now), [deck, study.plants, now]);
+  const { stats, study } = useStore();
+  // Plan once when the summary opens, to know whether to offer more.
+  const [more] = useState(() => planFor(scope, study.plants));
   return (
     <SafeAreaView style={styles.screen} edges={['bottom', 'left', 'right']}>
       <ScrollView contentContainerStyle={{ padding: S.lg, gap: S.lg }}>
@@ -493,13 +531,12 @@ function Summary({
           </View>
         ))}
         {more.rounds.length ? (
-          <Button label={more.newCount ? `Learn ${more.newCount} more` : 'Keep reviewing'} onPress={onKeepGoing} />
-        ) : started && stats.learning >= 12 ? (
-          <Muted style={{ textAlign: 'center' }}>
-            You are learning {stats.learning} plants. Get some of them to known on the coming days to unlock new ones.
-          </Muted>
+          <Button
+            label={more.practice ? 'Practice again' : more.newCount ? `Learn ${more.newCount} more` : 'Keep reviewing'}
+            onPress={onKeepGoing}
+          />
         ) : null}
-        <Button kind={more.rounds.length ? 'secondary' : 'primary'} label="Back to home" onPress={() => router.back()} />
+        <Button kind={more.rounds.length ? 'secondary' : 'primary'} label={scope.backLabel} onPress={() => router.back()} />
       </ScrollView>
     </SafeAreaView>
   );
@@ -508,20 +545,7 @@ function Summary({
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: C.cream },
   topRow: { flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: S.lg, paddingTop: S.sm },
-  cardArea: { flex: 1, padding: S.lg, paddingBottom: S.sm, maxWidth: 560, width: '100%', alignSelf: 'center' },
-  backContent: { padding: S.lg, gap: S.md },
   photo: { borderRadius: 0 },
-  newRibbon: {
-    alignSelf: 'flex-start',
-    backgroundColor: C.gold,
-    color: '#fff',
-    fontWeight: '900',
-    paddingHorizontal: 10,
-    paddingVertical: 3,
-    borderRadius: 6,
-    letterSpacing: 1,
-  },
-  prompt: { padding: S.lg, gap: S.xs, backgroundColor: C.card },
   promptRow: { flexDirection: 'row', gap: S.sm, flexWrap: 'wrap' },
   viewChip: {
     backgroundColor: '#E6EFE2',
@@ -538,17 +562,6 @@ const styles = StyleSheet.create({
   clueLabel: { color: C.forest, fontWeight: '900', letterSpacing: 1, textTransform: 'uppercase' },
   clueText: { fontSize: 22, lineHeight: 30, color: C.ink, fontWeight: '600' },
   clueMore: { fontSize: 16, lineHeight: 22, color: C.muted },
-  buttons: {
-    flexDirection: 'row',
-    gap: S.sm,
-    paddingHorizontal: S.lg,
-    paddingBottom: S.lg,
-    maxWidth: 560,
-    width: '100%',
-    alignSelf: 'center',
-    alignItems: 'center',
-  },
-  answerBtn: { flex: 1, paddingHorizontal: S.sm },
   toast: {
     position: 'absolute',
     top: S.sm,

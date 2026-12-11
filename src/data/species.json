@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-10T21:27:42.765Z",
+ "builtAt": "2026-12-11T02:14:03.478Z",
  "mode": "offline",
  "species": {
   "Acer negundo": {
@@ -27,6 +27,10 @@
     "size": "30 to 50 feet, often leaning.",
     "habitat": "Riverbanks, bottomlands, disturbed lots.",
     "season": "Leaves drop in fall."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "compound"
    },
    "funFact": null,
    "toxic": null,
@@ -85,6 +89,10 @@
     "habitat": "Swamps, wet woods, yards.",
     "season": "One of the first trees to bloom, in January and February."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "lobed"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -134,6 +142,10 @@
     "habitat": "Roadsides, woods edges, yards, stream banks.",
     "season": "Blooms May to July."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "twice-compound"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -180,6 +192,10 @@
     "size": "8 to 24 inches.",
     "habitat": "Lawns, fields, roadsides.",
     "season": "Up in winter; blooms April to May."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "grasslike"
    },
    "funFact": null,
    "toxic": null,
@@ -242,6 +258,10 @@
     "habitat": "Ditches, ponds, bayous, wet lawns.",
     "season": "Blooms spring through fall."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -285,6 +305,10 @@
     "size": "1 to 5 feet.",
     "habitat": "Fields, roadsides, vacant lots, gardens.",
     "season": "Pollen August to October."
+   },
+   "leaf": {
+    "arrangement": null,
+    "type": "finely-cut"
    },
    "funFact": "A single plant can release about a billion pollen grains. It is the main cause of fall hay fever, not goldenrod.",
    "toxic": null,
@@ -331,6 +355,10 @@
     "size": "6 to 20 feet.",
     "habitat": "Bottomland forests, stream banks, fence rows.",
     "season": "Evergreen."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "grasslike"
    },
    "funFact": "Canebrakes once covered millions of acres in the South. Native peoples used cane for baskets, blowguns, arrows and houses.",
    "toxic": null,
@@ -379,6 +407,10 @@
     "size": "1 to 2.5 feet.",
     "habitat": "Sandy roadsides, pine savannas, prairies.",
     "season": "Blooms May to August."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": "Monarch butterfly caterpillars eat milkweed leaves and become poisonous to birds.",
    "toxic": {
@@ -434,6 +466,10 @@
     "habitat": "Marsh edges, ditches, old fields, roadsides.",
     "season": "White and fluffy October to November."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -486,6 +522,10 @@
     "habitat": "Vacant lots, roadsides, gardens, mostly south Louisiana.",
     "season": "Blooms nearly all year near the coast."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -535,6 +575,10 @@
     "habitat": "Rich woods and bottomlands.",
     "season": "Blooms March to May."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "compound"
+   },
    "funFact": "Cut a stem and you will see a cross shape inside, which gives it its name.",
    "toxic": null,
    "edible": null,
@@ -582,6 +626,10 @@
     "size": "3 to 6 feet, arching.",
     "habitat": "Woods edges, pine woods, yards.",
     "season": "Berries August to November."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -640,6 +688,10 @@
     "habitat": "Fence rows, utility poles, woods edges.",
     "season": "Blooms May to September."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": {
     "level": "skin-irritant",
@@ -697,6 +749,10 @@
     "habitat": "Yards, orchards, river bottoms.",
     "season": "Nuts drop October to December."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
+   },
    "funFact": "The word 'pecan' comes from an Algonquian word for a nut that needs a stone to crack.",
    "toxic": null,
    "edible": {
@@ -750,6 +806,10 @@
     "habitat": "Yards, fence rows, bottomland woods. Very common in towns.",
     "season": "Berries ripen in fall and stay into winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -799,6 +859,10 @@
     "size": "5 to 12 feet.",
     "habitat": "Swamp edges, ponds, ditches.",
     "season": "Blooms June to August. Bees and butterflies love it."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -851,6 +915,10 @@
     "habitat": "Woods edges, yards, roadsides.",
     "season": "Blooms February to March, before leaves."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -900,6 +968,10 @@
     "habitat": "Sandy roadsides, fields, burned pine woods.",
     "season": "Blooms July to October."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -945,6 +1017,10 @@
     "size": "3 to 7 feet.",
     "habitat": "Ditches, marsh edges, wet meadows, stream banks.",
     "season": "Blooms May to August."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "twice-compound"
    },
    "funFact": null,
    "toxic": {
@@ -1009,6 +1085,10 @@
     "habitat": "Planted in yards in south Louisiana and spreading into nearby woods.",
     "season": "Green all year."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -1057,6 +1137,10 @@
     "size": "1 to 5 feet.",
     "habitat": "Pastures, roadsides, coastal prairies.",
     "season": "Blooms March to June."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
    },
    "funFact": null,
    "toxic": null,
@@ -1110,6 +1194,10 @@
     "habitat": "Fence rows, woods edges, old home sites.",
     "season": "Fruit ripens in fall."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "three"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -1158,6 +1246,10 @@
     "size": "3 to 6 feet.",
     "habitat": "Bayou banks, ditches, swamp edges throughout south Louisiana.",
     "season": "Dies back with hard frost."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -1209,6 +1301,10 @@
     "habitat": "Roadsides, sandy fields.",
     "season": "Blooms April to June."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -1257,6 +1353,10 @@
     "habitat": "Under taller trees in upland woods, and in yards.",
     "season": "Blooms March to April."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -1299,6 +1399,10 @@
     "size": "4 to 16 inches.",
     "habitat": "Lawns, pastures, roadsides, gardens.",
     "season": "Green in summer, tan in winter."
+   },
+   "leaf": {
+    "arrangement": null,
+    "type": "grasslike"
    },
    "funFact": null,
    "toxic": null,
@@ -1345,6 +1449,10 @@
     "habitat": "Gardens, lawns, flower beds.",
     "season": "Spring through fall."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "grasslike"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -1390,6 +1498,10 @@
     "size": "1 to 4 feet.",
     "habitat": "Roadsides, fields, vacant lots.",
     "season": "Blooms May to August."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "finely-cut"
    },
    "funFact": "The garden carrot was bred from this wild plant. Its thin white root smells like carrot.",
    "toxic": null,
@@ -1452,6 +1564,10 @@
     "habitat": "Woods edges and disturbed areas in south Louisiana.",
     "season": "Dies back in winter; bulbils sprout in spring."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -1504,6 +1620,10 @@
     "habitat": "Old fields, fence rows, woods edges.",
     "season": "Fruit ripens September to November."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -1552,6 +1672,10 @@
     "habitat": "Lawns, roadsides, fields.",
     "season": "Blooms March to June."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -1599,6 +1723,10 @@
     "size": "15 to 25 feet, rounded.",
     "habitat": "Yards and lots in south Louisiana; sometimes escapes into woods.",
     "season": "Flowers in winter; fruit March to April."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -1653,6 +1781,10 @@
     "habitat": "Sandy woods, cheniers, woods edges in south Louisiana.",
     "season": "Blooms April to June."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "three"
+   },
    "funFact": "In Cajun folk medicine it is called 'mamou', and the town of Mamou is named for it.",
    "toxic": {
     "level": "poisonous",
@@ -1699,6 +1831,10 @@
     "size": "3 to 8 feet.",
     "habitat": "Pastures, roadsides, vacant lots, clearcuts.",
     "season": "Blooms September to November."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "finely-cut"
    },
    "funFact": null,
    "toxic": {
@@ -1748,6 +1884,10 @@
     "size": "50 to 70 feet.",
     "habitat": "Bottomland woods, stream banks, yards.",
     "season": "Leaves drop early in fall."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "compound"
    },
    "funFact": null,
    "toxic": null,
@@ -1802,6 +1942,10 @@
     "habitat": "Sandy roadsides, beaches, fields.",
     "season": "Blooms May to frost."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -1848,6 +1992,10 @@
     "size": "Sprawls 1 to 4 feet over other plants.",
     "habitat": "Woods edges, gardens, fence rows.",
     "season": "Winter and spring."
+   },
+   "leaf": {
+    "arrangement": "whorled",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -1903,6 +2051,10 @@
     "size": "Climbs 10 to 20 feet on fences and shrubs.",
     "habitat": "Pine woods, fence rows, yards.",
     "season": "Blooms January to April."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -1962,6 +2114,10 @@
     "habitat": "Lawns, fields, roadsides.",
     "season": "Blooms March to May."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "lobed"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -2007,6 +2163,10 @@
     "size": "40 to 70 feet.",
     "habitat": "Bottomlands, pastures, fence rows.",
     "season": "Pods drop in fall and winter."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
    },
    "funFact": null,
    "toxic": null,
@@ -2067,6 +2227,10 @@
     "habitat": "Marshes, ditches, bayou banks.",
     "season": "Blooms June to September."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -2114,6 +2278,10 @@
     "habitat": "Wet lawns, ditches, pond edges.",
     "season": "Most of the year."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -2159,6 +2327,10 @@
     "size": "15 to 40 feet, pyramid-shaped.",
     "habitat": "Woods and yards.",
     "season": "Green all year; berries in winter."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -2211,6 +2383,10 @@
     "habitat": "Woods, fence rows, cheniers and hedges.",
     "season": "Green all year; berries in fall and winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": "It is the only plant native to North America with caffeine. Native peoples brewed a strong 'black drink' from it.",
    "toxic": {
     "level": "poisonous",
@@ -2262,6 +2438,10 @@
     "habitat": "Roadsides, pine plantations, rights of way. Spreading in central and southeast Louisiana.",
     "season": "Plumes March to May."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "grasslike"
+   },
    "funFact": "One of the world's worst weeds. Report new patches to the LSU AgCenter or the Louisiana Department of Agriculture.",
    "toxic": null,
    "edible": null,
@@ -2308,6 +2488,10 @@
     "size": "2 to 3 feet.",
     "habitat": "Swamps, bayou edges, wet ditches.",
     "season": "Blooms April to May."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "grasslike"
    },
    "funFact": "It is one of the 'Louisiana irises', a group found together only in south Louisiana and loved by gardeners worldwide.",
    "toxic": {
@@ -2358,6 +2542,10 @@
     "habitat": "Fence rows, old fields, cemeteries.",
     "season": "Green all year; turns a bit bronze in winter."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "scales"
+   },
    "funFact": "Its fragrant wood is used for cedar chests and pencils.",
    "toxic": null,
    "edible": null,
@@ -2407,6 +2595,10 @@
     "habitat": "Planted everywhere: yards, streets, parking lots. Rarely spreads on its own.",
     "season": "Blooms all summer."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -2450,6 +2642,10 @@
     "size": "4 to 16 inches.",
     "habitat": "Lawns, gardens, fields. Turns fields purple in February.",
     "season": "Blooms January to April."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -2500,6 +2696,10 @@
     "size": "2 to 6 feet.",
     "habitat": "Gardens; escapes to roadsides and vacant lots in south Louisiana.",
     "season": "Blooms spring through frost."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -2553,6 +2753,10 @@
     "habitat": "Yards, vacant lots, woods edges, especially in towns.",
     "season": "Green all year. Flowers in early summer."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -2602,6 +2806,10 @@
     "size": "5 to 20 feet, forming dense thickets.",
     "habitat": "Bottomland woods, fence rows, stream banks. One of the worst invaders of Louisiana forests.",
     "season": "Flowers April to May."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -2663,6 +2871,10 @@
     "habitat": "Woods, old fields, yards and roadsides. Very common.",
     "season": "Leaves drop in fall; gumballs hang on through winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
+   },
    "funFact": "The sap hardens into a sweet-smelling resin that people once chewed like gum.",
    "toxic": null,
    "edible": null,
@@ -2718,6 +2930,10 @@
     "habitat": "Stream banks, swamps, ditches.",
     "season": "Blooms August to October."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -2766,6 +2982,10 @@
     "size": "Climbs or sprawls 20 to 30 feet, smothering shrubs.",
     "habitat": "Fence rows, woods edges, yards. Everywhere.",
     "season": "Blooms April to June, a few later."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -2830,6 +3050,10 @@
     "habitat": "Woods edges, fences, gardens.",
     "season": "Blooms mostly March to June."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -2871,6 +3095,10 @@
     "size": "Climbs 30 to 90 feet, smothering plants.",
     "habitat": "Pine woods, woods edges, ditches. Spreads on pine straw and equipment.",
     "season": "Turns brown in winter but the dead mats stay."
+   },
+   "leaf": {
+    "arrangement": null,
+    "type": "fern"
    },
    "funFact": null,
    "toxic": null,
@@ -2922,6 +3150,10 @@
     "habitat": "Yards, parks, and rich woods.",
     "season": "Green all year. Flowers late spring into summer."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": "Magnolias are an ancient group of flowering plants. They were around before bees, so their flowers are pollinated mostly by beetles.",
    "toxic": null,
    "edible": null,
@@ -2971,6 +3203,10 @@
     "habitat": "Wet woods, bayheads, pine savanna edges.",
     "season": "Mostly evergreen in south Louisiana. Flowers late spring."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -3018,6 +3254,10 @@
     "size": "2 to 5 feet.",
     "habitat": "Shady woods edges, cheniers, gardens.",
     "season": "Blooms summer to frost."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -3070,6 +3310,10 @@
     "habitat": "Old home sites, fence rows, field edges, woods edges.",
     "season": "Flowers April; berries hang on after leaves drop."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "twice-compound"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -3118,6 +3362,10 @@
     "size": "1 to 3 feet.",
     "habitat": "Sandy fields, roadsides, prairies.",
     "season": "Blooms June to September."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -3170,6 +3418,10 @@
     "habitat": "Pine woods, marsh edges, fence rows, yards. Very common.",
     "season": "Green all year; berries fall and winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": "Early colonists boiled the waxy berries to make fragrant bayberry candles.",
    "toxic": null,
    "edible": null,
@@ -3219,6 +3471,10 @@
     "size": "30 to 50 feet.",
     "habitat": "Woods edges, fence rows, yards.",
     "season": "Fruit ripens April to June."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -3274,6 +3530,10 @@
     "habitat": "Pine savannas, prairies; very popular in landscaping.",
     "season": "Pink in October and November."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "grasslike"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -3321,6 +3581,10 @@
     "habitat": "Planted in yards; escapes into nearby woods.",
     "season": "Green all year; berries in winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "twice-compound"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -3367,6 +3631,10 @@
     "size": "Climbs or sprawls 10 to 30 feet.",
     "habitat": "Woods edges, fence rows, yards.",
     "season": "Berries late summer and fall."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "twice-compound"
    },
    "funFact": null,
    "toxic": {
@@ -3419,6 +3687,10 @@
     "habitat": "Lakes, ponds, slow bayous.",
     "season": "Blooms June to September."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -3466,6 +3738,10 @@
     "habitat": "Sandy roadsides, lawns, fields.",
     "season": "Blooms March to May."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -3511,6 +3787,10 @@
     "size": "Floats on the surface.",
     "habitat": "Ponds, lakes, slow bayous.",
     "season": "Blooms spring through fall."
+   },
+   "leaf": {
+    "arrangement": null,
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -3567,6 +3847,10 @@
     "habitat": "Upland woods and swamp edges.",
     "season": "Scarlet in September and October."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -3614,6 +3898,10 @@
     "habitat": "Roadsides, lawns, fields.",
     "season": "Blooms March to June."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": "Kids rub the flower on their noses to get a dusting of yellow pollen, which is why many Louisianans call it 'buttercups'.",
    "toxic": null,
    "edible": null,
@@ -3657,6 +3945,10 @@
     "habitat": "Swamps, wet woods, ditches.",
     "season": "Spring through fall."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "fern"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -3699,6 +3991,10 @@
     "size": "2 to 4 feet.",
     "habitat": "Wet woods, swamp edges, pine savanna seeps.",
     "season": "Brown fertile fronds March to May."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "fern"
    },
    "funFact": null,
    "toxic": null,
@@ -3744,6 +4040,10 @@
     "size": "Climbs 50 feet or more up trees and walls.",
     "habitat": "Woods, fences, walls.",
     "season": "Red in fall; berries late summer."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "palmate"
    },
    "funFact": null,
    "toxic": {
@@ -3804,6 +4104,10 @@
     "habitat": "Roadsides, pastures, lawns.",
     "season": "Seed heads May to October."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "grasslike"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -3851,6 +4155,10 @@
     "size": "Vines 6 to 25 feet, climbing with tendrils.",
     "habitat": "Fields, fence rows, roadsides.",
     "season": "Blooms May to September."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
    },
    "funFact": "Gulf fritillary butterfly caterpillars (orange with black spikes) eat only passionflower leaves.",
    "toxic": null,
@@ -3906,6 +4214,10 @@
     "habitat": "On branches of oaks, hackberries, elms and other trees. It is a parasite that taps into the tree for water.",
     "season": "Green all year; easiest to see in winter."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -3955,6 +4267,10 @@
     "habitat": "Lawns, ditches, levees, lake shores.",
     "season": "Blooms spring through fall."
    },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -4003,6 +4319,10 @@
     "size": "4 to 10 feet.",
     "habitat": "Fence rows, woods edges, clearings, yards.",
     "season": "Berries July to October."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -4066,6 +4386,10 @@
     "habitat": "Open, sunny pine savannas that burn every few years, mostly in central and southwest Louisiana and the Florida parishes.",
     "season": "Green all year. Seedlings spend years as a 'grass stage' tuft before shooting up."
    },
+   "leaf": {
+    "arrangement": "bundles",
+    "type": "needles"
+   },
    "funFact": "Longleaf pine forests once covered about 90 million acres of the Southeast. Fire keeps them healthy.",
    "toxic": null,
    "edible": null,
@@ -4112,6 +4436,10 @@
     "size": "60 to 100 feet tall with a tall straight trunk.",
     "habitat": "Pine plantations, old fields and upland woods, especially north and central Louisiana.",
     "season": "Green all year."
+   },
+   "leaf": {
+    "arrangement": "bundles",
+    "type": "needles"
    },
    "funFact": null,
    "toxic": null,
@@ -4167,6 +4495,10 @@
     "habitat": "Lawns, roadsides, pastures.",
     "season": "Blooms March to July."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "simple"
+   },
    "funFact": "Pull a leaf apart slowly and the stringy veins stretch out like threads.",
    "toxic": null,
    "edible": {
@@ -4221,6 +4553,10 @@
     "habitat": "Stream banks, bottomlands, parks.",
     "season": "Leaves drop in fall; the white limbs stand out all winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -4270,6 +4606,10 @@
     "habitat": "On the limbs of live oaks and other trees, and on old roofs.",
     "season": "All year; green after rain, brown and curled during droughts."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "fern"
+   },
    "funFact": "It can lose most of its water and look dead for weeks, then 'come back to life' within hours of a rain. It flew on the Space Shuttle Discovery in 1997.",
    "toxic": null,
    "edible": null,
@@ -4313,6 +4653,10 @@
     "size": "2 to 4 feet.",
     "habitat": "Shallow edges of ponds, marshes, ditches.",
     "season": "Blooms May to October."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -4362,6 +4706,10 @@
     "habitat": "Bayous, lakes, canals, ponds.",
     "season": "Blooms spring through fall."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "simple"
+   },
    "funFact": "Brought to the 1884 World's Fair in New Orleans as a pretty novelty, it soon clogged waterways across the South.",
    "toxic": null,
    "edible": null,
@@ -4407,6 +4755,10 @@
     "size": "70 to 100 feet, fast-growing.",
     "habitat": "Riverbanks, sandbars, levees.",
     "season": "Cotton flies in April and May."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -4454,6 +4806,10 @@
     "size": "4 to 15 feet, forming thickets.",
     "habitat": "Fence rows, roadsides, old fields.",
     "season": "Blooms February to March; fruit May to July."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -4508,6 +4864,10 @@
     "habitat": "Yards, hedges, fence rows and woods. Birds spread it widely.",
     "season": "Green all year. Flowers February to March."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -4558,6 +4918,10 @@
     "size": "40 to 70 feet.",
     "habitat": "Fence rows, woods edges, yards.",
     "season": "Flowers in spring; fruit in early summer."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": {
@@ -4622,6 +4986,10 @@
     "habitat": "Roadsides, woods edges, old fields, mostly north and central Louisiana.",
     "season": "Dies back with frost."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "three"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -4681,6 +5049,10 @@
     "habitat": "Dry upland woods.",
     "season": "Leaves drop in fall."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -4727,6 +5099,10 @@
     "habitat": "Yards, streets, bottomlands and woods. Very common.",
     "season": "Leaves are partly evergreen; they drop slowly over winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -4772,6 +5148,10 @@
     "size": "60 to 90 feet tall.",
     "habitat": "Streets, parks and wet bottomland woods.",
     "season": "Leaves drop in fall."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -4828,6 +5208,10 @@
     "size": "40 to 80 feet tall and often wider than it is tall, with massive limbs that can touch the ground.",
     "habitat": "Yards, parks, old plantation alleys, coastal ridges (cheniers) and town streets.",
     "season": "Green all year. New leaves push off the old ones in spring."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": "Some Louisiana live oaks are hundreds of years old. The Live Oak Society keeps a registry of them.",
    "toxic": null,
@@ -4888,6 +5272,10 @@
     "habitat": "Old fields, roadsides, pine woods.",
     "season": "Red fall color in October."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -4945,6 +5333,10 @@
     "habitat": "Pastures, fence rows, prairies.",
     "season": "Blooms spring through fall."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -5001,6 +5393,10 @@
     "habitat": "Fields, roadsides, ditches, lawns.",
     "season": "Flowers February to April; berries April to May."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -5049,6 +5445,10 @@
     "habitat": "Roadsides, fields, prairies, gardens.",
     "season": "Blooms May to August."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -5096,6 +5496,10 @@
     "size": "3 to 6 feet tall; the trunk is usually underground.",
     "habitat": "Swamps, bottomland woods and levee forests.",
     "season": "Green all year."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "fan"
    },
    "funFact": "It is Louisiana's most common native palm. Palmetto fans were used for thatch roofs and baskets.",
    "toxic": null,
@@ -5151,6 +5555,10 @@
     "habitat": "Banks of rivers, bayous, ditches and sandbars.",
     "season": "Leaves drop in fall."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -5199,6 +5607,10 @@
     "habitat": "Lawns, open woods, roadsides.",
     "season": "Blooms March to May."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "lobed"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -5240,6 +5652,10 @@
     "size": "Small plants that pile into thick mats covering whole lakes.",
     "habitat": "Lakes, ponds, bayous.",
     "season": "All year in mild winters."
+   },
+   "leaf": {
+    "arrangement": null,
+    "type": "simple"
    },
    "funFact": "Louisiana releases tiny salvinia weevils that eat only this plant, to help control it.",
    "toxic": null,
@@ -5289,6 +5705,10 @@
     "size": "5 to 12 feet.",
     "habitat": "Ditches, fence rows, wet roadsides.",
     "season": "Flowers April to June; berries summer."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "compound"
    },
    "funFact": null,
    "toxic": {
@@ -5360,6 +5780,10 @@
     "habitat": "Old fields, fence rows, upland woods.",
     "season": "Orange, red and yellow in fall."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
+   },
    "funFact": "Dried, ground sassafras leaves make filé powder, used to thicken gumbo.",
    "toxic": null,
    "edible": {
@@ -5411,6 +5835,10 @@
     "size": "1 to 3 feet, in colonies.",
     "habitat": "Swamps, shallow water, wet woods.",
     "season": "Blooms May to August."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -5465,6 +5893,10 @@
     "habitat": "Ditches, lake edges, wet disturbed ground.",
     "season": "Blooms spring through summer."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -5513,6 +5945,10 @@
     "habitat": "Lawns, fields, open woods.",
     "season": "Blooms March to May."
    },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "grasslike"
+   },
    "funFact": "It is not a grass at all. It is a tiny iris.",
    "toxic": null,
    "edible": null,
@@ -5559,6 +5995,10 @@
     "size": "Climbs and tangles 10 to 20 feet.",
     "habitat": "Woods edges, fence rows, thickets.",
     "season": "Green most of the year."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -5607,6 +6047,10 @@
     "size": "3 to 7 feet, in colonies.",
     "habitat": "Old fields, roadsides, ditches.",
     "season": "Blooms September to November."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": "Goldenrod gets blamed for hay fever, but its heavy pollen is carried by insects, not wind.",
    "toxic": null,
@@ -5657,6 +6101,10 @@
     "habitat": "Gardens, vacant lots, sidewalks.",
     "season": "Cool months; blooms winter and spring."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "lobed"
+   },
    "funFact": null,
    "toxic": null,
    "edible": {
@@ -5705,6 +6153,10 @@
     "habitat": "Roadsides, field edges, ditches.",
     "season": "Blooms May to October."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "grasslike"
+   },
    "funFact": null,
    "toxic": {
     "level": "poisonous",
@@ -5751,6 +6203,10 @@
     "size": "Sprawls along the ground, 4 to 16 inches long.",
     "habitat": "Lawns, gardens, shady moist spots.",
     "season": "Cool season, November to April."
+   },
+   "leaf": {
+    "arrangement": "opposite",
+    "type": "simple"
    },
    "funFact": "Look for a single line of tiny hairs running down one side of the stem, switching sides at each leaf pair.",
    "toxic": null,
@@ -5810,6 +6266,10 @@
     "size": "2 to 12 inches.",
     "habitat": "Lawns, roadsides, gardens, cracks in sidewalks.",
     "season": "Blooms mostly late winter and spring, some all year."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "lobed"
    },
    "funFact": null,
    "toxic": null,
@@ -5875,6 +6335,10 @@
     "habitat": "Swamps, bayous, lake edges and wet yards.",
     "season": "Green in summer, orange in fall, bare in winter."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": "needles"
+   },
    "funFact": "It is the state tree of Louisiana. It is a conifer that loses its needles every winter, which is why it is called 'bald'.",
    "toxic": null,
    "edible": null,
@@ -5926,6 +6390,10 @@
     "habitat": "Hanging from oaks, cypress and other trees, especially in humid south Louisiana.",
     "season": "All year; greener after rain."
    },
+   "leaf": {
+    "arrangement": null,
+    "type": null
+   },
    "funFact": "It is not a moss and not from Spain. It is a flowering plant in the pineapple family and does not harm the trees it hangs on. Cajuns used it to stuff mattresses and in bousillage walls.",
    "toxic": null,
    "edible": null,
@@ -5972,6 +6440,10 @@
     "size": "A ground cover, a shrub, or a vine climbing 50 feet up trees.",
     "habitat": "Everywhere: woods, yards, fence rows, levees.",
     "season": "All year; bare vines and roots can still cause a rash in winter."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "three"
    },
    "funFact": "Birds eat the berries safely and spread the seeds. Only people (and some primates) get the rash.",
    "toxic": {
@@ -6041,6 +6513,10 @@
     "habitat": "Roadsides, fields, open woods.",
     "season": "Blooms March to June."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "grasslike"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -6090,6 +6566,10 @@
     "habitat": "Everywhere: ditches, fields, prairies, marsh edges, yards.",
     "season": "Fall color in November; white seeds through winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": "Brought from China for its seed wax, it now takes over Louisiana's coastal prairies. Removing it helps native plants.",
    "toxic": {
     "level": "poisonous",
@@ -6137,6 +6617,10 @@
     "habitat": "Planted along highways and in pastures; spreads to roadsides.",
     "season": "Blooms March to May."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "three"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -6180,6 +6664,10 @@
     "size": "2 to 6 inches tall, creeping along the ground.",
     "habitat": "Lawns, parks, roadsides.",
     "season": "Blooms spring and summer."
+   },
+   "leaf": {
+    "arrangement": null,
+    "type": "three"
    },
    "funFact": null,
    "toxic": null,
@@ -6230,6 +6718,10 @@
     "size": "4 to 9 feet.",
     "habitat": "Marshes, ditches, pond edges.",
     "season": "Brown heads summer and fall, bursting into fluff in winter."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "grasslike"
    },
    "funFact": null,
    "toxic": null,
@@ -6287,6 +6779,10 @@
     "habitat": "Dry woods, fence rows, pastures.",
     "season": "Leaves drop in fall; corky wings are easiest to see in winter."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -6340,6 +6836,10 @@
     "habitat": "Bottomlands, stream sides, old yards.",
     "season": "Seeds in February and March."
    },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
+   },
    "funFact": null,
    "toxic": null,
    "edible": null,
@@ -6383,6 +6883,10 @@
     "size": "3 to 8 inches.",
     "habitat": "Lawns, woods, shady yards.",
     "season": "Blooms February to April."
+   },
+   "leaf": {
+    "arrangement": "basal",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -6440,6 +6944,10 @@
     "size": "Climbs 60 to 100 feet into trees.",
     "habitat": "Woods edges, fence rows, yards.",
     "season": "Fruit ripens August to September."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "simple"
    },
    "funFact": null,
    "toxic": null,
@@ -6510,6 +7018,10 @@
     "size": "Climbs 40 feet or more.",
     "habitat": "Old home sites, woods edges, roadsides.",
     "season": "Blooms March to April."
+   },
+   "leaf": {
+    "arrangement": "alternate",
+    "type": "compound"
    },
    "funFact": null,
    "toxic": {

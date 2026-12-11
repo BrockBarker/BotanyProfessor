@@ -1,13 +1,15 @@
 import decksJson from '@/data/decks.json';
+import familiesJson from '@/data/families.json';
 import regionsJson from '@/data/regions.json';
 import speciesJson from '@/data/species.json';
 
-import type { Deck, Plant, Region } from './types';
+import type { Deck, FamilyInfo, Plant, Region } from './types';
 
 export const PLANTS = (speciesJson as unknown as { species: Record<string, Plant> }).species;
 export const DATA_MODE = (speciesJson as unknown as { mode: 'online' | 'offline' }).mode;
 export const DATA_BUILT_AT = (speciesJson as unknown as { builtAt: string }).builtAt;
 export const DECKS = (decksJson as unknown as { decks: Record<string, Deck> }).decks;
+export const FAMILIES = (familiesJson as unknown as { families: Record<string, FamilyInfo> }).families;
 export const REGIONS = (regionsJson as unknown as { regions: Region[] }).regions;
 
 export type ZipResult = { ok: true; region: Region } | { ok: false; message: string };

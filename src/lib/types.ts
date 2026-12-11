@@ -20,6 +20,21 @@ export type SafetyText = { summary: string; caution?: string; hazards?: string; 
 
 export type Lookalike = { name: string; sci: string; dangerous: boolean; tell: string };
 
+export type LeafArrangement = 'alternate' | 'opposite' | 'whorled' | 'basal' | 'bundles';
+export type LeafType =
+  | 'simple'
+  | 'lobed'
+  | 'compound'
+  | 'twice-compound'
+  | 'three'
+  | 'palmate'
+  | 'finely-cut'
+  | 'needles'
+  | 'scales'
+  | 'grasslike'
+  | 'fern'
+  | 'fan';
+
 export type Plant = {
   id: string;
   sci: string;
@@ -34,6 +49,7 @@ export type Plant = {
   views: View[];
   spotIt: string;
   desc: Partial<Record<'leaves' | 'bark' | 'flowers' | 'fruit' | 'size' | 'habitat' | 'season', string>>;
+  leaf?: { arrangement: LeafArrangement | null; type: LeafType | null };
   funFact: string | null;
   toxic: { level: 'poisonous' | 'deadly' | 'skin-irritant'; note: string } | null;
   edible: SafetyText | null;
@@ -47,6 +63,9 @@ export type Plant = {
   cSource?: string;
   categories: Record<CategoryKey, boolean>;
 };
+
+/** Plain-language traits for a plant family, keyed by its scientific name. */
+export type FamilyInfo = { sci: string; common: string; spotIt: string | null; traits: string[]; funFact: string | null };
 
 export type DeckEntry = { sci: string; count: number };
 export type Deck = { name: string; species: DeckEntry[] };
