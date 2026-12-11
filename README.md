@@ -1,8 +1,10 @@
 # Botany Professor
 
 Learn the plants around you. Enter a zip code and get a deck of flash cards for the
-plants that grow near you, easiest and most common first. Swipe right if you know it,
-left if you don't yet; spaced repetition brings each plant back at the right time.
+plants that grow near you, easiest and most common first. Each round teaches you a few
+plants, then quizzes you on them with multiple choice (pick the name for a photo, or pick
+the photo for a name). Plants you miss get one more look in the next round, and spaced
+repetition brings each plant back on later days.
 
 This is the first version: a **Louisiana pilot** (zip codes 700 to 714, nine regional
 decks, 128 hand-written plant cards).

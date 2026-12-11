@@ -137,23 +137,61 @@ export function grade(plant: Plant, prev: PlantProgress, key: string, correct: b
 
 export type QueueItem = { sci: string; mode: 'intro' | 'quiz' };
 
-export type SessionPlan = { queue: QueueItem[]; dueCount: number; newCount: number };
+/**
+ * A session is a run of rounds. Each round teaches a few plants (intro cards), then
+ * quizzes you on those same plants with a few older ones mixed in. `refresh` lists
+ * plants being taught again because you missed them in the last quiz.
+ */
+export type Round = { teach: string[]; quiz: string[]; refresh: string[] };
+
+export type SessionPlan = { rounds: Round[]; queue: QueueItem[]; dueCount: number; newCount: number };
+
+export type PlanOptions = {
+  maxReviews?: number;
+  maxNew?: number;
+  maxLearning?: number;
+  /** New plants taught per round. */
+  teachSize?: number;
+  /** Most older plants mixed into one quiz round. */
+  reviewsPerRound?: number;
+  rand?: () => number;
+};
+
+export function shuffle<T>(items: T[], rand: () => number = Math.random): T[] {
+  const a = [...items];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Quiz order: shuffled, and never opening with the plant you saw last. */
+export function quizOrder(taught: string[], reviews: string[], rand: () => number = Math.random): string[] {
+  const q = shuffle([...taught, ...reviews], rand);
+  const last = taught[taught.length - 1];
+  if (q.length > 1 && q[0] === last) [q[0], q[1]] = [q[1], q[0]];
+  return q;
+}
 
 /**
- * Build today's session. Due reviews come first; new plants unlock only while the
- * pile of plants still being learned stays small, so known plants have to pile up
- * before more new ones arrive.
+ * Build today's session as teach-then-quiz rounds. Due reviews are spread across the
+ * quiz rounds; new plants unlock only while the pile of plants still being learned
+ * stays small, so known plants have to pile up before more new ones arrive.
  */
 export function planSession(
   deck: string[],
   plants: Record<string, Plant>,
   progress: Record<string, PlantProgress>,
   now: number,
-  opts: { maxReviews?: number; maxNew?: number; maxLearning?: number } = {},
+  opts: PlanOptions = {},
 ): SessionPlan {
   const maxReviews = opts.maxReviews ?? 20;
-  const maxNew = opts.maxNew ?? 5;
+  const maxNew = opts.maxNew ?? 8;
   const maxLearning = opts.maxLearning ?? 12;
+  const teachSize = Math.max(1, opts.teachSize ?? 4);
+  const reviewsPerRound = Math.max(1, opts.reviewsPerRound ?? 6);
+  const rand = opts.rand ?? Math.random;
 
   const inDeck = deck.filter((sci) => plants[sci]);
   const due = inDeck
@@ -166,19 +204,50 @@ export function planSession(
   if (due.length >= 15) newSlots = Math.min(newSlots, 1);
   const fresh = inDeck.filter((sci) => !progress[sci]).slice(0, newSlots);
 
-  // Spread new plants through the reviews so the session does not start with a wall of new names.
-  const queue: QueueItem[] = due.map((sci) => ({ sci, mode: 'quiz' as const }));
-  fresh.forEach((sci, i) => {
-    const at = Math.min(queue.length, i * 3);
-    queue.splice(at, 0, { sci, mode: 'intro' });
-  });
-  return { queue, dueCount: due.length, newCount: fresh.length };
+  const teachChunks: string[][] = [];
+  for (let i = 0; i < fresh.length; i += teachSize) teachChunks.push(fresh.slice(i, i + teachSize));
+  const roundCount = Math.max(teachChunks.length, Math.ceil(due.length / reviewsPerRound));
+  const perRound = roundCount ? Math.ceil(due.length / roundCount) : 0;
+
+  const rounds: Round[] = [];
+  for (let r = 0; r < roundCount; r++) {
+    const teach = teachChunks[r] ?? [];
+    const reviews = due.slice(r * perRound, (r + 1) * perRound);
+    rounds.push({ teach, quiz: quizOrder(teach, reviews, rand), refresh: [] });
+  }
+
+  const queue: QueueItem[] = rounds.flatMap((r) => [
+    ...r.teach.map((sci) => ({ sci, mode: 'intro' as const })),
+    ...r.quiz.map((sci) => ({ sci, mode: 'quiz' as const })),
+  ]);
+  return { rounds, queue, dueCount: due.length, newCount: fresh.length };
 }
 
-/** Where to put a plant back into the running queue. */
-export function requeue(queue: QueueItem[], item: QueueItem, gap: number): QueueItem[] {
-  const next = [...queue];
-  next.splice(Math.min(gap, next.length), 0, item);
+/**
+ * Plants missed in round `index`'s quiz get taught again at the start of the next
+ * round and quizzed again in it. If that was the last round, a short extra round is
+ * added just for them.
+ */
+export function carryMissed(rounds: Round[], index: number, missed: string[], rand: () => number = Math.random): Round[] {
+  const unique = [...new Set(missed)];
+  if (!unique.length) return rounds;
+  const next = [...rounds];
+  const following = next[index + 1];
+  if (following) {
+    const teach = [...unique, ...following.teach.filter((s) => !unique.includes(s))];
+    const others = following.quiz.filter((s) => !unique.includes(s));
+    next[index + 1] = {
+      teach,
+      quiz: quizOrder(
+        teach,
+        others.filter((s) => !teach.includes(s)),
+        rand,
+      ),
+      refresh: unique,
+    };
+  } else {
+    next.push({ teach: unique, quiz: quizOrder(unique, [], rand), refresh: unique });
+  }
   return next;
 }
 
