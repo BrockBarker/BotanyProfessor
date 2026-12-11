@@ -23,6 +23,14 @@ decks, 128 hand-written plant cards).
   family traits in `content/families.json`), trees and woody, herbaceous, weeds,
   invasives, natives, edibles and medicinals. Each runs the same rounds on just that
   group. Leaf type and arrangement per species live in `content/leaf-traits.json`.
+- **Food for caterpillars.** Plants that butterfly or moth caterpillars feed on get a
+  slide and a plant-page section naming them (butterflies first). Records come from
+  HOSTS (Natural History Museum, London, CC0): North American, species-level records
+  only, and only butterflies and moths seen in Louisiana on iNaturalist. Plants with
+  no records show nothing. Fetched by the deck builder (`--no-hosts` to skip); old
+  plant names used for matching are in `content/host-synonyms.json`.
+- **Current families.** Families follow APG IV. Family pages and slides mention older
+  names from older field guides (for example maples, formerly Aceraceae).
 - **Never a dead end.** When today's paced plan is done, "Keep learning" carries on
   with more new plants, and once every local plant is met it offers practice.
 - **Plant pages.** Name, family, native / non-native / invasive badge, C-value with a

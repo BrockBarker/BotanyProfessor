@@ -109,18 +109,35 @@ const styles = StyleSheet.create({
 
 export function FamilyTraits({ sci }: { sci: string }) {
   const info = FAMILIES[sci];
-  if (!info?.spotIt) return null;
-  return (
-    <Card style={{ gap: S.sm }}>
-      <Text style={styles.label}>How to spot this family</Text>
-      <Text style={styles.spot}>{info.spotIt}</Text>
-      {info.traits.map((t) => (
-        <View key={t} style={styles.bulletRow}>
-          <Text style={styles.bullet}>•</Text>
-          <Body style={{ flex: 1 }}>{t}</Body>
-        </View>
+  const formerly = info?.formerly ?? [];
+  const formerCard = formerly.length ? (
+    <Card style={{ gap: S.xs }}>
+      <Text style={styles.label}>Names in older field guides</Text>
+      {formerly.map((f) => (
+        <Body key={f.name + (f.genera ?? []).join()}>
+          {f.genera?.length
+            ? `${f.name} (${f.common}): ${f.genera.join(', ')} used to be placed there.`
+            : `${f.name}: ${f.common}.`}
+        </Body>
       ))}
-      {info.funFact ? <Muted>✨ {info.funFact}</Muted> : null}
+      <Muted>Families here follow APG IV, the current system based on DNA studies.</Muted>
     </Card>
+  ) : null;
+  if (!info?.spotIt) return formerCard;
+  return (
+    <>
+      <Card style={{ gap: S.sm }}>
+        <Text style={styles.label}>How to spot this family</Text>
+        <Text style={styles.spot}>{info.spotIt}</Text>
+        {info.traits.map((t) => (
+          <View key={t} style={styles.bulletRow}>
+            <Text style={styles.bullet}>•</Text>
+            <Body style={{ flex: 1 }}>{t}</Body>
+          </View>
+        ))}
+        {info.funFact ? <Muted>✨ {info.funFact}</Muted> : null}
+      </Card>
+      {formerCard}
+    </>
   );
 }

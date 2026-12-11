@@ -6,7 +6,9 @@
 //     which plants go in each region's deck and in what order;
 //   - iNaturalist photos, keeping ONLY commercially usable licenses
 //     (public domain, CC0, CC BY, CC BY-SA) and recording credit for each;
-//   - an optional C-value list (content/fqa/louisiana.csv).
+//   - an optional C-value list (content/fqa/louisiana.csv);
+//   - caterpillar host records from HOSTS (Natural History Museum, London; CC0), see
+//     builder/hosts.mjs. Skip them with --no-hosts.
 //
 // Writes the files the app bundles: src/data/species.json, src/data/decks.json, src/data/families.json,
 // src/data/regions.json, plus builder/out/report.md and builder/out/photo-review.html.
@@ -25,6 +27,8 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+
+import { fetchHostRecords, HOSTS_CREDIT, matchHosts, rankHosts } from './hosts.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content');
@@ -52,11 +56,12 @@ const MAX_PHOTOS = 12;
 // args
 
 function parseArgs(argv) {
-  const args = { offline: false, regions: null, includeUncurated: false, maxPerDeck: 150, minCount: 1 };
+  const args = { offline: false, regions: null, includeUncurated: false, maxPerDeck: 150, minCount: 1, hosts: true };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--offline') args.offline = true;
     else if (a === '--include-uncurated') args.includeUncurated = true;
+    else if (a === '--no-hosts') args.hosts = false;
     else if (a === '--regions') args.regions = argv[++i].split(',');
     else if (a === '--max') args.maxPerDeck = Number(argv[++i]);
     else if (a === '--min-count') args.minCount = Number(argv[++i]);
@@ -92,6 +97,7 @@ export function loadContent() {
     photoTags: JSON.parse(readFileSync(join(CONTENT, 'photo-tags.json'), 'utf8')).species ?? {},
     fqa: loadFqa(join(CONTENT, 'fqa', 'louisiana.csv')),
     families: JSON.parse(readFileSync(join(CONTENT, 'families.json'), 'utf8')).families ?? {},
+    hostSynonyms: JSON.parse(readFileSync(join(CONTENT, 'host-synonyms.json'), 'utf8')).species ?? {},
   };
 }
 
@@ -190,6 +196,93 @@ async function inat(path, params = {}) {
     return json;
   }
   throw new Error(`Gave up on ${url}`);
+}
+
+/** GET a JSON URL (not iNaturalist) with the same caching and politeness as inat(). */
+async function getJsonCached(url) {
+  const file = join(CACHE, `${createHash('sha1').update(url).digest('hex')}.json`);
+  if (existsSync(file)) return JSON.parse(readFileSync(file, 'utf8'));
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    const wait = lastRequest + RATE_MS - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastRequest = Date.now();
+    let res;
+    try {
+      res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
+    } catch (err) {
+      if (attempt === 4) throw new Error(`Network error for ${url}: ${err.message}`);
+      await sleep(2000 * attempt);
+      continue;
+    }
+    if (res.status === 429 || res.status >= 500) {
+      await sleep(5000 * attempt);
+      continue;
+    }
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+    const json = await res.json();
+    mkdirSync(CACHE, { recursive: true });
+    writeFileSync(file, JSON.stringify(json));
+    return json;
+  }
+  throw new Error(`Gave up on ${url}`);
+}
+
+/**
+ * Caterpillar host records for each card, from HOSTS, keeping only butterflies and moths
+ * seen in Louisiana. Adds `hosts` to the cards in place. Failures are reported, not fatal.
+ */
+async function addHosts(cards, content, placeId, report) {
+  const byGenus = new Map(); // genus -> [{ card, names }]
+  for (const card of Object.values(cards)) {
+    const names = [card.sci, ...(content.hostSynonyms[card.sci] ?? [])];
+    for (const g of new Set(names.map((n) => n.split(' ')[0]))) {
+      if (!byGenus.has(g)) byGenus.set(g, []);
+      byGenus.get(g).push({ card, names });
+    }
+  }
+  const matched = new Map(); // card.sci -> insects
+  let g = 0;
+  for (const [genus, list] of byGenus) {
+    g++;
+    console.log(`[${g}/${byGenus.size}] caterpillar host records for ${genus}`);
+    let records;
+    try {
+      records = await fetchHostRecords(genus, getJsonCached);
+    } catch (err) {
+      report.push(`- WARNING: could not fetch HOSTS records for ${genus}: ${err.message}`);
+      continue;
+    }
+    for (const { card, names } of list) {
+      const prev = matched.get(card.sci) ?? [];
+      const found = matchHosts(records, names).filter((i) => !prev.some((p) => p.sci === i.sci));
+      matched.set(card.sci, [...prev, ...found]);
+    }
+  }
+
+  // Common names and Louisiana sightings for every butterfly and moth found.
+  const insects = new Set();
+  for (const list of matched.values()) for (const i of list) insects.add(i.sci);
+  const info = new Map();
+  let n = 0;
+  for (const sci of insects) {
+    n++;
+    if (n % 25 === 1) console.log(`[${n}/${insects.size}] checking butterflies and moths seen in Louisiana`);
+    const t = await findTaxon(sci);
+    if (!t) continue;
+    const obs = await inat('/observations', { taxon_id: t.id, place_id: placeId, verifiable: true, per_page: 0 });
+    info.set(sci, { sci: t.name, common: t.preferred_common_name ?? null, count: obs.total_results ?? 0 });
+  }
+
+  let withHosts = 0;
+  for (const card of Object.values(cards)) {
+    const hosts = rankHosts(matched.get(card.sci) ?? [], info);
+    if (hosts.length) {
+      card.hosts = hosts;
+      withHosts++;
+    }
+  }
+  report.push(`## Caterpillar host plants`, ``, `${HOSTS_CREDIT}.`, ``,
+    `${withHosts} of ${Object.keys(cards).length} plants have a butterfly or moth recorded on them in North America that has also been seen in Louisiana.`, ``);
 }
 
 async function resolvePlaceId(name) {
@@ -325,7 +418,14 @@ export function familiesFor(species, traits) {
     const f = parseFamily(card.family);
     if (!f || out[f.sci]) continue;
     const t = traits[f.sci];
-    out[f.sci] = { sci: f.sci, common: f.common, spotIt: t?.spotIt ?? null, traits: t?.traits ?? [], funFact: t?.funFact ?? null };
+    out[f.sci] = {
+      sci: f.sci,
+      common: f.common,
+      spotIt: t?.spotIt ?? null,
+      traits: t?.traits ?? [],
+      funFact: t?.funFact ?? null,
+      formerly: t?.formerly ?? [],
+    };
   }
   return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
 }
@@ -479,6 +579,9 @@ async function main() {
       const photos = taxon ? await gatherPhotos(p.sci, taxon, placeId, base.views ?? ['whole', 'leaf', 'flower', 'fruit'], content.photoTags[p.sci] ?? {}) : [];
       cards[p.sci] = buildCard(base, { ...content, taxon, placeId, photos });
     }
+
+    // 3b. Caterpillar host plants.
+    if (args.hosts) await addHosts(cards, content, placeId, report);
 
     // 4. Build each region's ordered deck. Plants with no usable photo are left out.
     for (const r of regions) {

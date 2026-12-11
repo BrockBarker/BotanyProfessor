@@ -56,3 +56,24 @@ test('every plant gets 4+ slides with no empty text', () => {
     assert.equal(new Set(slides.map((s) => s.kind)).size, slides.length, `${p.sci}: slide kinds are unique (used as keys)`);
   }
 });
+
+test('family slide mentions older family names for that genus only', () => {
+  const maple = buildSlides(PLANTS['Acer rubrum'], { family: FAMILIES.Sapindaceae }).find((s) => s.kind === 'family')!;
+  assert.ok(maple.lines.includes('Older guides put it in the maple family (Aceraceae).'), maple.lines.join(' | '));
+  const pea = buildSlides(PLANTS['Cercis canadensis'], { family: FAMILIES.Fabaceae }).find((s) => s.kind === 'family')!;
+  assert.ok(pea.lines.includes('Also called Leguminosae.'));
+});
+
+test('wildlife slide only when there are caterpillar host records', () => {
+  const plain = PLANTS['Asclepias tuberosa'];
+  assert.ok(!buildSlides(plain).some((s) => s.kind === 'wildlife'));
+  const withHosts = {
+    ...plain,
+    hosts: [
+      { sci: 'Danaus plexippus', common: 'Monarch', kind: 'butterfly' as const, count: 5000 },
+      { sci: 'Euchaetes egle', common: null, kind: 'moth' as const, count: 30 },
+    ],
+  };
+  const slide = buildSlides(withHosts).find((s) => s.kind === 'wildlife')!;
+  assert.deepEqual(slide.lines.slice(1), ['🦋 Monarch (butterfly)', '🐛 Euchaetes egle (moth)']);
+});

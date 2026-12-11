@@ -130,6 +130,8 @@ type Props = {
   sightings?: number;
 };
 
+export const HOSTS_CREDIT = 'Caterpillar host records: HOSTS, Natural History Museum, London (CC0)';
+
 export function PlantDetails({ plant, kidMode, showName = true, showGallery = true, sightings }: Props) {
   return (
     <View style={{ gap: S.md }}>
@@ -225,6 +227,23 @@ export function PlantDetails({ plant, kidMode, showName = true, showGallery = tr
               </View>
             );
           })}
+        </View>
+      ) : null}
+
+      {plant.hosts?.length ? (
+        <View style={{ gap: S.sm }}>
+          <Text style={styles.sectionTitle}>Food for caterpillars</Text>
+          <Text style={styles.body}>Caterpillars of these butterflies and moths feed on {plant.common}:</Text>
+          {plant.hosts.map((h) => (
+            <Text key={h.sci} style={styles.body}>
+              {h.kind === 'butterfly' ? '🦋' : '🐛'} {h.common ?? h.sci}{' '}
+              <Text style={styles.small}>
+                ({h.common ? `${h.sci}, ` : ''}
+                {h.kind})
+              </Text>
+            </Text>
+          ))}
+          <Text style={styles.small}>{HOSTS_CREDIT}. Only species seen in Louisiana on iNaturalist are listed.</Text>
         </View>
       ) : null}
 

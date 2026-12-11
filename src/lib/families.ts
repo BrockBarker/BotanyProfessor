@@ -1,7 +1,7 @@
 // Grouping local plants by family or category. Pure functions, no React, so they can be unit tested.
 
 import { isKnown, planSession, type PlanOptions, type Round, type SessionPlan, shuffle } from './srs';
-import type { CategoryKey, Plant, PlantProgress } from './types';
+import type { CategoryKey, FormerFamily, Plant, PlantProgress } from './types';
 
 export type FamilyGroup = { sci: string; common: string; members: string[] };
 
@@ -11,6 +11,23 @@ export function parseFamily(text: string | null | undefined): { sci: string; com
   if (m) return { sci: m[2].trim(), common: m[1].trim() };
   const sci = (text ?? '').trim();
   return sci ? { sci, common: '' } : null;
+}
+
+/** Older family names that apply to this genus: "Aceraceae" for maples, "Leguminosae" for every pea. */
+export function formerFamiliesFor(genus: string, formerly: FormerFamily[] | undefined): FormerFamily[] {
+  return (formerly ?? []).filter((f) => !f.genera?.length || f.genera.includes(genus));
+}
+
+/** One plain sentence about older family names, or null. */
+export function formerFamilyLine(genus: string, formerly: FormerFamily[] | undefined): string | null {
+  const list = formerFamiliesFor(genus, formerly);
+  if (!list.length) return null;
+  const alt = list.filter((f) => !f.genera?.length).map((f) => f.name);
+  const old = list.filter((f) => f.genera?.length).map((f) => `the ${f.common} (${f.name})`);
+  const parts: string[] = [];
+  if (alt.length) parts.push(`Also called ${alt.join(' or ')}.`);
+  if (old.length) parts.push(`Older guides put it in ${old.join(' or ')}.`);
+  return parts.join(' ');
 }
 
 export function familyName(f: { sci: string; common: string }): string {
