@@ -38,6 +38,6 @@ export function plantById(id: string): Plant | undefined {
   return Object.values(PLANTS).find((p) => p.id === id);
 }
 
-export function photoUrl(url: string, size: 'square' | 'small' | 'medium' | 'large' = 'large'): string {
+export function photoUrl(url: string, size: 'square' | 'small' | 'medium' | 'large' | 'original' = 'large'): string {
   return url.replace('{size}', size);
 }

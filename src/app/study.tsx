@@ -376,7 +376,7 @@ function QuizCard({
                 accessibilityRole="button"
                 accessibilityLabel={answered ? (PLANTS[c.sci]?.common ?? c.sci) : 'Photo choice'}
               >
-                <PlantPhoto photo={c.photo} size="medium" style={styles.gridPhoto} label="Photo choice" />
+                <PlantPhoto photo={c.photo} size="medium" style={styles.gridPhoto} label="Photo choice" doubleTapZoom={false} />
                 {answered ? (
                   <Text style={styles.gridName} numberOfLines={1}>
                     {c.sci === plant.sci ? '✓ ' : c.sci === picked ? '✗ ' : ''}
