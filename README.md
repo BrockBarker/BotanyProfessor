@@ -33,6 +33,10 @@ decks, 128 hand-written plant cards).
   names from older field guides (for example maples, formerly Aceraceae).
 - **Never a dead end.** When today's paced plan is done, "Keep learning" carries on
   with more new plants, and once every local plant is met it offers practice.
+- **Zoom on photos.** Pinch any photo to zoom right where it sits; it springs back
+  when you let go. Double-tap to zoom in and hold, drag to look around, double-tap
+  again to go back. A sharper copy of the same photo loads once you zoom in. In the
+  quiz's pick-the-photo grid, double-tap is off (a tap picks an answer); pinch still works.
 - **Plant pages.** Name, family, native / non-native / invasive badge, C-value with a
   plain meaning, a "how to spot it" line, a description list, a fun fact and look-alikes.
 - **Safety.** Food and medicine sections stay closed until tapped and open with

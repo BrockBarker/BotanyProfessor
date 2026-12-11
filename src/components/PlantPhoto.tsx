@@ -1,7 +1,10 @@
 import { Image } from 'expo-image';
 import { Linking, Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
+import { ZoomableImage } from '@/components/ZoomableImage';
+
 import { C, R } from '@/constants/theme';
+import { creditLine } from '@/lib/credit';
 import { photoUrl } from '@/lib/data';
 import type { Photo } from '@/lib/types';
 
@@ -11,18 +14,16 @@ type Props = {
   style?: StyleProp<ViewStyle>;
   showCredit?: boolean;
   label?: string;
+  /** Pinch to zoom in place. Defaults to on for everything but small thumbnails. */
+  zoomable?: boolean;
+  /** Double-tap to zoom. Turn off where a tap on the photo does something else. */
+  doubleTapZoom?: boolean;
 };
 
-/** Short credit line, e.g. "© Jane Doe · CC BY". Every photo shown must carry its credit. */
-export function creditLine(p: Photo): string {
-  const who = p.credit
-    .replace(/^\(c\)\s*/i, '')
-    .replace(/,?\s*(some|all|no) rights reserved.*$/i, '')
-    .trim();
-  return p.license === 'Public domain' || p.license === 'CC0' ? `${who || p.source} · ${p.license}` : `© ${who} · ${p.license}`;
-}
+export { creditLine };
 
-export function PlantPhoto({ photo, size = 'large', style, showCredit = true, label }: Props) {
+export function PlantPhoto({ photo, size = 'large', style, showCredit = true, label, zoomable, doubleTapZoom = true }: Props) {
+  const canZoom = zoomable ?? size !== 'small';
   if (!photo) {
     const compact = size === 'small';
     return (
@@ -34,14 +35,18 @@ export function PlantPhoto({ photo, size = 'large', style, showCredit = true, la
   }
   return (
     <View style={[styles.wrap, style]}>
-      <Image
-        source={{ uri: photoUrl(photo.url, size) }}
-        style={StyleSheet.absoluteFill}
-        contentFit="cover"
-        transition={150}
-        cachePolicy="memory-disk"
-        accessibilityLabel={label ?? 'Plant photo'}
-      />
+      {canZoom ? (
+        <ZoomableImage photo={photo} size={size} label={label ?? 'Plant photo'} doubleTap={doubleTapZoom} />
+      ) : (
+        <Image
+          source={{ uri: photoUrl(photo.url, size) }}
+          style={StyleSheet.absoluteFill}
+          contentFit="cover"
+          transition={150}
+          cachePolicy="memory-disk"
+          accessibilityLabel={label ?? 'Plant photo'}
+        />
+      )}
       {showCredit ? (
         <Pressable
           style={styles.credit}
