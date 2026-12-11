@@ -11,23 +11,26 @@ import { SwipeCard, type SwipeCardHandle, type SwipeDir } from '@/components/Swi
 import { Body, Button, Card, H1, Muted } from '@/components/ui';
 import { C, R, S } from '@/constants/theme';
 import { photoUrl, PLANTS, sightings } from '@/lib/data';
+import { buildQuestion, lookalikeTip, type Question } from '@/lib/quiz';
 import type { Achievement } from '@/lib/progress';
 import {
   chooseQuizKey,
   introPhotos,
   isKnown,
-  photosForKey,
   planSession,
-  requeue,
   requiredSteps,
   VIEW_LABEL,
+  carryMissed,
   type QueueItem,
+  type Round,
 } from '@/lib/srs';
 import { useStore } from '@/lib/store';
-import type { Photo, Plant, View as PlantView } from '@/lib/types';
+import type { Photo, Plant, PlantProgress, View as PlantView } from '@/lib/types';
 
-type Current = QueueItem & { key: string };
+type Phase = 'teach' | 'quiz';
+type Current = QueueItem & { key: string; question?: Question };
 
+/** A missed plant is re-taught and re-quizzed at most this many times per session. */
 const MAX_RETRIES = 2;
 
 function viewOfKey(plant: Plant, key: string): PlantView | null {
@@ -36,30 +39,74 @@ function viewOfKey(plant: Plant, key: string): PlantView | null {
   return null;
 }
 
+type Session = {
+  rounds: Round[];
+  round: number;
+  phase: Phase;
+  /** Plants left in this phase; queue[0] is on screen. */
+  queue: string[];
+  /** Plants missed in this round's quiz. */
+  missed: string[];
+  /** Shown between phases: "quiz time" after teaching, "round done" after a quiz. */
+  pause: 'toQuiz' | 'roundDone' | null;
+  roundScore: { right: number; asked: number };
+};
+
+function startRound(rounds: Round[], round: number): Session {
+  const r = rounds[round];
+  const phase: Phase = r.teach.length ? 'teach' : 'quiz';
+  return {
+    rounds,
+    round,
+    phase,
+    queue: phase === 'teach' ? r.teach : r.quiz,
+    missed: [],
+    pause: null,
+    roundScore: { right: 0, asked: 0 },
+  };
+}
+
+function newSession(deck: string[], plants: Record<string, PlantProgress>): Session | null {
+  const plan = planSession(deck, PLANTS, plants, Date.now());
+  return plan.rounds.length ? startRound(plan.rounds, 0) : null;
+}
+
 export default function Study() {
   const { deck, study, settings, meet, answer } = useStore();
-  const pick = (item: QueueItem | undefined): Current | null => {
-    if (!item) return null;
-    const key = item.mode === 'quiz' ? chooseQuizKey(PLANTS[item.sci], study.plants[item.sci]) : 'intro';
-    return { ...item, key };
+  const pick = (s: Session | null): Current | null => {
+    const sci = s && !s.pause ? s.queue[0] : undefined;
+    if (!s || !sci) return null;
+    if (s.phase === 'teach') return { sci, mode: 'intro', key: 'intro' };
+    const key = chooseQuizKey(PLANTS[sci], study.plants[sci]);
+    const met = new Set([...Object.keys(study.plants), ...s.rounds.flatMap((r) => r.teach)]);
+    const question = buildQuestion(PLANTS[sci], key, deck, PLANTS, { met });
+    return { sci, mode: 'quiz', key, question };
   };
-  // queue[0] is the card on screen.
-  const [queue, setQueue] = useState<QueueItem[]>(() => planSession(deck, PLANTS, study.plants, Date.now()).queue);
-  const [current, setCurrent] = useState<Current | null>(() => pick(queue[0]));
-  const [revealed, setRevealed] = useState(current?.mode === 'intro');
+  const [session, setSession] = useState<Session | null>(() => newSession(deck, study.plants));
+  const [current, setCurrent] = useState<Current | null>(() => pick(session));
+  const [picked, setPicked] = useState<string | null>(null);
   const [retries, setRetries] = useState<Record<string, number>>({});
   const [tally, setTally] = useState({ right: 0, notYet: 0, met: 0 });
   const [earned, setEarned] = useState<Achievement[]>([]);
   const [toast, setToast] = useState<Achievement | null>(null);
-  const [total] = useState(() => queue.length);
+  const [turn, setTurn] = useState(0);
+  const [started, setStarted] = useState(() => !!session);
   const cardRef = useRef<SwipeCardHandle>(null);
+
+  const go = (next: Session | null) => {
+    const c = pick(next);
+    setSession(next);
+    setCurrent(c);
+    setPicked(null);
+    setTurn((t) => t + 1);
+  };
 
   // Record that a new plant has been met, and warm the image cache for the next cards.
   useEffect(() => {
     if (current?.mode === 'intro') meet(current.sci);
-    const upcoming = queue.slice(1, 3).flatMap((q) => PLANTS[q.sci]?.photos.slice(0, 3) ?? []);
+    const upcoming = (session?.queue ?? []).slice(1, 3).flatMap((sci) => PLANTS[sci]?.photos.slice(0, 3) ?? []);
     if (upcoming.length) Image.prefetch(upcoming.map((p) => photoUrl(p.url, 'large'))).catch(() => {});
-  }, [current, queue, meet]);
+  }, [current, session, meet]);
 
   useEffect(() => {
     if (!toast) return;
@@ -67,52 +114,81 @@ export default function Study() {
     return () => clearTimeout(t);
   }, [toast]);
 
-  const onSwiped = (dir: SwipeDir) => {
-    if (!current) return;
-    if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
-    let rest = queue.slice(1);
-    if (current.mode === 'intro') {
-      setTally((t) => ({ ...t, met: t.met + 1 }));
-      // Meet it now, get quizzed on it a few cards later.
-      rest = requeue(
-        rest,
-        dir === 'right' ? { sci: current.sci, mode: 'quiz' } : { sci: current.sci, mode: 'intro' },
-        dir === 'right' ? 3 : 2,
-      );
-    } else {
-      const correct = dir === 'right';
-      const fresh = answer(current.sci, current.key, correct);
-      setTally((t) => (correct ? { ...t, right: t.right + 1 } : { ...t, notYet: t.notYet + 1 }));
-      if (fresh.length) {
-        setEarned((e) => [...e, ...fresh]);
-        setToast(fresh[fresh.length - 1]);
-      }
-      const tries = retries[current.sci] ?? 0;
-      if (!correct && tries < MAX_RETRIES) {
-        setRetries((r) => ({ ...r, [current.sci]: tries + 1 }));
-        rest = requeue(rest, { sci: current.sci, mode: 'quiz' }, 3);
+  /** Move past the card on screen, rolling over into the quiz or the end of the round. */
+  const advance = (s: Session, again = false) => {
+    const sci = s.queue[0];
+    const rest = again && sci ? [...s.queue.slice(1), sci] : s.queue.slice(1);
+    let next: Session = { ...s, queue: rest };
+    if (!rest.length) {
+      if (s.phase === 'teach') {
+        next = { ...next, phase: 'quiz', queue: s.rounds[s.round].quiz, pause: 'toQuiz' };
+      } else {
+        next = { ...next, rounds: carryMissed(s.rounds, s.round, s.missed), pause: 'roundDone' };
       }
     }
-    const next = pick(rest[0]);
-    setQueue(rest);
-    setCurrent(next);
-    setRevealed(next?.mode === 'intro');
+    go(next);
+  };
+
+  const onSwiped = (dir: SwipeDir) => {
+    if (!current || !session || current.mode !== 'intro') return;
+    if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+    if (dir === 'right' && !session.rounds[session.round].refresh.includes(current.sci)) {
+      setTally((t) => ({ ...t, met: t.met + 1 }));
+    }
+    // "Again" shows the card once more at the end of this teaching round.
+    advance(session, dir === 'left');
+  };
+
+  const onPick = (sci: string) => {
+    if (!current || !session || picked) return;
+    const correct = sci === current.sci;
+    setPicked(sci);
+    if (Platform.OS !== 'web') {
+      Haptics.notificationAsync(
+        correct ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Error,
+      ).catch(() => {});
+    }
+    const fresh = answer(current.sci, current.key, correct);
+    setTally((t) => (correct ? { ...t, right: t.right + 1 } : { ...t, notYet: t.notYet + 1 }));
+    if (fresh.length) {
+      setEarned((e) => [...e, ...fresh]);
+      setToast(fresh[fresh.length - 1]);
+    }
+    let missed = session.missed;
+    const tries = retries[current.sci] ?? 0;
+    if (!correct && tries < MAX_RETRIES) {
+      setRetries((r) => ({ ...r, [current.sci]: tries + 1 }));
+      missed = [...missed, current.sci];
+    }
+    const { right, asked } = session.roundScore;
+    setSession({ ...session, missed, roundScore: { right: right + (correct ? 1 : 0), asked: asked + 1 } });
+  };
+
+  const continueSession = () => {
+    if (!session) return;
+    if (session.pause === 'toQuiz') return go({ ...session, pause: null });
+    const nextRound = session.round + 1;
+    go(nextRound < session.rounds.length ? startRound(session.rounds, nextRound) : null);
+  };
+
+  const keepGoing = () => {
+    const next = newSession(deck, study.plants);
+    if (next) setStarted(true);
+    go(next);
   };
 
   const plant = current ? PLANTS[current.sci] : null;
-  const photos: Photo[] = useMemo(() => {
-    if (!plant || !current) return [];
-    if (current.mode === 'intro') return introPhotos(plant);
-    return photosForKey(plant, current.key).slice(0, 2);
-  }, [plant, current]);
 
-  if (!current) {
-    return <Summary tally={tally} earned={earned} total={total} />;
+  if (session?.pause) {
+    return <Pause session={session} onContinue={continueSession} onStop={() => go(null)} />;
   }
-  if (!plant || !current) return <View style={{ flex: 1, backgroundColor: C.cream }} />;
+  if (!current) {
+    return <Summary tally={tally} earned={earned} started={started} onKeepGoing={keepGoing} />;
+  }
+  if (!plant || !session) return <View style={{ flex: 1, backgroundColor: C.cream }} />;
 
   const isIntro = current.mode === 'intro';
-  const view = viewOfKey(plant, current.key);
+  const isRefresh = isIntro && session.rounds[session.round].refresh.includes(plant.sci);
   const p = study.plants[plant.sci];
   const steps = p?.earned.length ?? 0;
   const need = requiredSteps(plant);
@@ -126,75 +202,182 @@ export default function Study() {
         </View>
       ) : null}
       <View style={styles.topRow}>
-        <Muted>{queue.length} left</Muted>
-        {!isIntro ? <Muted>{isKnown(p, plant) ? 'Known ✓' : `Views mastered: ${Math.min(steps, need)} of ${need}`}</Muted> : null}
-      </View>
-
-      <View style={styles.cardArea}>
-        <SwipeCard
-          key={`${current.sci}-${current.mode}-${queue.length}`}
-          ref={cardRef}
-          onSwiped={onSwiped}
-          rightLabel={isIntro ? 'GOT IT' : 'KNOW IT'}
-          leftLabel={isIntro ? 'AGAIN' : 'NOT YET'}
-        >
-          {isIntro || revealed ? (
-            <ScrollView contentContainerStyle={styles.backContent}>
-              {isIntro ? <Text style={styles.newRibbon}>NEW PLANT</Text> : null}
-              <PhotoPair photos={photos} plant={plant} height={260} />
-              <PlantDetails
-                plant={plant}
-                kidMode={settings.kidMode}
-                showGallery={!isIntro}
-                sightings={sightings(settings.regionId, plant.sci)}
-              />
-            </ScrollView>
-          ) : (
-            <Pressable
-              style={{ flex: 1 }}
-              onPress={() => setRevealed(true)}
-              accessibilityRole="button"
-              accessibilityLabel="Show the answer"
-            >
-              {photos.length ? (
-                <PhotoPair photos={photos} plant={plant} fill />
-              ) : (
-                <View style={styles.clueBox}>
-                  <Text style={styles.clueLabel}>Clue</Text>
-                  <Text style={styles.clueText}>{plant.spotIt}</Text>
-                  {plant.desc.leaves ? <Text style={styles.clueMore}>Leaves: {plant.desc.leaves}</Text> : null}
-                </View>
-              )}
-              <View style={styles.prompt}>
-                <View style={styles.promptRow}>
-                  {view ? <Text style={styles.viewChip}>{VIEW_LABEL[view]}</Text> : null}
-                  <ToxicBadge plant={plant} />
-                </View>
-                <Text style={styles.promptText}>Do you know this one?</Text>
-                <Muted>Tap to see the answer, then swipe.</Muted>
-              </View>
-            </Pressable>
-          )}
-        </SwipeCard>
-      </View>
-
-      <View style={styles.buttons}>
-        <Button
-          kind="secondary"
-          label={isIntro ? '↺ Again' : '← Not yet'}
-          onPress={() => cardRef.current?.swipe('left')}
-          style={[styles.answerBtn, { borderColor: C.notYet }]}
-        />
-        {!isIntro && !revealed ? (
-          <Button kind="ghost" label="Show" onPress={() => setRevealed(true)} style={{ paddingHorizontal: S.md }} />
+        <Muted>
+          Round {session.round + 1} of {session.rounds.length} · {isIntro ? 'Learn' : 'Quiz'} · {session.queue.length} left
+        </Muted>
+        {!isIntro && picked ? (
+          <Muted>{isKnown(p, plant) ? 'Known ✓' : `Views mastered: ${Math.min(steps, need)} of ${need}`}</Muted>
         ) : null}
-        <Button
-          label={isIntro ? 'Got it →' : 'I know it →'}
-          onPress={() => cardRef.current?.swipe('right')}
-          style={[styles.answerBtn, { backgroundColor: C.know }]}
-        />
       </View>
+
+      {isIntro ? (
+        <>
+          <View style={styles.cardArea}>
+            <SwipeCard
+              key={`${current.sci}-intro-${turn}`}
+              ref={cardRef}
+              onSwiped={onSwiped}
+              rightLabel="GOT IT"
+              leftLabel="AGAIN"
+            >
+              <ScrollView contentContainerStyle={styles.backContent}>
+                <Text style={[styles.newRibbon, isRefresh && { backgroundColor: C.forest }]}>
+                  {isRefresh ? 'ONE MORE LOOK' : 'NEW PLANT'}
+                </Text>
+                <PhotoPair photos={introPhotos(plant)} plant={plant} height={260} />
+                <PlantDetails
+                  plant={plant}
+                  kidMode={settings.kidMode}
+                  showGallery={false}
+                  sightings={sightings(settings.regionId, plant.sci)}
+                />
+              </ScrollView>
+            </SwipeCard>
+          </View>
+          <View style={styles.buttons}>
+            <Button
+              kind="secondary"
+              label="↺ Again"
+              onPress={() => cardRef.current?.swipe('left')}
+              style={[styles.answerBtn, { borderColor: C.notYet }]}
+            />
+            <Button
+              label="Got it →"
+              onPress={() => cardRef.current?.swipe('right')}
+              style={[styles.answerBtn, { backgroundColor: C.know }]}
+            />
+          </View>
+        </>
+      ) : current.question ? (
+        <QuizCard
+          key={`${current.sci}-quiz-${turn}`}
+          plant={plant}
+          question={current.question}
+          picked={picked}
+          onPick={onPick}
+          onNext={() => advance(session)}
+        />
+      ) : null}
     </SafeAreaView>
+  );
+}
+
+function QuizCard({
+  plant,
+  question,
+  picked,
+  onPick,
+  onNext,
+}: {
+  plant: Plant;
+  question: Question;
+  picked: string | null;
+  onPick: (sci: string) => void;
+  onNext: () => void;
+}) {
+  const view = viewOfKey(plant, question.key);
+  const answered = picked !== null;
+  const correct = picked === plant.sci;
+  const tip = answered && !correct && picked ? lookalikeTip(plant, picked, PLANTS) : null;
+  const choiceStyle = (sci: string) => {
+    if (!answered) return null;
+    if (sci === plant.sci) return styles.choiceRight;
+    if (sci === picked) return styles.choiceWrong;
+    return styles.choiceDim;
+  };
+
+  return (
+    <View style={styles.quiz}>
+      {question.kind === 'name' ? (
+        <>
+          <View style={styles.quizMedia}>
+            {question.photos.length ? (
+              <PhotoPair photos={question.photos} plant={plant} fill />
+            ) : (
+              <View style={styles.clueBox}>
+                <Text style={styles.clueLabel}>Clue</Text>
+                <Text style={styles.clueText}>{plant.spotIt}</Text>
+                {plant.desc.leaves ? <Text style={styles.clueMore}>Leaves: {plant.desc.leaves}</Text> : null}
+              </View>
+            )}
+            {view ? <Text style={[styles.viewChip, styles.viewChipFloat]}>{VIEW_LABEL[view]}</Text> : null}
+          </View>
+          {!answered ? <Text style={styles.promptText}>What plant is this?</Text> : null}
+          <View style={styles.choices}>
+            {question.choices.map((c) => (
+              <Pressable
+                key={c.sci}
+                onPress={() => onPick(c.sci)}
+                disabled={answered}
+                testID="quiz-choice"
+                style={({ pressed }) => [styles.choice, pressed && { opacity: 0.8 }, choiceStyle(c.sci)]}
+                accessibilityRole="button"
+                accessibilityLabel={PLANTS[c.sci]?.common ?? c.sci}
+              >
+                <Text style={styles.choiceText}>{PLANTS[c.sci]?.common ?? c.sci}</Text>
+                {answered && c.sci === plant.sci ? <Text style={styles.choiceMark}>✓</Text> : null}
+                {answered && c.sci === picked && !correct ? <Text style={styles.choiceMark}>✗</Text> : null}
+              </Pressable>
+            ))}
+          </View>
+        </>
+      ) : (
+        <>
+          {!answered ? (
+            <Text style={styles.promptText}>
+              Which one is {plant.common}
+              {view ? ` (${VIEW_LABEL[view].toLowerCase()})` : ''}?
+            </Text>
+          ) : null}
+          <View style={styles.grid}>
+            {question.choices.map((c) => (
+              <Pressable
+                key={c.sci}
+                onPress={() => onPick(c.sci)}
+                disabled={answered}
+                testID="quiz-choice"
+                style={({ pressed }) => [styles.gridCell, pressed && { opacity: 0.8 }, choiceStyle(c.sci)]}
+                accessibilityRole="button"
+                accessibilityLabel={answered ? (PLANTS[c.sci]?.common ?? c.sci) : 'Photo choice'}
+              >
+                <PlantPhoto photo={c.photo} size="medium" style={styles.gridPhoto} label="Photo choice" />
+                {answered ? (
+                  <Text style={styles.gridName} numberOfLines={1}>
+                    {c.sci === plant.sci ? '✓ ' : c.sci === picked ? '✗ ' : ''}
+                    {PLANTS[c.sci]?.common ?? c.sci}
+                  </Text>
+                ) : null}
+              </Pressable>
+            ))}
+          </View>
+        </>
+      )}
+
+      {answered ? (
+        <View style={[styles.feedback, { borderColor: correct ? C.know : C.notYet }]} accessibilityLiveRegion="polite">
+          <View style={styles.promptRow}>
+            <Text style={[styles.feedbackTitle, { color: correct ? C.know : C.notYet }]}>
+              {correct
+                ? `Yes! ${plant.common}.`
+                : question.kind === 'picture'
+                  ? `Not quite. You picked ${PLANTS[picked ?? '']?.common ?? 'another plant'}.`
+                  : `Not quite. It's ${plant.common}.`}
+            </Text>
+            <ToxicBadge plant={plant} />
+          </View>
+          <Body>{tip ?? `How to spot it: ${plant.spotIt}`}</Body>
+          <View style={styles.feedbackButtons}>
+            <Button
+              kind="secondary"
+              label="More about it"
+              onPress={() => router.push(`/plant/${plant.id}`)}
+              style={{ flex: 1 }}
+            />
+            <Button label="Next →" onPress={onNext} style={{ flex: 1 }} />
+          </View>
+        </View>
+      ) : null}
+    </View>
   );
 }
 
@@ -211,26 +394,91 @@ function PhotoPair({ photos, plant, fill, height }: { photos: Photo[]; plant: Pl
   );
 }
 
+function Pause({ session, onContinue, onStop }: { session: Session; onContinue: () => void; onStop: () => void }) {
+  const round = session.rounds[session.round];
+  const nextRound = session.rounds[session.round + 1];
+  if (session.pause === 'toQuiz') {
+    const older = round.quiz.length - round.teach.length;
+    return (
+      <SafeAreaView style={styles.screen} edges={['bottom', 'left', 'right']}>
+        <View style={styles.pause}>
+          <Text style={styles.pauseEmoji}>🧠</Text>
+          <H1 style={{ textAlign: 'center' }}>Quiz time</H1>
+          <Body style={{ textAlign: 'center' }}>
+            You just looked at {round.teach.length} {round.teach.length === 1 ? 'plant' : 'plants'}. Now see if you can pick{' '}
+            {round.teach.length === 1 ? 'it' : 'them'} out.
+            {older > 0 ? ` ${older} older ${older === 1 ? 'plant is' : 'plants are'} mixed in too.` : ''}
+          </Body>
+          <Button label="Start the quiz" onPress={onContinue} style={{ alignSelf: 'stretch' }} />
+        </View>
+      </SafeAreaView>
+    );
+  }
+  const { right, asked } = session.roundScore;
+  const missed = [...new Set(session.missed)];
+  const newInNext = nextRound ? nextRound.teach.filter((s) => !nextRound.refresh.includes(s)).length : 0;
+  let nextLine = '';
+  if (nextRound) {
+    const parts: string[] = [];
+    if (nextRound.refresh.length)
+      parts.push(`one more look at the ${nextRound.refresh.length === 1 ? 'one' : nextRound.refresh.length} you missed`);
+    if (newInNext) parts.push(`${newInNext} new ${newInNext === 1 ? 'plant' : 'plants'}`);
+    nextLine = parts.length ? `Next round: ${parts.join(' and ')}, then a quiz.` : 'Next round: a quiz on plants you met before.';
+  }
+  return (
+    <SafeAreaView style={styles.screen} edges={['bottom', 'left', 'right']}>
+      <ScrollView contentContainerStyle={styles.pause}>
+        <Text style={styles.pauseEmoji}>{asked && right === asked ? '🌟' : '🌱'}</Text>
+        <H1 style={{ textAlign: 'center' }}>Round {session.round + 1} done</H1>
+        <Body style={{ textAlign: 'center' }}>
+          You named {right} of {asked}.
+        </Body>
+        {missed.length ? (
+          <Card style={{ gap: S.xs, alignSelf: 'stretch' }}>
+            <Muted>Still learning:</Muted>
+            {missed.map((sci) => (
+              <Body key={sci}>{PLANTS[sci]?.common ?? sci}</Body>
+            ))}
+          </Card>
+        ) : null}
+        {nextLine ? <Muted style={{ textAlign: 'center' }}>{nextLine}</Muted> : null}
+        {nextRound ? (
+          <>
+            <Button label="Next round" onPress={onContinue} style={{ alignSelf: 'stretch' }} />
+            <Button kind="ghost" label="Stop for now" onPress={onStop} />
+          </>
+        ) : (
+          <Button label="See how you did" onPress={onContinue} style={{ alignSelf: 'stretch' }} />
+        )}
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
 function Summary({
   tally,
   earned,
-  total,
+  started,
+  onKeepGoing,
 }: {
   tally: { right: number; notYet: number; met: number };
   earned: Achievement[];
-  total: number;
+  started: boolean;
+  onKeepGoing: () => void;
 }) {
-  const { stats } = useStore();
+  const { stats, deck, study } = useStore();
+  const [now] = useState(() => Date.now());
+  const more = useMemo(() => planSession(deck, PLANTS, study.plants, now), [deck, study.plants, now]);
   return (
     <SafeAreaView style={styles.screen} edges={['bottom', 'left', 'right']}>
       <ScrollView contentContainerStyle={{ padding: S.lg, gap: S.lg }}>
         <Text style={{ fontSize: 56, textAlign: 'center' }}>🌳</Text>
-        <H1 style={{ textAlign: 'center' }}>{total ? 'Session done!' : 'Nothing due right now'}</H1>
-        {total ? (
+        <H1 style={{ textAlign: 'center' }}>{started ? 'Session done!' : 'Nothing due right now'}</H1>
+        {started ? (
           <Card style={{ gap: S.sm }}>
             {tally.met ? <Body>New plants met: {tally.met}</Body> : null}
-            <Body>Knew it: {tally.right}</Body>
-            <Body>Not yet: {tally.notYet} (they will come back soon)</Body>
+            <Body>Right answers: {tally.right}</Body>
+            <Body>Missed: {tally.notYet} (they will come back soon)</Body>
             <Muted>
               You can now identify {stats.known} of {stats.total} local plants ({stats.percent}%).
             </Muted>
@@ -244,7 +492,14 @@ function Summary({
             <Text style={styles.toastText}>{a.message}</Text>
           </View>
         ))}
-        <Button label="Back to home" onPress={() => router.back()} />
+        {more.rounds.length ? (
+          <Button label={more.newCount ? `Learn ${more.newCount} more` : 'Keep reviewing'} onPress={onKeepGoing} />
+        ) : started && stats.learning >= 12 ? (
+          <Muted style={{ textAlign: 'center' }}>
+            You are learning {stats.learning} plants. Get some of them to known on the coming days to unlock new ones.
+          </Muted>
+        ) : null}
+        <Button kind={more.rounds.length ? 'secondary' : 'primary'} label="Back to home" onPress={() => router.back()} />
       </ScrollView>
     </SafeAreaView>
   );
@@ -309,5 +564,52 @@ const styles = StyleSheet.create({
   },
   toastTitle: { fontWeight: '800', color: '#6B4E00', fontSize: 16 },
   toastText: { color: '#6B4E00' },
+  quiz: { flex: 1, paddingHorizontal: S.lg, paddingBottom: S.lg, gap: S.sm, maxWidth: 560, width: '100%', alignSelf: 'center' },
+  quizMedia: { flex: 1, minHeight: 180, borderRadius: R.lg, overflow: 'hidden', backgroundColor: C.card },
+  viewChipFloat: { position: 'absolute', top: S.sm, left: S.sm },
+  choices: { gap: S.xs },
+  choice: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    backgroundColor: C.card,
+    borderWidth: 1.5,
+    borderColor: '#D9E2D3',
+    borderRadius: R.md,
+    paddingVertical: 12,
+    paddingHorizontal: S.md,
+  },
+  choiceText: { fontSize: 17, fontWeight: '700', color: C.ink, flexShrink: 1 },
+  choiceMark: { fontSize: 18, fontWeight: '900', color: C.ink },
+  choiceRight: { backgroundColor: '#DCEFD9', borderColor: C.know },
+  choiceWrong: { backgroundColor: '#F7DEDA', borderColor: C.notYet },
+  choiceDim: { opacity: 0.55 },
+  grid: { flex: 1, flexDirection: 'row', flexWrap: 'wrap', gap: S.sm },
+  gridCell: {
+    width: '48%',
+    flexGrow: 1,
+    height: '48%',
+    borderRadius: R.md,
+    overflow: 'hidden',
+    borderWidth: 2,
+    borderColor: 'transparent',
+    backgroundColor: C.card,
+  },
+  gridPhoto: { flex: 1 },
+  gridName: { fontWeight: '800', color: C.ink, paddingHorizontal: S.xs, paddingVertical: 4, textAlign: 'center' },
+  feedback: { backgroundColor: C.card, borderWidth: 1.5, borderRadius: R.md, padding: S.md, gap: S.sm },
+  feedbackTitle: { fontSize: 18, fontWeight: '900', flexShrink: 1 },
+  feedbackButtons: { flexDirection: 'row', gap: S.sm },
+  pause: {
+    flexGrow: 1,
+    padding: S.xl,
+    gap: S.lg,
+    justifyContent: 'center',
+    alignItems: 'center',
+    maxWidth: 560,
+    width: '100%',
+    alignSelf: 'center',
+  },
+  pauseEmoji: { fontSize: 56, textAlign: 'center' },
   achCard: { backgroundColor: '#FFF3CC', borderColor: C.gold, borderWidth: 1.5, borderRadius: R.md, padding: S.md, gap: 4 },
 });
