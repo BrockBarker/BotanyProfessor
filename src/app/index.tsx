@@ -112,6 +112,20 @@ export default function Home() {
           )}
         </Card>
 
+        <Pressable
+          onPress={() => router.push('/lessons')}
+          style={({ pressed }) => [styles.lessons, pressed && { opacity: 0.85 }]}
+          accessibilityRole="button"
+          accessibilityLabel="Lessons: how to read leaves, flowers and more"
+        >
+          <Text style={styles.lessonsIcon}>📚</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={styles.lessonsTitle}>Lessons</Text>
+            <Text style={styles.lessonsText}>Swipe through short lessons on reading leaves, flowers and more.</Text>
+          </View>
+          <Text style={styles.lessonsArrow}>→</Text>
+        </Pressable>
+
         <View style={{ gap: S.sm }}>
           <H2>Learn by</H2>
           <View style={styles.grid}>
@@ -167,6 +181,18 @@ function Stat({ value, label }: { value: string; label: string }) {
 }
 
 const styles = StyleSheet.create({
+  lessons: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: S.md,
+    backgroundColor: C.forest,
+    borderRadius: R.lg,
+    padding: S.lg,
+  },
+  lessonsIcon: { fontSize: 30 },
+  lessonsTitle: { color: '#fff', fontSize: 18, fontWeight: '800' },
+  lessonsText: { color: '#E6EFE2', fontSize: 14, lineHeight: 20 },
+  lessonsArrow: { color: '#fff', fontSize: 22, fontWeight: '800' },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: C.cream },
   wrap: { padding: S.lg, gap: S.lg, maxWidth: 600, width: '100%', alignSelf: 'center' },
   header: { flexDirection: 'row', alignItems: 'center' },
