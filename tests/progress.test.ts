@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { allAchievements, computeStats, levelFor, newlyEarned, streak } from '../src/lib/progress';
+import { allAchievements, computeStats, LEVELS, levelFor, newlyEarned, streak } from '../src/lib/progress';
 import { startOfDayPlus } from '../src/lib/srs';
 import type { Plant, PlantProgress } from '../src/lib/types';
 
@@ -44,7 +44,7 @@ test('stats: percent known overall and by category', () => {
   assert.equal(s.byCategory.native.percent, 50);
   assert.equal(s.treesTotal, 3);
 
-  const ach = allAchievements(s, 0, false);
+  const ach = allAchievements(s, 0);
   assert.ok(ach.find((a) => a.id === 'first-plant')?.earned);
   assert.ok(ach.find((a) => a.id === 'overall-50')?.earned);
   assert.ok(!ach.find((a) => a.id === 'overall-60')?.earned);
@@ -53,11 +53,23 @@ test('stats: percent known overall and by category', () => {
   assert.ok(fresh.some((a) => a.id === 'overall-50'));
 });
 
-test('kid mode hides edible and medicinal achievements', () => {
-  const plants = { clover: plant('clover', { edible: true }) };
+test('everyone gets the edible and medicinal goals (no kid mode)', () => {
+  const plants = { clover: plant('clover', { edible: true, medicinal: true }) };
   const s = computeStats(['clover'], plants, { clover: known('clover') });
-  assert.ok(allAchievements(s, 0, false).some((a) => a.id.includes('edible')));
-  assert.ok(!allAchievements(s, 0, true).some((a) => a.id.includes('edible')));
+  const ids = allAchievements(s, 0).map((a) => a.id);
+  assert.ok(ids.some((id) => id.includes('edible')));
+  assert.ok(ids.some((id) => id.includes('medicinal')));
+});
+
+test('levels step up at 10, 25, 50, 100 and 200 species', () => {
+  assert.deepEqual(
+    LEVELS.map((l) => l.min),
+    [0, 10, 25, 50, 100, 200],
+  );
+  assert.equal(levelFor(9).level, 1);
+  assert.equal(levelFor(10).level, 2);
+  assert.equal(levelFor(200).name, 'Botany Professor');
+  assert.equal(levelFor(30).toNext, 20);
 });
 
 test('streak counts consecutive days ending today or yesterday', () => {

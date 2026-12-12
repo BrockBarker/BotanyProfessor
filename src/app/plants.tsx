@@ -7,13 +7,13 @@ import { PlantPhoto } from '@/components/PlantPhoto';
 import { Muted } from '@/components/ui';
 import { C, R, S } from '@/constants/theme';
 import { PLANTS } from '@/lib/data';
-import { CATEGORY_LABEL, visibleCategories } from '@/lib/progress';
+import { CATEGORY_LABEL, CATEGORY_ORDER } from '@/lib/progress';
 import { introPhotos, isKnown, nextDueLabel, requiredSteps } from '@/lib/srs';
 import { useStore } from '@/lib/store';
 import type { CategoryKey } from '@/lib/types';
 
 export default function Plants() {
-  const { deck, study, settings } = useStore();
+  const { deck, study } = useStore();
   const [now] = useState(() => Date.now());
   const [q, setQ] = useState('');
   const [cat, setCat] = useState<CategoryKey | null>(null);
@@ -43,7 +43,7 @@ export default function Plants() {
             accessibilityLabel="Search plants"
           />
           <View style={styles.chips}>
-            {[null, ...visibleCategories(settings.kidMode)].map((c) => (
+            {[null, ...CATEGORY_ORDER].map((c) => (
               <Pressable
                 key={c ?? 'all'}
                 onPress={() => setCat(c)}

@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Linking, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { POISON_CONTROL, SAFETY_NOTICE } from '@/components/PlantDetails';
 import { Body, Button, Card, H2, Muted } from '@/components/ui';
@@ -9,7 +9,7 @@ import { DATA_BUILT_AT, DATA_MODE, DECKS } from '@/lib/data';
 import { useStore } from '@/lib/store';
 
 export default function Settings() {
-  const { settings, setKidMode, resetProgress, stats } = useStore();
+  const { settings, resetProgress, stats } = useStore();
   const [confirm, setConfirm] = useState(false);
 
   return (
@@ -21,19 +21,6 @@ export default function Settings() {
         </Body>
         <Button kind="secondary" label="Change zip code" onPress={() => router.push('/welcome')} />
         <Muted>Your progress is kept when you change areas. Plants you know count anywhere they grow.</Muted>
-      </Card>
-
-      <Card style={styles.row}>
-        <View style={{ flex: 1, gap: 2 }}>
-          <Text style={styles.label}>Kid mode</Text>
-          <Muted>Hides the food and medicine sections and their goals.</Muted>
-        </View>
-        <Switch
-          value={settings.kidMode}
-          onValueChange={setKidMode}
-          trackColor={{ true: C.leaf, false: C.line }}
-          accessibilityLabel="Kid mode"
-        />
       </Card>
 
       <Card style={{ gap: S.sm }}>
@@ -84,7 +71,5 @@ export default function Settings() {
 
 const styles = StyleSheet.create({
   wrap: { padding: S.lg, gap: S.lg, maxWidth: 640, width: '100%', alignSelf: 'center' },
-  row: { flexDirection: 'row', alignItems: 'center', gap: S.md },
-  label: { fontSize: 16, fontWeight: '700', color: C.ink },
   link: { color: C.forest, fontWeight: '700', textDecorationLine: 'underline', fontSize: 16 },
 });

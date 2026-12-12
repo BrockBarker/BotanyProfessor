@@ -37,13 +37,13 @@ decks, 128 hand-written plant cards).
   when you let go. Double-tap to zoom in and hold, drag to look around, double-tap
   again to go back. A sharper copy of the same photo loads once you zoom in. In the
   quiz's pick-the-photo grid, double-tap is off (a tap picks an answer); pinch still works.
-- **Plant pages.** Name, family, native / non-native / invasive badge, C-value with a
-  plain meaning, a "how to spot it" line, a description list, a fun fact and look-alikes.
+- **Plant pages.** Name, family, native / non-native / invasive badge, a "how to spot it" line, a description list, a fun fact and look-alikes.
 - **Safety.** Food and medicine sections stay closed until tapped and open with
   "Never eat or use a wild plant based on this app. Check with a local expert first."
   Poisonous plants carry a badge on the card front and a Poison Control link.
   Dangerous look-alikes get a red side-by-side warning card. Medicinal text describes
-  traditional use and hazards only, never doses. Kid mode hides food and medicine.
+  traditional use and hazards only, never doses. There is no kid mode: everyone sees
+  the same plain facts, and the same notice is shown once on the first screen.
 - **Spaced repetition** (`src/lib/srs.ts`). Leitner boxes: right = longer gap
   (1, 3, 7, 21, 60 days); "not yet" = back later this session and again tomorrow.
   New plants unlock only while fewer than 12 plants are still being learned.
@@ -124,9 +124,9 @@ which have no usable photo) and `builder/out/photo-review.html`.
   phenology annotations. Other photos start unsorted. Open
   `builder/out/photo-review.html`, label each photo (whole plant, leaf, bark, flower,
   fruit, or exclude), and paste the result into `content/photo-tags.json`.
-- **C-values.** Drop a list at `content/fqa/louisiana.csv` (see
-  `content/fqa/README.md`). Until then natives show "not rated here yet" and
-  non-natives show "none".
+- **C-values.** Left out of the first version; the app does not show them. The
+  builder can still join a list from `content/fqa/louisiana.csv` (see
+  `content/fqa/README.md`) if they come back later.
 - Options: `--offline`, `--regions la-acadiana,la-baton-rouge`, `--include-uncurated`,
   `--max 150`.
 
@@ -152,7 +152,8 @@ Code map: screens in `src/app/`, components in `src/components/`, logic in `src/
 
 - Confirm with iNaturalist that using sighting counts in a paid app is fine (or
   switch to GBIF downloads filtered to CC0 / CC BY records).
-- Get permission for any C-value list and invasive list we bundle.
-- Botanist review of every card, especially food, medicine and look-alikes.
+- Get permission for any invasive list we bundle (and any C-value list, if those come back).
+- Botanist review of every card, especially food, medicine and look-alikes (David,
+  with senior professors, reviews the food and medicine text).
 - Plants of Louisiana (USGS) photos are public domain and would fill photo gaps; that
   source is not wired in yet.
