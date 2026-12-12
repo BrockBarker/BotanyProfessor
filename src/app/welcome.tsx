@@ -1,15 +1,16 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { SAFETY_NOTICE } from '@/components/PlantDetails';
 import { Body, Button, H1, Muted } from '@/components/ui';
 import { C, R, S } from '@/constants/theme';
 import { DECKS, regionForZip } from '@/lib/data';
 import { useStore } from '@/lib/store';
 
 export default function Welcome() {
-  const { settings, setRegion, setKidMode } = useStore();
+  const { settings, setRegion } = useStore();
   const [zip, setZip] = useState(settings.zip ?? '');
   const [error, setError] = useState<string | null>(null);
 
@@ -64,23 +65,18 @@ export default function Welcome() {
             )}
           </View>
 
-          <View style={[styles.box, styles.kidRow]}>
-            <View style={{ flex: 1, gap: 2 }}>
-              <Text style={styles.label}>Kid mode</Text>
-              <Muted>Hides the food and medicine sections. You can change this later in Settings.</Muted>
+          {settings.regionId ? null : (
+            <View style={styles.notice} accessibilityRole="alert">
+              <Text style={styles.noticeTitle}>⚠ Before you start</Text>
+              <Text style={styles.noticeText}>{SAFETY_NOTICE}</Text>
+              <Text style={styles.noticeSmall}>
+                This app teaches plant identification. Food and medicine notes describe traditional uses only, never doses or
+                recipes.
+              </Text>
             </View>
-            <Switch
-              value={settings.kidMode}
-              onValueChange={setKidMode}
-              trackColor={{ true: C.leaf, false: C.line }}
-              accessibilityLabel="Kid mode"
-            />
-          </View>
+          )}
 
           <Button label={settings.regionId ? 'Save' : 'Start learning'} onPress={start} disabled={zip.length !== 5} />
-          <Muted style={{ textAlign: 'center' }}>
-            This app teaches plant identification. It is not a foraging guide: never eat or use a wild plant based on this app.
-          </Muted>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
@@ -106,5 +102,8 @@ const styles = StyleSheet.create({
     backgroundColor: '#FBFCF8',
   },
   error: { color: C.danger, fontSize: 14 },
-  kidRow: { flexDirection: 'row', alignItems: 'center', gap: S.md },
+  notice: { backgroundColor: C.warnBg, borderRadius: R.lg, padding: S.lg, gap: S.xs },
+  noticeTitle: { color: C.warn, fontWeight: '800', fontSize: 16 },
+  noticeText: { color: C.warn, fontWeight: '700', fontSize: 16, lineHeight: 22 },
+  noticeSmall: { color: C.warn, fontSize: 14, lineHeight: 20 },
 });

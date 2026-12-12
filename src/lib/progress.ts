@@ -32,10 +32,6 @@ export const CATEGORY_LABEL: Record<CategoryKey, { label: string; plural: string
 
 export const CATEGORY_ORDER: CategoryKey[] = ['woody', 'herbaceous', 'weed', 'invasive', 'native', 'edible', 'medicinal'];
 
-export function visibleCategories(kidMode: boolean): CategoryKey[] {
-  return kidMode ? CATEGORY_ORDER.filter((c) => c !== 'edible' && c !== 'medicinal') : CATEGORY_ORDER;
-}
-
 export type Stats = {
   total: number;
   known: number;
@@ -98,15 +94,14 @@ export type Achievement = {
   /** For locked achievements: how close you are, 0..1. */
   progress: number;
   earned: boolean;
-  kidSafe: boolean;
 };
 
 /** Every achievement, earned or not, for the current state. */
-export function allAchievements(stats: Stats, streakDays: number, kidMode: boolean): Achievement[] {
+export function allAchievements(stats: Stats, streakDays: number): Achievement[] {
   const list: Achievement[] = [];
-  const add = (id: string, title: string, message: string, have: number, need: number, kidSafe = true) => {
+  const add = (id: string, title: string, message: string, have: number, need: number) => {
     if (need <= 0) return;
-    list.push({ id, title, message, progress: Math.min(1, have / need), earned: have >= need, kidSafe });
+    list.push({ id, title, message, progress: Math.min(1, have / need), earned: have >= need });
   };
 
   add('first-plant', 'First plant!', 'You can reliably identify your first plant.', stats.known, 1);
@@ -149,10 +144,9 @@ export function allAchievements(stats: Stats, streakDays: number, kidMode: boole
     'You know 5 edible plants and their look-alikes. Still check with an expert before eating anything.',
     cat.edible.known,
     Math.min(5, cat.edible.total),
-    false,
   );
   add('all-trees', 'Tree master', 'You have mastered every tree on your local list.', stats.treesKnown, stats.treesTotal);
-  for (const c of visibleCategories(kidMode)) {
+  for (const c of CATEGORY_ORDER) {
     const { known, total } = cat[c];
     for (const p of [25, 50, 75, 100]) {
       add(
@@ -161,13 +155,12 @@ export function allAchievements(stats: Stats, streakDays: number, kidMode: boole
         `You know ${Math.ceil((total * p) / 100)} of your ${total} local ${CATEGORY_LABEL[c].plural}.`,
         pct(known, total),
         p,
-        c !== 'edible' && c !== 'medicinal',
       );
     }
   }
   for (const d of [3, 7, 30]) add(`streak-${d}`, `${d}-day streak`, `You studied ${d} days in a row.`, streakDays, d);
 
-  return kidMode ? list.filter((a) => a.kidSafe) : list;
+  return list;
 }
 
 /** Achievements earned now that were not recorded before. */

@@ -115,5 +115,4 @@ export type StudyState = {
 export type Settings = {
   zip: string | null;
   regionId: string | null;
-  kidMode: boolean;
 };

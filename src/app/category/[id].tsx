@@ -8,14 +8,13 @@ import { S } from '@/constants/theme';
 import { CATEGORY_INFO } from '@/lib/categories';
 import { PLANTS } from '@/lib/data';
 import { categoryMembers } from '@/lib/families';
-import { CATEGORY_LABEL, visibleCategories } from '@/lib/progress';
+import { CATEGORY_LABEL, CATEGORY_ORDER } from '@/lib/progress';
 import { useStore } from '@/lib/store';
-import type { CategoryKey } from '@/lib/types';
 
 export default function CategoryScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { deck, settings } = useStore();
-  const cat = visibleCategories(settings.kidMode).find((c) => c === id) as CategoryKey | undefined;
+  const { deck } = useStore();
+  const cat = CATEGORY_ORDER.find((c) => c === id);
   const members = useMemo(() => (cat ? categoryMembers(deck, PLANTS, cat) : []), [deck, cat]);
   if (!cat) {
     return (

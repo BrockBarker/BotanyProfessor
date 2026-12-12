@@ -36,39 +36,6 @@ export function ToxicBadge({ plant }: { plant: Plant }) {
   return <Pill label={label} color="#fff" bg={C.danger} style={{ borderColor: C.danger }} />;
 }
 
-/** Plain-language meaning of a coefficient of conservatism. */
-export function cMeaning(c: number): string {
-  if (c <= 2) return 'thrives in disturbed places like lawns and roadsides';
-  if (c <= 4) return 'found in somewhat disturbed places';
-  if (c <= 6) return 'usually in fairly natural places';
-  if (c <= 8) return 'needs good-quality, undisturbed habitat';
-  return 'found only in the best, rarest natural areas';
-}
-
-function CValue({ plant }: { plant: Plant }) {
-  const [open, setOpen] = useState(false);
-  let line: string;
-  if (plant.cNote === 'rated' && plant.cValue !== null) line = `C-value ${plant.cValue} of 10: ${cMeaning(plant.cValue)}`;
-  else if (plant.cNote === 'not-native') line = 'C-value: none (only native plants get one)';
-  else line = 'C-value: not rated here yet';
-  return (
-    <View style={styles.cBox}>
-      <Pressable onPress={() => setOpen(!open)} accessibilityRole="button" accessibilityHint="Explains what a C-value is">
-        <Text style={styles.cLine}>
-          {line} <Text style={styles.link}>{open ? 'Hide' : 'What is this?'}</Text>
-        </Text>
-      </Pressable>
-      {open ? (
-        <Text style={styles.small}>
-          The coefficient of conservatism (C-value) is a score from 0 to 10 that botanists give native plants. Low numbers mean
-          the plant grows almost anywhere, even in messy, disturbed ground. High numbers mean it only grows in healthy,
-          undisturbed natural areas, so finding it is a sign of a high-quality place.
-        </Text>
-      ) : null}
-    </View>
-  );
-}
-
 function Collapsible({
   title,
   icon,
@@ -124,7 +91,6 @@ const DESC_ROWS: [keyof Plant['desc'], string][] = [
 
 type Props = {
   plant: Plant;
-  kidMode: boolean;
   showName?: boolean;
   showGallery?: boolean;
   sightings?: number;
@@ -132,7 +98,7 @@ type Props = {
 
 export const HOSTS_CREDIT = 'Caterpillar host records: HOSTS, Natural History Museum, London (CC0)';
 
-export function PlantDetails({ plant, kidMode, showName = true, showGallery = true, sightings }: Props) {
+export function PlantDetails({ plant, showName = true, showGallery = true, sightings }: Props) {
   return (
     <View style={{ gap: S.md }}>
       {showName ? (
@@ -151,7 +117,6 @@ export function PlantDetails({ plant, kidMode, showName = true, showGallery = tr
         <ToxicBadge plant={plant} />
       </View>
       <Text style={styles.small}>{STATUS[plant.status].help}</Text>
-      <CValue plant={plant} />
 
       {plant.toxic ? (
         <View style={styles.danger}>
@@ -247,10 +212,8 @@ export function PlantDetails({ plant, kidMode, showName = true, showGallery = tr
         </View>
       ) : null}
 
-      {!kidMode && plant.edible ? <Collapsible title="Food uses" icon="🍽" data={plant.edible} kind="edible" /> : null}
-      {!kidMode && plant.medicinal ? (
-        <Collapsible title="Traditional medicine" icon="🌱" data={plant.medicinal} kind="medicinal" />
-      ) : null}
+      {plant.edible ? <Collapsible title="Food uses" icon="🍽" data={plant.edible} kind="edible" /> : null}
+      {plant.medicinal ? <Collapsible title="Traditional medicine" icon="🌱" data={plant.medicinal} kind="medicinal" /> : null}
 
       {typeof sightings === 'number' && sightings > 0 ? (
         <Text style={styles.small}>Seen {sightings.toLocaleString()} times near you on iNaturalist.</Text>
@@ -285,10 +248,7 @@ const styles = StyleSheet.create({
   small: { fontSize: 13, lineHeight: 18, color: C.muted },
   body: { fontSize: 16, lineHeight: 23, color: C.ink },
   bold: { fontWeight: '700' },
-  link: { color: C.forest, textDecorationLine: 'underline', fontWeight: '600' },
   badges: { flexDirection: 'row', flexWrap: 'wrap', gap: S.sm },
-  cBox: { backgroundColor: '#EEF4EA', borderRadius: R.sm, padding: S.md, gap: S.xs },
-  cLine: { fontSize: 15, color: C.ink, fontWeight: '600' },
   danger: { backgroundColor: C.dangerBg, borderColor: C.danger, borderWidth: 1.5, borderRadius: R.sm, padding: S.md, gap: S.xs },
   dangerTitle: { color: C.danger, fontWeight: '800', fontSize: 16 },
   dangerText: { color: '#5F1410', fontSize: 15, lineHeight: 21 },
