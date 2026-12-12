@@ -36,13 +36,15 @@ export default function RootLayout() {
         >
           <Stack.Screen name="index" options={{ headerShown: false }} />
           <Stack.Screen name="welcome" options={{ headerShown: false }} />
+          <Stack.Screen name="local" options={{ title: 'Your local plants' }} />
+          <Stack.Screen name="herbarium" options={{ title: 'Your herbarium' }} />
           <Stack.Screen name="study" options={{ title: "Today's plants" }} />
-          <Stack.Screen name="plants" options={{ title: 'Your local plants' }} />
+          <Stack.Screen name="plants" options={{ title: 'All my plants' }} />
           <Stack.Screen name="plant/[id]" options={{ title: '' }} />
           <Stack.Screen name="families" options={{ title: 'Plant families' }} />
           <Stack.Screen name="family/[id]" options={{ title: '' }} />
           <Stack.Screen name="category/[id]" options={{ title: '' }} />
-          <Stack.Screen name="lessons" options={{ title: 'Lessons' }} />
+          <Stack.Screen name="lessons" options={{ title: 'Course modules' }} />
           <Stack.Screen name="lesson/[id]" options={{ title: '' }} />
           <Stack.Screen name="progress" options={{ title: 'Progress and goals' }} />
           <Stack.Screen name="settings" options={{ title: 'Settings' }} />
