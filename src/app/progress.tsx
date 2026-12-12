@@ -3,11 +3,11 @@ import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Card, H2, Muted, ProgressBar } from '@/components/ui';
 import { C, R, S } from '@/constants/theme';
-import { CATEGORY_LABEL, LEVELS, levelFor, percentLine, visibleCategories } from '@/lib/progress';
+import { CATEGORY_LABEL, LEVELS, levelFor, percentLine, CATEGORY_ORDER } from '@/lib/progress';
 import { useStore } from '@/lib/store';
 
 export default function ProgressScreen() {
-  const { stats, achievements, streakDays, settings, study, markSeen } = useStore();
+  const { stats, achievements, streakDays, study, markSeen } = useStore();
   const level = levelFor(stats.known);
 
   // Opening this screen counts as seeing new achievements.
@@ -58,7 +58,7 @@ export default function ProgressScreen() {
 
       <Card style={{ gap: S.md }}>
         <H2>Your local plants by group</H2>
-        {visibleCategories(settings.kidMode).map((c) => {
+        {CATEGORY_ORDER.map((c) => {
           const s = stats.byCategory[c];
           if (!s.total) return null;
           return (

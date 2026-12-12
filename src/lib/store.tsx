@@ -17,7 +17,6 @@ type Store = {
   /** When the app loaded or last recorded an answer. */
   now: number;
   setRegion: (zip: string, regionId: string) => void;
-  setKidMode: (on: boolean) => void;
   meet: (sci: string) => void;
   answer: (sci: string, key: string, correct: boolean) => Achievement[];
   markSeen: () => void;
@@ -29,7 +28,7 @@ const Ctx = createContext<Store | null>(null);
 function withAchievements(study: StudyState, settings: Settings, now: number): { study: StudyState; fresh: Achievement[] } {
   const deck = deckSpecies(settings.regionId);
   const stats = computeStats(deck, PLANTS, study.plants);
-  const list = allAchievements(stats, streak(study.days, now), settings.kidMode);
+  const list = allAchievements(stats, streak(study.days, now));
   const fresh = newlyEarned(study, list);
   if (!fresh.length) return { study, fresh };
   const achievements = { ...study.achievements };
@@ -69,13 +68,6 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const setRegion = useCallback(
     (zip: string, regionId: string) => {
       update((d) => ({ ...d, settings: { ...d.settings, zip, regionId } }));
-    },
-    [update],
-  );
-
-  const setKidMode = useCallback(
-    (on: boolean) => {
-      update((d) => ({ ...d, settings: { ...d.settings, kidMode: on } }));
     },
     [update],
   );
@@ -134,16 +126,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       deck,
       stats,
       streakDays,
-      achievements: allAchievements(stats, streakDays, data.settings.kidMode),
+      achievements: allAchievements(stats, streakDays),
       now,
       setRegion,
-      setKidMode,
       meet,
       answer,
       markSeen,
       resetProgress,
     };
-  }, [data, loaded, now, setRegion, setKidMode, meet, answer, markSeen, resetProgress]);
+  }, [data, loaded, now, setRegion, meet, answer, markSeen, resetProgress]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

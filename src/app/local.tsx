@@ -8,7 +8,7 @@ import { C, R, S } from '@/constants/theme';
 import { DATA_MODE, DECKS, PLANTS } from '@/lib/data';
 import { CATEGORY_INFO } from '@/lib/categories';
 import { familiesInDeck, planDaily } from '@/lib/families';
-import { CATEGORY_LABEL, levelFor, visibleCategories } from '@/lib/progress';
+import { CATEGORY_LABEL, CATEGORY_ORDER, levelFor } from '@/lib/progress';
 import { useStore } from '@/lib/store';
 
 export default function LocalPlants() {
@@ -104,7 +104,7 @@ export default function LocalPlants() {
               detail={`${familyCount} local families`}
               onPress={() => router.push('/families')}
             />
-            {visibleCategories(settings.kidMode).map((c) => (
+            {CATEGORY_ORDER.map((c) => (
               <Tile
                 key={c}
                 icon={CATEGORY_INFO[c].icon}

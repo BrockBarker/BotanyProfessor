@@ -27,7 +27,7 @@ export default function PlantScreen() {
     >
       <Stack.Screen options={{ title: plant.common }} />
       <PlantPhoto photo={introPhotos(plant)[0]} style={{ height: 300 }} label={plant.common} />
-      <PlantDetails plant={plant} kidMode={settings.kidMode} sightings={sightings(settings.regionId, plant.sci)} />
+      <PlantDetails plant={plant} sightings={sightings(settings.regionId, plant.sci)} />
     </ScrollView>
   );
 }
