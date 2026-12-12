@@ -1,0 +1,3109 @@
+{
+ "course": {
+  "spine": {
+   "title": "The ID spine",
+   "blurb": "Five short steps down the plant family tree, from moss to family. Each one narrows down any plant you meet."
+  },
+  "topics": [
+   {
+    "id": "leaves",
+    "title": "Leaves",
+    "blurb": "The clues every plant carries most of the year."
+   }
+  ],
+  "comingSoon": [
+   "Stems, twigs and bark",
+   "Flowers",
+   "Fruits and seeds",
+   "Roots",
+   "Plant families up close"
+  ]
+ },
+ "lessons": [
+  {
+   "id": "spine-1-vascular",
+   "title": "Plumbing or not",
+   "subtitle": "Nonvascular and vascular plants",
+   "track": "spine",
+   "topic": null,
+   "depth": "intro",
+   "order": 1,
+   "minutes": 4,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "One tree, four kinds of plants",
+     "lines": [
+      "A single live oak limb can carry four very different plants: a moss, resurrection fern, Spanish moss and the oak itself.",
+      "In five short steps you'll learn the questions that tell them apart."
+     ],
+     "examples": [
+      {
+       "label": "On one limb",
+       "sci": [
+        "Quercus virginiana",
+        "Pleopeltis polypodioides",
+        "Tillandsia usneoides"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Quercus virginiana",
+      "part": "whole",
+      "show": "a live oak limb carrying moss, resurrection fern and Spanish moss together"
+     },
+     "key": "spine-1-vascular-p1-one-tree-four-kinds-of-plants"
+    },
+    {
+     "kind": "page",
+     "title": "How botanists sort plants",
+     "lines": [
+      "Every plant sits somewhere on one big family tree.",
+      "Botanists narrow down a plant by asking a few questions in order, starting with the oldest splits.",
+      "Each answer cuts the list of possibilities, all the way down to a family, then a name."
+     ],
+     "key": "spine-1-vascular-p2-how-botanists-sort-plants"
+    },
+    {
+     "kind": "page",
+     "title": "Question 1: does it have plumbing?",
+     "lines": [
+      "Most plants have tubes inside that carry water up from the roots and sugar out from the leaves.",
+      "The veins you see in a leaf are bundles of these tubes.",
+      "Plants with these tubes are called vascular plants."
+     ],
+     "term": "vascular",
+     "photo": {
+      "sci": "Liquidambar styraciflua",
+      "part": "leaf",
+      "show": "a leaf held up to the light so the network of veins shows clearly"
+     },
+     "key": "spine-1-vascular-p3-question-1-does-it-have-plumbing"
+    },
+    {
+     "kind": "page",
+     "title": "Plants without plumbing",
+     "lines": [
+      "Mosses, liverworts and hornworts are nonvascular: they have no tubes, so water simply soaks in through their surface.",
+      "That keeps them small and low, usually in damp, shady spots."
+     ],
+     "term": "nonvascular",
+     "photo": {
+      "sci": "Bryophyta",
+      "part": "whole",
+      "show": "a carpet of moss on a log or tree trunk"
+     },
+     "key": "spine-1-vascular-p4-plants-without-plumbing"
+    },
+    {
+     "kind": "page",
+     "title": "Moss up close",
+     "lines": [
+      "The thin stalks with tiny caps that rise from a moss are not flowers.",
+      "Each cap holds spores, dust-fine specks that can start new moss."
+     ],
+     "photo": {
+      "sci": "Bryophyta",
+      "part": "spores",
+      "show": "moss with thin stalks topped by spore capsules"
+     },
+     "key": "spine-1-vascular-p5-moss-up-close"
+    },
+    {
+     "kind": "page",
+     "title": "Spanish moss is not a moss",
+     "lines": [
+      "It hangs from oaks all over Louisiana, but look closely in spring and you'll find tiny flowers.",
+      "Spanish moss is a flowering plant in the pineapple family.",
+      "It doesn't harm the tree, either: it just hangs on and makes its own food."
+     ],
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Tillandsia usneoides"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Tillandsia usneoides",
+      "part": "flower",
+      "show": "a close-up of a small Spanish moss flower on the gray strands"
+     },
+     "key": "spine-1-vascular-p6-spanish-moss-is-not-a-moss"
+    },
+    {
+     "kind": "check",
+     "prompt": "A tiny plant with no veins is growing on a damp log. What is it most likely?",
+     "choices": [
+      "A moss",
+      "A fern",
+      "Spanish moss"
+     ],
+     "answer": 0,
+     "why": "Mosses are nonvascular: no veins, small, in damp spots. Ferns have veins, and Spanish moss is a flowering plant.",
+     "key": "spine-1-vascular-p7-check"
+    },
+    {
+     "kind": "page",
+     "title": "Almost everything else has plumbing",
+     "lines": [
+      "Ferns, pines, grasses, wildflowers and trees are all vascular.",
+      "Tubes let them stand tall and move water a long way: a bald cypress can lift water more than 100 feet."
+     ],
+     "examples": [
+      {
+       "label": "Vascular plants",
+       "sci": [
+        "Taxodium distichum",
+        "Osmunda spectabilis",
+        "Carya illinoinensis"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Taxodium distichum",
+      "part": "whole",
+      "show": "a tall bald cypress standing in water"
+     },
+     "key": "spine-1-vascular-p8-almost-everything-else-has-plumbing"
+    },
+    {
+     "kind": "page",
+     "title": "Your first split",
+     "lines": [
+      "1. Nonvascular: no tubes, small, damp places. Mosses and their relatives.",
+      "2. Vascular: tubes, roots, stems and leaves. Every other plant in this app."
+     ],
+     "tip": "Next step: vascular plants split again, into plants that make spores and plants that make seeds.",
+     "key": "spine-1-vascular-p9-your-first-split"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "What does vascular mean?",
+     "choices": [
+      "It has tubes that carry water and sugar",
+      "It has flowers",
+      "It grows in water"
+     ],
+     "answer": 0,
+     "why": "Vascular plants have inner tubes. The veins in a leaf are bundles of them.",
+     "key": "spine-1-vascular-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "Which of these is nonvascular?",
+     "choices": [
+      "Resurrection fern",
+      "A moss on a log",
+      "Spanish moss"
+     ],
+     "answer": 1,
+     "why": "Resurrection fern is a fern, which has veins. Spanish moss is a flowering plant. Only the moss lacks tubes.",
+     "key": "spine-1-vascular-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "Spanish moss is actually...",
+     "choices": [
+      "A flowering plant in the pineapple family",
+      "A true moss",
+      "A parasite that feeds on the tree"
+     ],
+     "answer": 0,
+     "why": "It makes tiny flowers and seeds, and it makes its own food. It only uses the tree for support.",
+     "key": "spine-1-vascular-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "Why do mosses stay small?",
+     "choices": [
+      "Without tubes, water can't travel far inside them",
+      "They are always young plants",
+      "They only grow underwater"
+     ],
+     "answer": 0,
+     "why": "Water soaks in through a moss's surface, which only works over short distances.",
+     "key": "spine-1-vascular-q4"
+    }
+   ]
+  },
+  {
+   "id": "spine-2-spores-seeds",
+   "title": "Spores or seeds",
+   "subtitle": "How vascular plants start new plants",
+   "track": "spine",
+   "topic": null,
+   "depth": "intro",
+   "order": 2,
+   "minutes": 5,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Question 2: spores or seeds?",
+     "lines": [
+      "Vascular plants split again by how they start new plants.",
+      "Ferns and their relatives spread by spores. Pines, oaks and wildflowers make seeds."
+     ],
+     "photo": {
+      "sci": "Osmunda spectabilis",
+      "part": "whole",
+      "show": "a royal fern clump in a wet spot"
+     },
+     "key": "spine-2-spores-seeds-p1-question-2-spores-or-seeds"
+    },
+    {
+     "kind": "page",
+     "title": "What a spore is",
+     "lines": [
+      "A spore is a single cell, far too small to see on its own.",
+      "Ferns release millions of them, like dust, and a few land somewhere damp enough to grow."
+     ],
+     "term": "spore",
+     "photo": {
+      "sci": "Pleopeltis polypodioides",
+      "part": "spores",
+      "show": "the underside of a resurrection fern frond with rows of round brown spore clusters"
+     },
+     "key": "spine-2-spores-seeds-p2-what-a-spore-is"
+    },
+    {
+     "kind": "page",
+     "title": "Look under a fern",
+     "lines": [
+      "A fern's leaf is called a frond. Flip one over. On many ferns, the brown dots or lines underneath are clusters of spore cases.",
+      "On resurrection fern they sit in neat rows of round dots."
+     ],
+     "term": "frond",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Pleopeltis polypodioides"
+       ]
+      }
+     ],
+     "key": "spine-2-spores-seeds-p3-look-under-a-fern"
+    },
+    {
+     "kind": "page",
+     "title": "Ferns with spore fronds",
+     "lines": [
+      "Some ferns grow special fronds just for spores.",
+      "Cinnamon fern sends up separate fronds that turn cinnamon-brown.",
+      "Royal fern carries its spores in brown clusters at the tip of the frond, which look a bit like a flower."
+     ],
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Osmundastrum cinnamomeum",
+        "Osmunda spectabilis"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Osmundastrum cinnamomeum",
+      "part": "spores",
+      "show": "a cinnamon fern with its separate, cinnamon-brown spore fronds"
+     },
+     "key": "spine-2-spores-seeds-p4-ferns-with-spore-fronds"
+    },
+    {
+     "kind": "page",
+     "title": "Fiddleheads",
+     "lines": [
+      "New fern fronds unroll from tight coils, named for the scroll at the top of a fiddle.",
+      "If you see a coil like this in spring, you've found a fern."
+     ],
+     "term": "fiddlehead",
+     "photo": {
+      "sci": "Osmundastrum cinnamomeum",
+      "part": "other",
+      "show": "woolly fiddleheads of cinnamon fern unrolling in spring"
+     },
+     "key": "spine-2-spores-seeds-p5-fiddleheads"
+    },
+    {
+     "kind": "check",
+     "prompt": "You flip a frond over and find neat rows of round brown dots. What are they most likely?",
+     "choices": [
+      "Clusters of spore cases",
+      "Seeds",
+      "Insect eggs"
+     ],
+     "answer": 0,
+     "why": "Neat, regular rows of brown dots under a frond are a fern's spore clusters.",
+     "key": "spine-2-spores-seeds-p6-check"
+    },
+    {
+     "kind": "page",
+     "title": "Ferns that fool you",
+     "lines": [
+      "Japanese climbing fern looks like a vine, but each climbing strand is a single, very long frond.",
+      "Giant salvinia floats on ponds and is a fern too. Both are invasive in Louisiana."
+     ],
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Lygodium japonicum",
+        "Salvinia molesta"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Lygodium japonicum",
+      "part": "whole",
+      "show": "Japanese climbing fern twining up a shrub"
+     },
+     "key": "spine-2-spores-seeds-p7-ferns-that-fool-you"
+    },
+    {
+     "kind": "page",
+     "title": "What a seed is",
+     "lines": [
+      "A seed is a baby plant packed with its own food inside a tough coat.",
+      "It can wait for months or even years until conditions are right to sprout."
+     ],
+     "term": "seed",
+     "photo": {
+      "sci": "Carya illinoinensis",
+      "part": "fruit",
+      "show": "a pecan split open, showing the seed inside the shell"
+     },
+     "key": "spine-2-spores-seeds-p8-what-a-seed-is"
+    },
+    {
+     "kind": "page",
+     "title": "Why seeds took over",
+     "lines": [
+      "Ferns need a film of water for their next generation to begin, so most live in damp places.",
+      "Seed plants carry their sperm inside pollen, which travels on the wind or on animals.",
+      "That freed them to grow almost anywhere, from dry hills to city sidewalks."
+     ],
+     "key": "spine-2-spores-seeds-p9-why-seeds-took-over"
+    },
+    {
+     "kind": "page",
+     "title": "Your second split",
+     "lines": [
+      "1. Spores: ferns and their relatives. Dust-fine single cells, mostly in damp places.",
+      "2. Seeds: a baby plant with food, in a coat. Pines, oaks, grasses and wildflowers."
+     ],
+     "tip": "Next step: seed plants split into those with seeds on cones and those with flowers.",
+     "key": "spine-2-spores-seeds-p10-your-second-split"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "Which of these spreads by spores?",
+     "choices": [
+      "Royal fern",
+      "Loblolly pine",
+      "Black-eyed Susan"
+     ],
+     "answer": 0,
+     "why": "Royal fern is a fern. Pines and black-eyed Susans make seeds.",
+     "key": "spine-2-spores-seeds-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "A tight coil at the tip of a new fern frond is called...",
+     "choices": [
+      "A fiddlehead",
+      "A bud scale",
+      "A tendril"
+     ],
+     "answer": 0,
+     "why": "Fiddleheads unroll into new fronds. The name comes from the scroll on a fiddle.",
+     "key": "spine-2-spores-seeds-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "Japanese climbing fern's long climbing strands are...",
+     "choices": [
+      "Single, very long fronds",
+      "Vines covered in fern leaves",
+      "Roots"
+     ],
+     "answer": 0,
+     "why": "Each strand is one frond that keeps growing and twining, sometimes for many feet.",
+     "key": "spine-2-spores-seeds-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "What is inside a seed?",
+     "choices": [
+      "A baby plant and its food supply",
+      "A cluster of spores",
+      "Only stored food"
+     ],
+     "answer": 0,
+     "why": "A seed holds a tiny plant (the embryo) and the food it needs to get started.",
+     "key": "spine-2-spores-seeds-q4"
+    }
+   ]
+  },
+  {
+   "id": "spine-3-cones-flowers",
+   "title": "Cones or flowers",
+   "subtitle": "Gymnosperms and angiosperms",
+   "track": "spine",
+   "topic": null,
+   "depth": "intro",
+   "order": 3,
+   "minutes": 5,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Question 3: cones or flowers?",
+     "lines": [
+      "Gymnosperm means \"naked seed.\"",
+      "Their seeds sit out in the open on the scales of a cone, not wrapped inside a fruit."
+     ],
+     "term": "gymnosperm",
+     "photo": {
+      "sci": "Pinus taeda",
+      "part": "cone",
+      "show": "an open loblolly pine seed cone, showing where the seeds sit on the scales"
+     },
+     "key": "spine-3-cones-flowers-p1-question-3-cones-or-flowers"
+    },
+    {
+     "kind": "page",
+     "title": "Pines, cypresses and cedars",
+     "lines": [
+      "Most gymnosperms here are conifers: trees with needles or scales that make cones.",
+      "Loblolly and longleaf pines both hold their needles in bundles of three, but longleaf needles can be more than a foot long."
+     ],
+     "examples": [
+      {
+       "label": "Conifers near you",
+       "sci": [
+        "Pinus taeda",
+        "Pinus palustris",
+        "Taxodium distichum",
+        "Juniperus virginiana"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Pinus palustris",
+      "part": "leaf",
+      "show": "a longleaf pine branch with long needles in bundles"
+     },
+     "key": "spine-3-cones-flowers-p2-pines-cypresses-and-cedars"
+    },
+    {
+     "kind": "page",
+     "title": "Two kinds of cones",
+     "lines": [
+      "Pines make small pollen cones that shed clouds of yellow dust in early spring, and larger woody seed cones.",
+      "That yellow film on cars and puddles in a Louisiana spring is mostly pine pollen."
+     ],
+     "photo": {
+      "sci": "Pinus taeda",
+      "part": "cone",
+      "show": "small clusters of pollen cones on a pine branch in early spring"
+     },
+     "key": "spine-3-cones-flowers-p3-two-kinds-of-cones"
+    },
+    {
+     "kind": "page",
+     "title": "A berry that is really a cone",
+     "lines": [
+      "Eastern red cedar's blue \"berries\" are tiny cones with soft, fleshy scales.",
+      "Birds eat them and spread the seeds. Despite its name, eastern red cedar is a juniper."
+     ],
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Juniperus virginiana"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Juniperus virginiana",
+      "part": "cone",
+      "show": "the small, waxy blue \"berries\" on an eastern red cedar"
+     },
+     "key": "spine-3-cones-flowers-p4-a-berry-that-is-really-a-cone"
+    },
+    {
+     "kind": "page",
+     "title": "Evergreen",
+     "lines": [
+      "Evergreen plants keep green leaves all year.",
+      "They still shed old leaves, just a few at a time, so the plant is never bare."
+     ],
+     "term": "evergreen",
+     "examples": [
+      {
+       "label": "Evergreen near you",
+       "sci": [
+        "Pinus taeda",
+        "Magnolia grandiflora",
+        "Ilex vomitoria",
+        "Quercus virginiana"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Magnolia grandiflora",
+      "part": "leaf",
+      "show": "glossy southern magnolia leaves on a branch in winter"
+     },
+     "key": "spine-3-cones-flowers-p5-evergreen"
+    },
+    {
+     "kind": "page",
+     "title": "Deciduous",
+     "lines": [
+      "Deciduous plants drop all their leaves for part of the year, usually late fall and winter.",
+      "Bald cypress is a deciduous conifer: its needles turn rusty orange and fall, which is how it got the name \"bald.\""
+     ],
+     "term": "deciduous",
+     "examples": [
+      {
+       "label": "Deciduous near you",
+       "sci": [
+        "Taxodium distichum",
+        "Carya illinoinensis",
+        "Acer rubrum",
+        "Liquidambar styraciflua"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Taxodium distichum",
+      "part": "leaf",
+      "show": "bald cypress needles turned rusty orange in late fall"
+     },
+     "key": "spine-3-cones-flowers-p6-deciduous"
+    },
+    {
+     "kind": "check",
+     "prompt": "Seeds sitting open on the scales of a cone mean the plant is a...",
+     "choices": [
+      "Gymnosperm",
+      "Angiosperm",
+      "Fern"
+     ],
+     "answer": 0,
+     "why": "Gymnosperm means \"naked seed\": the seeds are not enclosed in a fruit.",
+     "key": "spine-3-cones-flowers-p7-check"
+    },
+    {
+     "kind": "page",
+     "title": "Flowering plants",
+     "lines": [
+      "Angiosperm means \"seed in a vessel.\"",
+      "These plants make flowers, and each seed develops wrapped inside a fruit.",
+      "Most of the plants you'll meet are angiosperms."
+     ],
+     "term": "angiosperm",
+     "photo": {
+      "sci": "Passiflora incarnata",
+      "part": "fruit",
+      "show": "a maypop fruit cut open to show the seeds inside"
+     },
+     "key": "spine-3-cones-flowers-p8-flowering-plants"
+    },
+    {
+     "kind": "page",
+     "title": "Fruit means more than food",
+     "lines": [
+      "To a botanist, a fruit is the part that grows from a flower and holds its seeds.",
+      "Pecans, acorns, pea pods and maypops are all fruits."
+     ],
+     "term": "fruit",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Carya illinoinensis",
+        "Quercus falcata",
+        "Chamaecrista fasciculata",
+        "Passiflora incarnata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Quercus falcata",
+      "part": "fruit",
+      "show": "acorns on a southern red oak twig"
+     },
+     "key": "spine-3-cones-flowers-p9-fruit-means-more-than-food"
+    },
+    {
+     "kind": "page",
+     "title": "Not all flowers are showy",
+     "lines": [
+      "Oaks, pecans, grasses and ragweed have flowers too, but they're small and green.",
+      "The wind carries their pollen, so they don't need bright petals to attract a bee."
+     ],
+     "examples": [
+      {
+       "label": "Wind-pollinated",
+       "sci": [
+        "Quercus virginiana",
+        "Carya illinoinensis",
+        "Ambrosia artemisiifolia",
+        "Sorghum halepense"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Quercus virginiana",
+      "part": "flower",
+      "show": "dangling green-gold oak catkins in early spring"
+     },
+     "key": "spine-3-cones-flowers-p10-not-all-flowers-are-showy"
+    },
+    {
+     "kind": "page",
+     "title": "Your third split",
+     "lines": [
+      "1. Gymnosperms: naked seeds on cones, needles or scales, mostly evergreen.",
+      "2. Angiosperms: flowers, with seeds inside fruits. Most plants you'll meet."
+     ],
+     "tip": "Next step: flowering plants split into monocots and dicots.",
+     "key": "spine-3-cones-flowers-p11-your-third-split"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "Which of these is a gymnosperm?",
+     "choices": [
+      "Bald cypress",
+      "Southern magnolia",
+      "Pecan"
+     ],
+     "answer": 0,
+     "why": "Bald cypress makes cones. Magnolias and pecans make flowers and fruits.",
+     "key": "spine-3-cones-flowers-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "Eastern red cedar's blue \"berries\" are really...",
+     "choices": [
+      "Small cones with fleshy scales",
+      "True berries",
+      "Galls made by insects"
+     ],
+     "answer": 0,
+     "why": "They are seed cones whose scales stay soft and fleshy, which is why birds eat them.",
+     "key": "spine-3-cones-flowers-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "A deciduous plant...",
+     "choices": [
+      "Drops all its leaves for part of the year",
+      "Never grows leaves",
+      "Keeps green leaves all year"
+     ],
+     "answer": 0,
+     "why": "Deciduous plants go bare for part of the year. Bald cypress is a deciduous conifer.",
+     "key": "spine-3-cones-flowers-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "To a botanist, an acorn is...",
+     "choices": [
+      "A fruit",
+      "A cone",
+      "A spore case"
+     ],
+     "answer": 0,
+     "why": "Anything that grows from a flower and holds its seeds is a fruit, including nuts like acorns.",
+     "key": "spine-3-cones-flowers-q4"
+    },
+    {
+     "kind": "check",
+     "prompt": "Why are oak flowers small and green?",
+     "choices": [
+      "The wind carries their pollen",
+      "They only open at night",
+      "They make no pollen"
+     ],
+     "answer": 0,
+     "why": "Wind-pollinated plants don't need showy petals to attract animals.",
+     "key": "spine-3-cones-flowers-q5"
+    }
+   ]
+  },
+  {
+   "id": "spine-4-monocots-dicots",
+   "title": "One seed leaf or two",
+   "subtitle": "Monocots and dicots",
+   "track": "spine",
+   "topic": null,
+   "depth": "intro",
+   "order": 4,
+   "minutes": 4,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Question 4: one seed leaf or two?",
+     "lines": [
+      "Flowering plants split into two big groups, named for the first leaves a seedling makes.",
+      "A sprouting bean opens two thick seed leaves. A sprouting onion sends up just one, a thin green loop."
+     ],
+     "term": "seed leaf",
+     "photo": {
+      "sci": "Phaseolus vulgaris",
+      "part": "seedling",
+      "show": "a bean seedling opening its two thick seed leaves"
+     },
+     "key": "spine-4-monocots-dicots-p1-question-4-one-seed-leaf-or-two"
+    },
+    {
+     "kind": "page",
+     "title": "Monocots",
+     "lines": [
+      "Plants that sprout with one seed leaf are monocots.",
+      "Grasses, sedges, irises, lilies, palms and orchids are all monocots."
+     ],
+     "term": "monocot",
+     "examples": [
+      {
+       "label": "Monocots near you",
+       "sci": [
+        "Iris fulva",
+        "Sabal minor",
+        "Typha latifolia",
+        "Allium canadense",
+        "Sorghum halepense"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Iris fulva",
+      "part": "flower",
+      "show": "a copper iris flower showing its parts in threes"
+     },
+     "key": "spine-4-monocots-dicots-p2-monocots"
+    },
+    {
+     "kind": "page",
+     "title": "Spotting a monocot",
+     "lines": [
+      "You rarely see the seed leaves, so look at the grown plant instead.",
+      "Most monocots have leaf veins running side by side (parallel), flower parts in threes, and a tuft of thin roots with no main root."
+     ],
+     "photo": {
+      "sci": "Typha latifolia",
+      "part": "leaf",
+      "show": "long cattail leaves with veins running side by side"
+     },
+     "key": "spine-4-monocots-dicots-p3-spotting-a-monocot"
+    },
+    {
+     "kind": "page",
+     "title": "Dicots",
+     "lines": [
+      "Plants that sprout with two seed leaves are dicots.",
+      "Oaks, maples, roses, beans, sunflowers and most wildflowers are dicots."
+     ],
+     "term": "dicot",
+     "examples": [
+      {
+       "label": "Dicots near you",
+       "sci": [
+        "Hibiscus moscheutos",
+        "Acer rubrum",
+        "Passiflora incarnata",
+        "Rudbeckia hirta"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Hibiscus moscheutos",
+      "part": "flower",
+      "show": "a swamp rose mallow flower with its five petals"
+     },
+     "key": "spine-4-monocots-dicots-p4-dicots"
+    },
+    {
+     "kind": "page",
+     "title": "Spotting a dicot",
+     "lines": [
+      "Most dicots have leaf veins that branch like a net, flower parts in fours or fives, and often a main taproot.",
+      "Many dicots make wood and grow wider every year. Monocots, even palms, don't make true wood."
+     ],
+     "photo": {
+      "sci": "Ulmus americana",
+      "part": "leaf",
+      "show": "an American elm leaf showing veins branching off the midrib like a net"
+     },
+     "key": "spine-4-monocots-dicots-p5-spotting-a-dicot"
+    },
+    {
+     "kind": "check",
+     "prompt": "A plant has long leaves with parallel veins and flowers with 6 petals. It is most likely a...",
+     "choices": [
+      "Monocot",
+      "Dicot"
+     ],
+     "answer": 0,
+     "why": "Parallel veins and flower parts in threes (6 = two sets of 3) point to a monocot.",
+     "key": "spine-4-monocots-dicots-p6-check"
+    },
+    {
+     "kind": "page",
+     "title": "Rules with exceptions",
+     "lines": [
+      "Plants don't read the rulebook. Greenbrier and air potato are monocots, yet their leaves have net-like veins.",
+      "So check more than one clue: leaves, flower parts and growth habit together."
+     ],
+     "examples": [
+      {
+       "label": "Exceptions",
+       "sci": [
+        "Smilax bona-nox",
+        "Dioscorea bulbifera"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Smilax bona-nox",
+      "part": "leaf",
+      "show": "a greenbrier leaf showing net-like veins between its main veins"
+     },
+     "key": "spine-4-monocots-dicots-p7-rules-with-exceptions"
+    },
+    {
+     "kind": "page",
+     "title": "The old branches",
+     "lines": [
+      "Magnolias, sassafras and camphor tree look like dicots, but many of their flower parts come in threes.",
+      "They belong, with water lilies, to older branches of the flowering-plant tree. Today botanists call the main dicot group \"eudicots\" and leave these out."
+     ],
+     "examples": [
+      {
+       "label": "Older branches",
+       "sci": [
+        "Magnolia grandiflora",
+        "Magnolia virginiana",
+        "Sassafras albidum",
+        "Cinnamomum camphora",
+        "Nymphaea odorata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Magnolia grandiflora",
+      "part": "flower",
+      "show": "an open southern magnolia flower, showing its petals in threes"
+     },
+     "key": "spine-4-monocots-dicots-p8-the-old-branches"
+    },
+    {
+     "kind": "page",
+     "title": "Your fourth split",
+     "lines": [
+      "1. Monocots: one seed leaf, parallel veins, parts in threes, no true wood.",
+      "2. Dicots: two seed leaves, net veins, parts in fours or fives, often woody."
+     ],
+     "tip": "Next step: plant families, the shortcut that gets you close to a name.",
+     "key": "spine-4-monocots-dicots-p9-your-fourth-split"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "Which of these is a monocot?",
+     "choices": [
+      "Dwarf palmetto",
+      "Red maple",
+      "Pecan"
+     ],
+     "answer": 0,
+     "why": "Palms are monocots. Red maple and pecan are dicots.",
+     "key": "spine-4-monocots-dicots-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "A flower with 5 petals on a plant with net-veined leaves is most likely a...",
+     "choices": [
+      "Dicot",
+      "Monocot"
+     ],
+     "answer": 0,
+     "why": "Parts in fives and net veins are dicot clues.",
+     "key": "spine-4-monocots-dicots-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "Greenbrier is a monocot with...",
+     "choices": [
+      "Net-like veins, an exception to the rule",
+      "Parallel veins, like a grass",
+      "No leaves at all"
+     ],
+     "answer": 0,
+     "why": "Greenbrier and air potato break the parallel-vein rule, so check several clues.",
+     "key": "spine-4-monocots-dicots-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "How many seed leaves does a dicot seedling have?",
+     "choices": [
+      "Two",
+      "One",
+      "None"
+     ],
+     "answer": 0,
+     "why": "\"Di\" means two. Dicots sprout with two seed leaves, monocots with one.",
+     "key": "spine-4-monocots-dicots-q4"
+    }
+   ]
+  },
+  {
+   "id": "spine-5-families",
+   "title": "Families",
+   "subtitle": "The shortcut to a name",
+   "track": "spine",
+   "topic": null,
+   "depth": "intro",
+   "order": 5,
+   "minutes": 5,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Question 5: which family?",
+     "lines": [
+      "A plant family is a group of related plants that share features you can see: a flower shape, a kind of fruit, a leaf pattern.",
+      "Learn a family's look and you narrow thousands of plants down to a handful.",
+      "Every family has a scientific name ending in \"-aceae,\" like Fabaceae for the pea family."
+     ],
+     "term": "family",
+     "photo": {
+      "sci": "Cercis canadensis",
+      "part": "flower",
+      "show": "eastern redbud's small pink pea-shaped flowers along a bare branch"
+     },
+     "key": "spine-5-families-p1-question-5-which-family"
+    },
+    {
+     "kind": "page",
+     "title": "Pea family (Fabaceae)",
+     "lines": [
+      "Many have pea-shaped flowers: one big top petal, two side petals and two joined at the bottom like a boat's keel.",
+      "The fruit is usually a pod that splits along two seams. Leaves are usually compound."
+     ],
+     "examples": [
+      {
+       "label": "Pea family near you",
+       "sci": [
+        "Cercis canadensis",
+        "Chamaecrista fasciculata",
+        "Erythrina herbacea",
+        "Wisteria sinensis",
+        "Trifolium repens"
+       ]
+      }
+     ],
+     "tip": "Redbud breaks the compound-leaf rule with its simple, heart-shaped leaves, but its pea-like flowers and flat pods give it away.",
+     "photo": {
+      "sci": "Wisteria sinensis",
+      "part": "flower",
+      "show": "wisteria flowers close up, showing the large top petal, two side petals and the keel"
+     },
+     "key": "spine-5-families-p2-pea-family-fabaceae"
+    },
+    {
+     "kind": "page",
+     "title": "Aster family (Asteraceae)",
+     "lines": [
+      "What looks like one flower is really a head packed with many tiny flowers.",
+      "A black-eyed Susan's yellow \"petals\" are each a whole flower, and its dark center holds dozens more.",
+      "A dandelion has no center at all: every \"petal\" is a complete flower."
+     ],
+     "examples": [
+      {
+       "label": "Aster family near you",
+       "sci": [
+        "Rudbeckia hirta",
+        "Taraxacum officinale",
+        "Gaillardia pulchella",
+        "Solidago altissima"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Rudbeckia hirta",
+      "part": "flower",
+      "show": "a black-eyed Susan head, showing the yellow ray flowers and the dark center of disk flowers"
+     },
+     "key": "spine-5-families-p3-aster-family-asteraceae"
+    },
+    {
+     "kind": "page",
+     "title": "Mint family (Lamiaceae)",
+     "lines": [
+      "Roll the stem between your fingers: in most mints it's square.",
+      "Leaves come in opposite pairs, flowers have two lips, and many smell strong when crushed."
+     ],
+     "examples": [
+      {
+       "label": "Mint family near you",
+       "sci": [
+        "Lamium amplexicaule",
+        "Monarda punctata",
+        "Salvia lyrata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Lamium amplexicaule",
+      "part": "other",
+      "show": "a henbit stem showing its square shape and paired leaves"
+     },
+     "key": "spine-5-families-p4-mint-family-lamiaceae"
+    },
+    {
+     "kind": "page",
+     "title": "Grass family (Poaceae)",
+     "lines": [
+      "Grasses have round, usually hollow stems with solid joints, and leaves that wrap the stem before bending away.",
+      "Sedges look similar, but many have solid, three-sided stems."
+     ],
+     "tip": "\"Sedges have edges, rushes are round, grasses have joints from the top to the ground.\"",
+     "examples": [
+      {
+       "label": "Grasses",
+       "sci": [
+        "Sorghum halepense",
+        "Cynodon dactylon",
+        "Arundinaria gigantea"
+       ]
+      },
+      {
+       "label": "A sedge",
+       "sci": [
+        "Cyperus rotundus"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Sorghum halepense",
+      "part": "other",
+      "show": "a grass stem with a swollen joint (node) and a leaf wrapping the stem"
+     },
+     "key": "spine-5-families-p5-grass-family-poaceae"
+    },
+    {
+     "kind": "check",
+     "prompt": "A plant has a square stem, opposite leaves and a strong smell when crushed. Which family is the best guess?",
+     "choices": [
+      "Mint family",
+      "Pea family",
+      "Grass family"
+     ],
+     "answer": 0,
+     "why": "Square stems, paired leaves and a strong scent are the mint family's calling cards.",
+     "key": "spine-5-families-p6-check"
+    },
+    {
+     "kind": "page",
+     "title": "Beech family (Fagaceae)",
+     "lines": [
+      "If it makes acorns, it's an oak, and oaks belong to the beech family.",
+      "Look for alternate leaves and a cluster of buds at the very tip of each twig."
+     ],
+     "examples": [
+      {
+       "label": "Oaks near you",
+       "sci": [
+        "Quercus falcata",
+        "Quercus nigra",
+        "Quercus phellos",
+        "Quercus virginiana"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Quercus nigra",
+      "part": "fruit",
+      "show": "water oak acorns, each with its scaly cap"
+     },
+     "key": "spine-5-families-p7-beech-family-fagaceae"
+    },
+    {
+     "kind": "page",
+     "title": "Rose family (Rosaceae)",
+     "lines": [
+      "Flowers usually have five petals around a fuzzy ring of many stamens.",
+      "Plums, cherries, blackberries and loquats are all in the rose family."
+     ],
+     "examples": [
+      {
+       "label": "Rose family near you",
+       "sci": [
+        "Prunus angustifolia",
+        "Prunus serotina",
+        "Rubus trivialis",
+        "Eriobotrya japonica"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Prunus angustifolia",
+      "part": "flower",
+      "show": "Chickasaw plum flowers, each with five white petals and many stamens"
+     },
+     "key": "spine-5-families-p8-rose-family-rosaceae"
+    },
+    {
+     "kind": "page",
+     "title": "Using families",
+     "lines": [
+      "Every plant card in this app shows its family, and you can study your local plants by family.",
+      "In the field, guess the family first, then the plant. You'll be right about the family long before you know every species."
+     ],
+     "tip": "Ready for more? Pick a topic like Leaves to dig into the details.",
+     "key": "spine-5-families-p9-using-families"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "Which family has fruits that are pods splitting along two seams?",
+     "choices": [
+      "Pea family",
+      "Rose family",
+      "Aster family"
+     ],
+     "answer": 0,
+     "why": "That kind of pod is called a legume, the trademark of the pea family.",
+     "key": "spine-5-families-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "A black-eyed Susan's dark center is...",
+     "choices": [
+      "Dozens of tiny flowers",
+      "A single large seed",
+      "One big pistil"
+     ],
+     "answer": 0,
+     "why": "Members of the aster family pack many small flowers into one head.",
+     "key": "spine-5-families-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "You find a grass-like plant with a solid, three-sided stem. It's most likely a...",
+     "choices": [
+      "Sedge",
+      "Grass",
+      "Rush"
+     ],
+     "answer": 0,
+     "why": "\"Sedges have edges.\" Grasses have round stems with joints.",
+     "key": "spine-5-families-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "A tree that makes acorns belongs to the...",
+     "choices": [
+      "Beech family",
+      "Rose family",
+      "Pea family"
+     ],
+     "answer": 0,
+     "why": "Acorns mean oak, and oaks are in the beech family (Fagaceae).",
+     "key": "spine-5-families-q4"
+    },
+    {
+     "kind": "check",
+     "prompt": "Family scientific names end in...",
+     "choices": [
+      "-aceae",
+      "-us",
+      "-ensis"
+     ],
+     "answer": 0,
+     "why": "Fabaceae, Asteraceae, Lamiaceae: every family name ends in -aceae.",
+     "key": "spine-5-families-q5"
+    }
+   ]
+  },
+  {
+   "id": "leaves-1-intro",
+   "title": "Reading a leaf",
+   "subtitle": "Five questions to ask any leaf",
+   "track": "topic",
+   "topic": "leaves",
+   "depth": "intro",
+   "order": 1,
+   "minutes": 7,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Why leaves first",
+     "lines": [
+      "Flowers last a few weeks, but leaves are out for most of the year.",
+      "They carry a surprising number of clues, and five quick questions cover most of them."
+     ],
+     "photo": {
+      "sci": "Liquidambar styraciflua",
+      "part": "leaf",
+      "show": "a single star-shaped sweetgum leaf, flat and in sharp focus"
+     },
+     "key": "leaves-1-intro-p1-why-leaves-first"
+    },
+    {
+     "kind": "page",
+     "title": "The leaf stalk",
+     "lines": [
+      "The flat green part of a leaf is the blade. The stalk that holds it is the petiole.",
+      "Eastern cottonwood's petiole is flattened, so its leaves flutter in the slightest breeze."
+     ],
+     "term": "petiole",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Populus deltoides"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Populus deltoides",
+      "part": "leaf",
+      "show": "an eastern cottonwood leaf with its long, flattened petiole in view"
+     },
+     "key": "leaves-1-intro-p2-the-leaf-stalk"
+    },
+    {
+     "kind": "page",
+     "title": "The axil",
+     "lines": [
+      "The axil is the angle just above where the petiole joins the stem.",
+      "A bud sits in each leaf axil, ready to grow into a new shoot or flower."
+     ],
+     "term": "axil",
+     "photo": {
+      "sci": "Acer rubrum",
+      "part": "bud",
+      "show": "a red maple twig showing a bud in the angle just above where the petiole meets the stem"
+     },
+     "key": "leaves-1-intro-p3-the-axil"
+    },
+    {
+     "kind": "page",
+     "title": "Question 1: simple or compound?",
+     "lines": [
+      "A simple leaf has one blade on its petiole.",
+      "Even a deeply lobed leaf, like a red maple's, is simple if it's all one piece."
+     ],
+     "term": "simple leaf",
+     "examples": [
+      {
+       "label": "Simple leaves near you",
+       "sci": [
+        "Cercis canadensis",
+        "Diospyros virginiana",
+        "Acer rubrum"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Cercis canadensis",
+      "part": "leaf",
+      "show": "a single heart-shaped redbud leaf on its petiole"
+     },
+     "key": "leaves-1-intro-p4-question-1-simple-or-compound"
+    },
+    {
+     "kind": "page",
+     "title": "Compound leaves",
+     "lines": [
+      "A compound leaf is split into several small blades, all on one stalk.",
+      "A pecan leaf can be a foot and a half long with up to 17 of them. It's still one leaf."
+     ],
+     "term": "compound leaf",
+     "examples": [
+      {
+       "label": "Compound leaves near you",
+       "sci": [
+        "Carya illinoinensis",
+        "Fraxinus pennsylvanica",
+        "Acer negundo",
+        "Sambucus canadensis"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Carya illinoinensis",
+      "part": "leaf",
+      "show": "a whole pecan leaf with all its leaflets, from petiole to tip"
+     },
+     "key": "leaves-1-intro-p5-compound-leaves"
+    },
+    {
+     "kind": "page",
+     "title": "Leaf or leaflet?",
+     "lines": [
+      "Not sure if you're holding a leaf or a leaflet? Find the axil.",
+      "A whole leaf has a bud in its axil, where the petiole joins the stem.",
+      "A leaflet never does, because it attaches to the leaf's own stalk, not to the stem."
+     ],
+     "term": "leaflet",
+     "photo": {
+      "sci": "Fraxinus pennsylvanica",
+      "part": "bud",
+      "show": "the base of a green ash leaf, with a bud in the axil where the petiole meets the twig"
+     },
+     "key": "leaves-1-intro-p6-leaf-or-leaflet"
+    },
+    {
+     "kind": "check",
+     "prompt": "Where do you look to tell a whole leaf from a leaflet?",
+     "choices": [
+      "In the leaf axil, where the petiole joins the stem",
+      "At the tip of the blade",
+      "On the underside of the leaf"
+     ],
+     "answer": 0,
+     "why": "A whole leaf has a bud in its axil. A leaflet never does, because it attaches to the leaf's stalk, not the stem.",
+     "key": "leaves-1-intro-p7-check"
+    },
+    {
+     "kind": "page",
+     "title": "Leaves of three",
+     "lines": [
+      "Some compound leaves have exactly three leaflets. Poison ivy is one: its middle leaflet sits on a longer stalk than the two side ones."
+     ],
+     "warn": "\"Leaves of three, let it be.\" Poison ivy's oil gives most people an itchy rash, and even the bare vines carry it in winter.",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Toxicodendron radicans"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Toxicodendron radicans",
+      "part": "leaf",
+      "show": "a poison ivy leaf with its three leaflets, the middle one on a longer stalk"
+     },
+     "key": "leaves-1-intro-p8-leaves-of-three"
+    },
+    {
+     "kind": "page",
+     "title": "Question 2: how are they arranged?",
+     "lines": [
+      "Alternate leaves come one at a time, stepping up the stem on alternating sides.",
+      "Most plants are alternate."
+     ],
+     "term": "alternate",
+     "examples": [
+      {
+       "label": "Alternate leaves near you",
+       "sci": [
+        "Carya illinoinensis",
+        "Liquidambar styraciflua",
+        "Celtis laevigata",
+        "Quercus phellos"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Celtis laevigata",
+      "part": "twig",
+      "show": "a sugarberry twig with leaves stepping up it one at a time on alternating sides"
+     },
+     "key": "leaves-1-intro-p9-question-2-how-are-they-arranged"
+    },
+    {
+     "kind": "page",
+     "title": "Opposite leaves",
+     "lines": [
+      "Opposite leaves come in pairs, one on each side of the stem at the same spot."
+     ],
+     "term": "opposite",
+     "tip": "Say \"MAD\": Maples, Ashes and Dogwoods. If a native tree here has opposite leaves, it's usually one of these.",
+     "examples": [
+      {
+       "label": "Opposite leaves near you",
+       "sci": [
+        "Acer rubrum",
+        "Fraxinus pennsylvanica",
+        "Cornus florida"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Acer rubrum",
+      "part": "twig",
+      "show": "a red maple twig with its leaves in pairs, one on each side at the same point"
+     },
+     "key": "leaves-1-intro-p10-opposite-leaves"
+    },
+    {
+     "kind": "page",
+     "title": "Whorled leaves",
+     "lines": [
+      "Whorled leaves grow three or more at one spot, in a ring around the stem.",
+      "Cleavers grows its narrow leaves in rings of six to eight."
+     ],
+     "term": "whorled",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Galium aparine"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Galium aparine",
+      "part": "leaf",
+      "show": "a cleavers stem with its narrow leaves in rings"
+     },
+     "key": "leaves-1-intro-p11-whorled-leaves"
+    },
+    {
+     "kind": "check",
+     "prompt": "A tree has leaves in pairs, one on each side of the twig. Which of these is it most likely?",
+     "choices": [
+      "Red maple",
+      "Pecan",
+      "Sweetgum"
+     ],
+     "answer": 0,
+     "why": "Maples, ashes and dogwoods (\"MAD\") are the native trees with opposite leaves. Pecan and sweetgum are alternate.",
+     "key": "leaves-1-intro-p12-check"
+    },
+    {
+     "kind": "page",
+     "title": "Question 3: what is the margin like?",
+     "lines": [
+      "The edge of a leaf is its margin.",
+      "Run a finger along it: it can be smooth, toothed like a saw, or wavy."
+     ],
+     "term": "margin",
+     "examples": [
+      {
+       "label": "Smooth",
+       "sci": [
+        "Cercis canadensis",
+        "Magnolia grandiflora"
+       ]
+      },
+      {
+       "label": "Toothed",
+       "sci": [
+        "Ulmus americana",
+        "Prunus serotina"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Prunus serotina",
+      "part": "leaf",
+      "show": "a black cherry leaf with its finely toothed margin in sharp focus"
+     },
+     "key": "leaves-1-intro-p13-question-3-what-is-the-margin-like"
+    },
+    {
+     "kind": "page",
+     "title": "Lobes",
+     "lines": [
+      "Lobes are large sections of the blade, like fingers on a hand.",
+      "Sweetgum leaves look like stars. Sassafras grows ovals, mittens and three-lobed leaves on the same tree."
+     ],
+     "term": "lobed",
+     "examples": [
+      {
+       "label": "Lobed leaves near you",
+       "sci": [
+        "Liquidambar styraciflua",
+        "Sassafras albidum",
+        "Quercus falcata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Sassafras albidum",
+      "part": "leaf",
+      "show": "sassafras leaves of all three shapes together: oval, mitten and three-lobed"
+     },
+     "key": "leaves-1-intro-p14-lobes"
+    },
+    {
+     "kind": "page",
+     "title": "Question 4: how do the veins run?",
+     "lines": [
+      "Hold a leaf up to the light.",
+      "Veins that branch like a net usually mean a dicot. Veins that run side by side usually mean a monocot."
+     ],
+     "examples": [
+      {
+       "label": "Net veins",
+       "sci": [
+        "Ulmus americana",
+        "Acer rubrum"
+       ]
+      },
+      {
+       "label": "Parallel veins",
+       "sci": [
+        "Typha latifolia",
+        "Arundinaria gigantea"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Ulmus americana",
+      "part": "leaf",
+      "show": "an American elm leaf held up to the light, showing its veins"
+     },
+     "key": "leaves-1-intro-p15-question-4-how-do-the-veins-run"
+    },
+    {
+     "kind": "page",
+     "title": "Question 5: evergreen or deciduous?",
+     "lines": [
+      "In winter, notice which plants stay green.",
+      "Southern magnolia, yaupon and wax myrtle keep their leaves; pecan and red maple go bare."
+     ],
+     "examples": [
+      {
+       "label": "Evergreen",
+       "sci": [
+        "Magnolia grandiflora",
+        "Ilex vomitoria",
+        "Morella cerifera"
+       ]
+      },
+      {
+       "label": "Deciduous",
+       "sci": [
+        "Carya illinoinensis",
+        "Acer rubrum"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Ilex vomitoria",
+      "part": "leaf",
+      "show": "yaupon holly with green leaves and red berries in winter"
+     },
+     "key": "leaves-1-intro-p16-question-5-evergreen-or-deciduous"
+    },
+    {
+     "kind": "page",
+     "title": "Your leaf checklist",
+     "lines": [
+      "1. Simple or compound? Find the bud in the axil.",
+      "2. Alternate, opposite or whorled?",
+      "3. Smooth, toothed, wavy or lobed margin?",
+      "4. Net or parallel veins?",
+      "5. Evergreen or deciduous?"
+     ],
+     "tip": "Try it on the next leaf you see. Want more? The deep dives cover the words botanists use, like cordate and lanceolate.",
+     "key": "leaves-1-intro-p17-your-leaf-checklist"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "A stalk holds 9 small blades and has a single bud at its base. How many leaves is that?",
+     "choices": [
+      "One compound leaf",
+      "Nine leaves",
+      "It depends on the season"
+     ],
+     "answer": 0,
+     "why": "All nine leaflets share one stalk, and there is one bud in the axil at its base, so it's one compound leaf.",
+     "key": "leaves-1-intro-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "Where does the bud sit?",
+     "choices": [
+      "In the leaf axil, just above where the petiole joins the stem",
+      "Just below the petiole",
+      "At the tip of the leaf"
+     ],
+     "answer": 0,
+     "why": "The axil is the angle above the petiole. That's where the bud sits.",
+     "key": "leaves-1-intro-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "The edge of a leaf is called its...",
+     "choices": [
+      "Margin",
+      "Petiole",
+      "Axil"
+     ],
+     "answer": 0,
+     "why": "The margin can be smooth, toothed, wavy or lobed.",
+     "key": "leaves-1-intro-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "Poison ivy's leaf has...",
+     "choices": [
+      "Three leaflets, the middle one on a longer stalk",
+      "Five leaflets spreading from one point",
+      "One heart-shaped blade"
+     ],
+     "answer": 0,
+     "why": "Five leaflets from one point is Virginia creeper, which often grows alongside poison ivy.",
+     "key": "leaves-1-intro-q4"
+    },
+    {
+     "kind": "check",
+     "prompt": "Leaves with veins running side by side usually belong to a...",
+     "choices": [
+      "Monocot",
+      "Dicot"
+     ],
+     "answer": 0,
+     "why": "Parallel veins are a monocot clue: grasses, cattails, irises.",
+     "key": "leaves-1-intro-q5"
+    }
+   ]
+  },
+  {
+   "id": "leaves-2-compound",
+   "title": "Compound leaves up close",
+   "subtitle": "Pinnate, palmate and twice-divided",
+   "track": "topic",
+   "topic": "leaves",
+   "depth": "deep",
+   "order": 2,
+   "minutes": 5,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "The words behind the leaves",
+     "lines": [
+      "Botanists have a word for almost every leaf feature. You don't need them to enjoy plants, but they unlock field guides and keys.",
+      "Most come from Latin. Learn a few roots and the rest start to make sense."
+     ],
+     "key": "leaves-2-compound-p1-the-words-behind-the-leaves"
+    },
+    {
+     "kind": "page",
+     "title": "The leaf's backbone",
+     "lines": [
+      "In a compound leaf, the central stalk that carries the leaflets is the rachis.",
+      "It starts where the petiole ends and runs to the tip of the leaf."
+     ],
+     "term": "rachis",
+     "photo": {
+      "sci": "Carya illinoinensis",
+      "part": "leaf",
+      "show": "a pecan leaf laid flat, showing the central stalk with leaflets on both sides"
+     },
+     "key": "leaves-2-compound-p2-the-leaf-s-backbone"
+    },
+    {
+     "kind": "page",
+     "title": "Pinnate",
+     "lines": [
+      "Pinnate means \"feather-like\": leaflets lined up along both sides of the rachis.",
+      "Pecan, green ash and elderberry are pinnately compound."
+     ],
+     "term": "pinnate",
+     "examples": [
+      {
+       "label": "Pinnately compound",
+       "sci": [
+        "Carya illinoinensis",
+        "Fraxinus pennsylvanica",
+        "Sambucus canadensis"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Fraxinus pennsylvanica",
+      "part": "leaf",
+      "show": "a green ash leaf with leaflets lined up in pairs along the rachis"
+     },
+     "key": "leaves-2-compound-p3-pinnate"
+    },
+    {
+     "kind": "page",
+     "title": "Odd or even?",
+     "lines": [
+      "Look at the tip. A pecan leaf ends in one single leaflet, so it's odd-pinnate.",
+      "A honey locust or partridge pea leaf ends in a pair, with no leaflet at the tip. That's even-pinnate."
+     ],
+     "term": "odd-pinnate",
+     "examples": [
+      {
+       "label": "Odd-pinnate",
+       "sci": [
+        "Carya illinoinensis"
+       ]
+      },
+      {
+       "label": "Even-pinnate",
+       "sci": [
+        "Gleditsia triacanthos",
+        "Chamaecrista fasciculata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Gleditsia triacanthos",
+      "part": "leaf",
+      "show": "a honey locust leaf ending in a pair of leaflets, with no single leaflet at the tip"
+     },
+     "key": "leaves-2-compound-p4-odd-or-even"
+    },
+    {
+     "kind": "page",
+     "title": "Palmate",
+     "lines": [
+      "Palmate means \"like an open hand\": leaflets, lobes or veins spread from one point.",
+      "Virginia creeper has five leaflets fanning out from the top of its petiole."
+     ],
+     "term": "palmate",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Parthenocissus quinquefolia"
+       ]
+      }
+     ],
+     "tip": "Poison ivy has three leaflets, Virginia creeper has five. Both climb trees and often grow side by side.",
+     "photo": {
+      "sci": "Parthenocissus quinquefolia",
+      "part": "leaf",
+      "show": "a Virginia creeper leaf with its five leaflets spreading from one point"
+     },
+     "key": "leaves-2-compound-p5-palmate"
+    },
+    {
+     "kind": "page",
+     "title": "Three leaflets",
+     "lines": [
+      "A leaf with exactly three leaflets is trifoliolate, often shortened to \"trifoliate.\"",
+      "Clovers, kudzu, coral bean and poison ivy all have them."
+     ],
+     "term": "trifoliolate",
+     "examples": [
+      {
+       "label": "Three leaflets",
+       "sci": [
+        "Trifolium repens",
+        "Pueraria montana",
+        "Erythrina herbacea",
+        "Toxicodendron radicans",
+        "Citrus trifoliata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Trifolium repens",
+      "part": "leaf",
+      "show": "a white clover leaf with its three round leaflets"
+     },
+     "key": "leaves-2-compound-p6-three-leaflets"
+    },
+    {
+     "kind": "check",
+     "prompt": "Leaflets lined up along both sides of a central stalk are...",
+     "choices": [
+      "Pinnate",
+      "Palmate",
+      "Trifoliolate"
+     ],
+     "answer": 0,
+     "why": "Pinnate means feather-like. Palmate leaflets spread from one point, like fingers.",
+     "key": "leaves-2-compound-p7-check"
+    },
+    {
+     "kind": "page",
+     "title": "Twice divided",
+     "lines": [
+      "In a bipinnate leaf, the rachis branches, and each branch carries its own row of leaflets.",
+      "That's why mimosa leaves look soft and feathery."
+     ],
+     "term": "bipinnate",
+     "examples": [
+      {
+       "label": "Bipinnate",
+       "sci": [
+        "Albizia julibrissin",
+        "Melia azedarach",
+        "Nandina domestica"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Albizia julibrissin",
+      "part": "leaf",
+      "show": "a mimosa leaf showing side branches, each lined with tiny leaflets"
+     },
+     "key": "leaves-2-compound-p8-twice-divided"
+    },
+    {
+     "kind": "page",
+     "title": "One tree, two kinds of leaves",
+     "lines": [
+      "Honey locust grows both once-pinnate and bipinnate leaves, often on the same tree.",
+      "So when a key asks \"pinnate or bipinnate?\", check more than one leaf."
+     ],
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Gleditsia triacanthos"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Gleditsia triacanthos",
+      "part": "leaf",
+      "show": "a honey locust branch showing both once-divided and twice-divided leaves"
+     },
+     "key": "leaves-2-compound-p9-one-tree-two-kinds-of-leaves"
+    },
+    {
+     "kind": "page",
+     "title": "Recap",
+     "lines": [
+      "1. Rachis: the central stalk of a compound leaf.",
+      "2. Pinnate: feather-like. Odd-pinnate ends in one leaflet; even-pinnate ends in a pair.",
+      "3. Palmate: spreading from one point, like a hand.",
+      "4. Trifoliolate: three leaflets.",
+      "5. Bipinnate: divided twice."
+     ],
+     "key": "leaves-2-compound-p10-recap"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "A pecan leaf ends in one single leaflet. That makes it...",
+     "choices": [
+      "Odd-pinnate",
+      "Even-pinnate",
+      "Palmate"
+     ],
+     "answer": 0,
+     "why": "One leaflet at the tip means odd-pinnate. A pair at the tip means even-pinnate.",
+     "key": "leaves-2-compound-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "Virginia creeper's five leaflets spread from one point. That's...",
+     "choices": [
+      "Palmately compound",
+      "Bipinnate",
+      "Trifoliolate"
+     ],
+     "answer": 0,
+     "why": "Palmate means like an open hand, with leaflets fanning from one point.",
+     "key": "leaves-2-compound-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "The central stalk of a compound leaf is the...",
+     "choices": [
+      "Rachis",
+      "Petiole",
+      "Midrib"
+     ],
+     "answer": 0,
+     "why": "The petiole is the stalk below the first leaflets. The rachis carries the leaflets.",
+     "key": "leaves-2-compound-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "Mimosa's leaflets themselves sit on side branches. The leaf is...",
+     "choices": [
+      "Bipinnate",
+      "Trifoliolate",
+      "Simple"
+     ],
+     "answer": 0,
+     "why": "Bipinnate means divided twice: the rachis branches, and each branch carries leaflets.",
+     "key": "leaves-2-compound-q4"
+    }
+   ]
+  },
+  {
+   "id": "leaves-3-shapes",
+   "title": "Leaf shapes",
+   "subtitle": "From linear to cordate",
+   "track": "topic",
+   "topic": "leaves",
+   "depth": "deep",
+   "order": 3,
+   "minutes": 5,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Trace the outline",
+     "lines": [
+      "Shape words describe the outline of a leaf blade, ignoring the teeth and the petiole.",
+      "The key question is where the leaf is widest: below the middle, at the middle, or above it."
+     ],
+     "key": "leaves-3-shapes-p1-trace-the-outline"
+    },
+    {
+     "kind": "page",
+     "title": "Linear",
+     "lines": [
+      "Long and narrow with nearly parallel sides, like a blade of grass."
+     ],
+     "term": "linear",
+     "examples": [
+      {
+       "label": "Linear leaves near you",
+       "sci": [
+        "Sisyrinchium angustifolium",
+        "Sorghum halepense"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Sisyrinchium angustifolium",
+      "part": "leaf",
+      "show": "narrow blue-eyed grass leaves with nearly parallel sides"
+     },
+     "key": "leaves-3-shapes-p2-linear"
+    },
+    {
+     "kind": "page",
+     "title": "Lanceolate",
+     "lines": [
+      "Shaped like the head of a lance: several times longer than wide, widest below the middle, tapering to a point.",
+      "English plantain and lanceleaf coreopsis are named for their lanceolate leaves."
+     ],
+     "term": "lanceolate",
+     "examples": [
+      {
+       "label": "Lanceolate leaves near you",
+       "sci": [
+        "Plantago lanceolata",
+        "Coreopsis lanceolata",
+        "Salix nigra"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Plantago lanceolata",
+      "part": "leaf",
+      "show": "English plantain leaves, long and narrow and tapering to a point"
+     },
+     "key": "leaves-3-shapes-p3-lanceolate"
+    },
+    {
+     "kind": "page",
+     "title": "Elliptic",
+     "lines": [
+      "Oval, widest at the middle, with both ends about the same."
+     ],
+     "term": "elliptic",
+     "examples": [
+      {
+       "label": "Elliptic leaves near you",
+       "sci": [
+        "Diospyros virginiana",
+        "Magnolia grandiflora"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Diospyros virginiana",
+      "part": "leaf",
+      "show": "an American persimmon leaf, oval with both ends about equal"
+     },
+     "key": "leaves-3-shapes-p4-elliptic"
+    },
+    {
+     "kind": "page",
+     "title": "Ovate",
+     "lines": [
+      "Egg-shaped, widest below the middle, like an egg standing on its broad end."
+     ],
+     "term": "ovate",
+     "examples": [
+      {
+       "label": "Ovate leaves near you",
+       "sci": [
+        "Morus rubra",
+        "Ligustrum lucidum"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Morus rubra",
+      "part": "leaf",
+      "show": "an unlobed red mulberry leaf, widest near the base"
+     },
+     "key": "leaves-3-shapes-p5-ovate"
+    },
+    {
+     "kind": "page",
+     "title": "Obovate",
+     "lines": [
+      "\"Ob-\" means reversed. An obovate leaf is an upside-down egg: widest above the middle.",
+      "Water oak's leaves are a classic example."
+     ],
+     "term": "obovate",
+     "examples": [
+      {
+       "label": "Obovate leaves near you",
+       "sci": [
+        "Quercus nigra",
+        "Baccharis halimifolia"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Quercus nigra",
+      "part": "leaf",
+      "show": "water oak leaves, narrow at the base and widest near the tip"
+     },
+     "key": "leaves-3-shapes-p6-obovate"
+    },
+    {
+     "kind": "check",
+     "prompt": "A leaf is widest above the middle, like an upside-down egg. It is...",
+     "choices": [
+      "Obovate",
+      "Ovate",
+      "Lanceolate"
+     ],
+     "answer": 0,
+     "why": "\"Ob-\" reverses the shape: ovate is widest below the middle, obovate above it.",
+     "key": "leaves-3-shapes-p7-check"
+    },
+    {
+     "kind": "page",
+     "title": "Cordate",
+     "lines": [
+      "Heart-shaped, with a notch at the base where the petiole attaches.",
+      "The word comes from the Latin \"cor,\" heart."
+     ],
+     "term": "cordate",
+     "examples": [
+      {
+       "label": "Cordate leaves near you",
+       "sci": [
+        "Cercis canadensis",
+        "Viola sororia",
+        "Dioscorea bulbifera"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Cercis canadensis",
+      "part": "leaf",
+      "show": "a redbud leaf showing its heart shape and the notch where the petiole attaches"
+     },
+     "key": "leaves-3-shapes-p8-cordate"
+    },
+    {
+     "kind": "page",
+     "title": "Deltoid",
+     "lines": [
+      "Triangular, like the Greek letter delta (Δ).",
+      "Eastern cottonwood's scientific name, Populus deltoides, comes from its leaves."
+     ],
+     "term": "deltoid",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Populus deltoides"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Populus deltoides",
+      "part": "leaf",
+      "show": "an eastern cottonwood leaf showing its triangular shape"
+     },
+     "key": "leaves-3-shapes-p9-deltoid"
+    },
+    {
+     "kind": "page",
+     "title": "Shapes vary",
+     "lines": [
+      "Real leaves don't always match the textbook. A single water oak can carry leaves of several shapes.",
+      "Look at several leaves, and use phrases like \"ovate to elliptic\" when a plant falls between two shapes."
+     ],
+     "key": "leaves-3-shapes-p10-shapes-vary"
+    },
+    {
+     "kind": "page",
+     "title": "Recap",
+     "lines": [
+      "1. Linear: long and narrow, parallel sides.",
+      "2. Lanceolate: lance-shaped, widest below the middle.",
+      "3. Elliptic: widest at the middle.",
+      "4. Ovate: egg-shaped, widest below the middle. Obovate: widest above it.",
+      "5. Cordate: heart-shaped. Deltoid: triangular."
+     ],
+     "key": "leaves-3-shapes-p11-recap"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "Cordate means...",
+     "choices": [
+      "Heart-shaped",
+      "Lance-shaped",
+      "Triangular"
+     ],
+     "answer": 0,
+     "why": "From the Latin \"cor,\" heart. Redbud leaves are cordate.",
+     "key": "leaves-3-shapes-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "Lanceolate leaves are widest...",
+     "choices": [
+      "Below the middle",
+      "Above the middle",
+      "Right at the tip"
+     ],
+     "answer": 0,
+     "why": "Like a lance head, they are widest near the base and taper to a point.",
+     "key": "leaves-3-shapes-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "Eastern cottonwood's triangular leaves are...",
+     "choices": [
+      "Deltoid",
+      "Elliptic",
+      "Linear"
+     ],
+     "answer": 0,
+     "why": "Deltoid means shaped like the Greek letter delta. It's even in the scientific name, Populus deltoides.",
+     "key": "leaves-3-shapes-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "What does the prefix \"ob-\" mean in obovate?",
+     "choices": [
+      "Reversed",
+      "Small",
+      "Hairy"
+     ],
+     "answer": 0,
+     "why": "Obovate is ovate turned upside down: widest above the middle.",
+     "key": "leaves-3-shapes-q4"
+    }
+   ]
+  },
+  {
+   "id": "leaves-4-margins-veins-surfaces",
+   "title": "Margins, veins and surfaces",
+   "subtitle": "Teeth, vein patterns, hairs and wax",
+   "track": "topic",
+   "topic": "leaves",
+   "depth": "deep",
+   "order": 4,
+   "minutes": 7,
+   "status": "draft",
+   "reviewer": null,
+   "pages": [
+    {
+     "kind": "page",
+     "title": "Entire",
+     "lines": [
+      "An entire margin is smooth all the way around, with no teeth."
+     ],
+     "term": "entire",
+     "examples": [
+      {
+       "label": "Entire margins near you",
+       "sci": [
+        "Magnolia grandiflora",
+        "Cercis canadensis",
+        "Diospyros virginiana",
+        "Quercus phellos"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Magnolia grandiflora",
+      "part": "leaf",
+      "show": "a southern magnolia leaf with its smooth, untoothed margin"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p1-entire"
+    },
+    {
+     "kind": "page",
+     "title": "Serrate",
+     "lines": [
+      "Serrate teeth are sharp and point forward, toward the leaf tip, like a saw.",
+      "American elm is doubly serrate: big teeth with smaller teeth on them."
+     ],
+     "term": "serrate",
+     "examples": [
+      {
+       "label": "Serrate margins near you",
+       "sci": [
+        "Prunus serotina",
+        "Salix nigra",
+        "Ulmus americana"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Prunus serotina",
+      "part": "leaf",
+      "show": "a close-up of a black cherry leaf margin with small forward-pointing teeth"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p2-serrate"
+    },
+    {
+     "kind": "page",
+     "title": "Dentate",
+     "lines": [
+      "Dentate teeth stick straight out from the margin instead of leaning toward the tip.",
+      "Look closely at the angle of the teeth: serrate leans forward, dentate points out."
+     ],
+     "term": "dentate",
+     "key": "leaves-4-margins-veins-surfaces-p3-dentate"
+    },
+    {
+     "kind": "page",
+     "title": "Crenate",
+     "lines": [
+      "Crenate teeth are rounded, giving a scalloped edge."
+     ],
+     "term": "crenate",
+     "examples": [
+      {
+       "label": "Crenate margins near you",
+       "sci": [
+        "Ilex vomitoria",
+        "Viola sororia"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Ilex vomitoria",
+      "part": "leaf",
+      "show": "yaupon holly leaves showing their small, rounded teeth"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p4-crenate"
+    },
+    {
+     "kind": "page",
+     "title": "Undulate",
+     "lines": [
+      "An undulate margin is wavy: the edge rises and falls instead of being cut into teeth.",
+      "American holly leaves are wavy and tipped with spines."
+     ],
+     "term": "undulate",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Ilex opaca"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Ilex opaca",
+      "part": "leaf",
+      "show": "an American holly leaf showing its wavy, spine-tipped margin"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p5-undulate"
+    },
+    {
+     "kind": "check",
+     "prompt": "Sharp teeth that lean toward the leaf tip, like a saw, are...",
+     "choices": [
+      "Serrate",
+      "Crenate",
+      "Entire"
+     ],
+     "answer": 0,
+     "why": "Serrate comes from the Latin \"serra,\" saw. Crenate teeth are rounded; entire means no teeth.",
+     "key": "leaves-4-margins-veins-surfaces-p6-check"
+    },
+    {
+     "kind": "page",
+     "title": "Pinnate veins",
+     "lines": [
+      "Pinnate veins have one main midrib with side veins branching off it, like a feather.",
+      "American elm's side veins run straight and evenly spaced, each ending in a tooth."
+     ],
+     "examples": [
+      {
+       "label": "Pinnately veined",
+       "sci": [
+        "Ulmus americana",
+        "Magnolia grandiflora"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Ulmus americana",
+      "part": "leaf",
+      "show": "an American elm leaf with straight side veins running from the midrib to the teeth"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p7-pinnate-veins"
+    },
+    {
+     "kind": "page",
+     "title": "Palmate veins",
+     "lines": [
+      "Palmate veins spread from a single point at the base, like fingers from a palm.",
+      "Lobed leaves often follow their veins: each lobe has its own main vein."
+     ],
+     "examples": [
+      {
+       "label": "Palmately veined",
+       "sci": [
+        "Liquidambar styraciflua",
+        "Acer rubrum",
+        "Platanus occidentalis",
+        "Passiflora incarnata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Platanus occidentalis",
+      "part": "leaf",
+      "show": "an American sycamore leaf with several main veins spreading from the base"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p8-palmate-veins"
+    },
+    {
+     "kind": "page",
+     "title": "Parallel veins",
+     "lines": [
+      "Parallel veins run side by side from base to tip, without branching into a net.",
+      "Most monocots have them."
+     ],
+     "examples": [
+      {
+       "label": "Parallel veins near you",
+       "sci": [
+        "Typha latifolia",
+        "Iris fulva",
+        "Arundinaria gigantea"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Iris fulva",
+      "part": "leaf",
+      "show": "copper iris leaves showing veins running side by side from base to tip"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p9-parallel-veins"
+    },
+    {
+     "kind": "page",
+     "title": "Paired leaves, crossed",
+     "lines": [
+      "Decussate leaves are opposite pairs, each pair turned a quarter turn from the pair below.",
+      "Look down on a mint stem and the pairs make a plus sign."
+     ],
+     "term": "decussate",
+     "examples": [
+      {
+       "label": "Decussate leaves near you",
+       "sci": [
+        "Lamium amplexicaule",
+        "Monarda punctata"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Monarda punctata",
+      "part": "other",
+      "show": "a spotted beebalm stem seen from above, its leaf pairs forming a plus sign"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p10-paired-leaves-crossed"
+    },
+    {
+     "kind": "page",
+     "title": "Not quite whorled",
+     "lines": [
+      "Stipules are small growths at the base of a petiole, often like tiny leaves or scales.",
+      "Cleavers looks whorled, but botanists count only two blades in each ring as true leaves; the rest are leaf-like stipules."
+     ],
+     "term": "stipule",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Galium aparine"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Galium aparine",
+      "part": "leaf",
+      "show": "a cleavers stem with its ring of narrow leaves and leaf-like stipules"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p11-not-quite-whorled"
+    },
+    {
+     "kind": "page",
+     "title": "Glabrous",
+     "lines": [
+      "Glabrous means smooth, with no hairs at all.",
+      "Dandelion leaves are glabrous or nearly so, which helps tell them from hairy lookalikes like cat's ear."
+     ],
+     "term": "glabrous",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Taraxacum officinale"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Taraxacum officinale",
+      "part": "leaf",
+      "show": "a dandelion leaf, smooth with no hairs"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p12-glabrous"
+    },
+    {
+     "kind": "page",
+     "title": "Pubescent",
+     "lines": [
+      "Pubescent means covered in short, soft hairs. Rub the leaf and it feels velvety."
+     ],
+     "term": "pubescent",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Hibiscus moscheutos"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Hibiscus moscheutos",
+      "part": "leaf",
+      "show": "the pale, softly hairy underside of a swamp rose mallow leaf"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p13-pubescent"
+    },
+    {
+     "kind": "page",
+     "title": "Tomentose",
+     "lines": [
+      "Tomentose means covered in dense, matted hairs, like felt.",
+      "Flip a southern magnolia leaf: many have rusty felt underneath. Loquat leaves are fuzzy-rusty below too."
+     ],
+     "term": "tomentose",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Magnolia grandiflora",
+        "Eriobotrya japonica"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Magnolia grandiflora",
+      "part": "leaf",
+      "show": "the underside of a southern magnolia leaf covered in rusty-brown felt"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p14-tomentose"
+    },
+    {
+     "kind": "page",
+     "title": "Glaucous",
+     "lines": [
+      "Glaucous means coated with a whitish, waxy bloom that can rub off, like the dust on a grape.",
+      "Sweetbay magnolia's leaves are bright green above and silvery-white beneath."
+     ],
+     "term": "glaucous",
+     "examples": [
+      {
+       "label": "",
+       "sci": [
+        "Magnolia virginiana"
+       ]
+      }
+     ],
+     "photo": {
+      "sci": "Magnolia virginiana",
+      "part": "leaf",
+      "show": "the chalky white-silver underside of a sweetbay magnolia leaf"
+     },
+     "key": "leaves-4-margins-veins-surfaces-p15-glaucous"
+    },
+    {
+     "kind": "check",
+     "prompt": "Sweetbay magnolia's white, waxy leaf underside is...",
+     "choices": [
+      "Glaucous",
+      "Tomentose",
+      "Glabrous"
+     ],
+     "answer": 0,
+     "why": "Glaucous means a whitish, waxy bloom. Tomentose means felty hairs; glabrous means no hairs.",
+     "key": "leaves-4-margins-veins-surfaces-p16-check"
+    },
+    {
+     "kind": "page",
+     "title": "Recap",
+     "lines": [
+      "1. Margins: entire, serrate, dentate, crenate, undulate.",
+      "2. Veins: pinnate, palmate, parallel.",
+      "3. Arrangement extras: decussate pairs, and stipules at the petiole base.",
+      "4. Surfaces: glabrous, pubescent, tomentose, glaucous."
+     ],
+     "key": "leaves-4-margins-veins-surfaces-p17-recap"
+    }
+   ],
+   "quiz": [
+    {
+     "kind": "check",
+     "prompt": "An entire leaf margin is...",
+     "choices": [
+      "Smooth, with no teeth",
+      "Toothed all the way around",
+      "Deeply lobed"
+     ],
+     "answer": 0,
+     "why": "Entire means whole and unbroken: no teeth at all.",
+     "key": "leaves-4-margins-veins-surfaces-q1"
+    },
+    {
+     "kind": "check",
+     "prompt": "Rounded teeth that give a scalloped edge are...",
+     "choices": [
+      "Crenate",
+      "Serrate",
+      "Dentate"
+     ],
+     "answer": 0,
+     "why": "Crenate teeth are rounded, like yaupon holly's.",
+     "key": "leaves-4-margins-veins-surfaces-q2"
+    },
+    {
+     "kind": "check",
+     "prompt": "Several main veins spreading from one point at the base are...",
+     "choices": [
+      "Palmate",
+      "Pinnate",
+      "Parallel"
+     ],
+     "answer": 0,
+     "why": "Palmate veins spread like fingers from a palm, as in sweetgum and red maple.",
+     "key": "leaves-4-margins-veins-surfaces-q3"
+    },
+    {
+     "kind": "check",
+     "prompt": "A leaf with dense, matted, felt-like hairs is...",
+     "choices": [
+      "Tomentose",
+      "Glabrous",
+      "Glaucous"
+     ],
+     "answer": 0,
+     "why": "Tomentose comes from the Latin for stuffing or cushion: dense, matted hairs.",
+     "key": "leaves-4-margins-veins-surfaces-q4"
+    },
+    {
+     "kind": "check",
+     "prompt": "Opposite leaf pairs that alternate direction, making a plus sign from above, are...",
+     "choices": [
+      "Decussate",
+      "Whorled",
+      "Alternate"
+     ],
+     "answer": 0,
+     "why": "Decussate pairs each turn a quarter turn from the pair below, as in the mint family.",
+     "key": "leaves-4-margins-veins-surfaces-q5"
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "alternate",
+   "say": "AWL-ter-nit",
+   "meaning": "Leaves attached one at a time, stepping up the stem on alternating sides.",
+   "root": "Latin alternus, one after the other",
+   "tier": "core"
+  },
+  {
+   "term": "angiosperm",
+   "say": "AN-jee-oh-sperm",
+   "meaning": "A flowering plant. Its seeds develop inside a fruit.",
+   "root": "Greek angeion, vessel + sperma, seed",
+   "tier": "core"
+  },
+  {
+   "term": "annual",
+   "say": null,
+   "meaning": "A plant that sprouts, flowers, makes seed and dies within one year.",
+   "root": "Latin annus, year",
+   "tier": "core"
+  },
+  {
+   "term": "axil",
+   "say": "AK-sil",
+   "meaning": "The angle just above where a leaf's petiole joins the stem. A bud sits there.",
+   "root": "Latin axilla, armpit",
+   "tier": "core"
+  },
+  {
+   "term": "bud",
+   "say": null,
+   "meaning": "A tightly packed, undeveloped shoot or flower, often wrapped in protective scales.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "compound leaf",
+   "say": null,
+   "meaning": "A leaf whose blade is divided into separate leaflets, all on one stalk.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "cone",
+   "say": null,
+   "meaning": "The woody or fleshy structure that carries the seeds or pollen of a conifer.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "deciduous",
+   "say": "dih-SIJ-oo-us",
+   "meaning": "Dropping all its leaves for part of the year, usually fall and winter.",
+   "root": "Latin decidere, to fall off",
+   "tier": "core"
+  },
+  {
+   "term": "dicot",
+   "say": "DY-kot",
+   "meaning": "A flowering plant whose seedling has two seed leaves. Usually net veins and flower parts in fours or fives.",
+   "root": "Greek di, two + kotyledon",
+   "tier": "core"
+  },
+  {
+   "term": "evergreen",
+   "say": null,
+   "meaning": "Keeping green leaves all year, shedding old ones a few at a time.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "family",
+   "say": null,
+   "meaning": "A group of related genera that share features you can see. Scientific names end in -aceae.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "fiddlehead",
+   "say": null,
+   "meaning": "The tightly coiled young frond of a fern, which unrolls as it grows.",
+   "root": "Named for the scroll of a fiddle",
+   "tier": "core"
+  },
+  {
+   "term": "frond",
+   "say": null,
+   "meaning": "The leaf of a fern (or a palm).",
+   "root": "Latin frons, leafy branch",
+   "tier": "core"
+  },
+  {
+   "term": "fruit",
+   "say": null,
+   "meaning": "The part that develops from a flower and holds its seeds. Nuts, pods and berries are all fruits.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "genus",
+   "say": "JEE-nus",
+   "meaning": "A group of closely related species, the first word of a scientific name. Plural: genera.",
+   "root": "Latin genus, kind",
+   "tier": "core"
+  },
+  {
+   "term": "gymnosperm",
+   "say": "JIM-no-sperm",
+   "meaning": "A seed plant whose seeds sit exposed on cone scales, not enclosed in a fruit. Pines, cypresses, junipers.",
+   "root": "Greek gymnos, naked + sperma, seed",
+   "tier": "core"
+  },
+  {
+   "term": "invasive",
+   "say": null,
+   "meaning": "A non-native plant that spreads aggressively and harms natural habitats.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "leaflet",
+   "say": null,
+   "meaning": "One of the separate blades of a compound leaf. It has no bud in its axil.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "lobed",
+   "say": null,
+   "meaning": "Cut into large, rounded or pointed sections, like fingers on a hand.",
+   "root": "Greek lobos, lobe of the ear",
+   "tier": "core"
+  },
+  {
+   "term": "margin",
+   "say": null,
+   "meaning": "The edge of a leaf.",
+   "root": "Latin margo, edge",
+   "tier": "core"
+  },
+  {
+   "term": "monocot",
+   "say": "MON-oh-kot",
+   "meaning": "A flowering plant whose seedling has one seed leaf. Usually parallel veins and flower parts in threes.",
+   "root": "Greek monos, one + kotyledon",
+   "tier": "core"
+  },
+  {
+   "term": "native",
+   "say": null,
+   "meaning": "Growing in a region naturally, without people bringing it there.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "nonvascular",
+   "say": "non-VAS-kyuh-ler",
+   "meaning": "Having no internal tubes for water and food. Mosses, liverworts and hornworts.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "opposite",
+   "say": null,
+   "meaning": "Leaves attached in pairs, one on each side of the stem at the same point.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "perennial",
+   "say": "per-EN-ee-ul",
+   "meaning": "A plant that lives for more than two years.",
+   "root": "Latin perennis, lasting through the years",
+   "tier": "core"
+  },
+  {
+   "term": "petal",
+   "say": null,
+   "meaning": "One of the inner, usually colorful parts of a flower.",
+   "root": "Greek petalon, leaf",
+   "tier": "core"
+  },
+  {
+   "term": "petiole",
+   "say": "PET-ee-ohl",
+   "meaning": "The stalk that attaches a leaf blade to the stem.",
+   "root": "Latin petiolus, little foot",
+   "tier": "core"
+  },
+  {
+   "term": "pistil",
+   "say": "PIS-til",
+   "meaning": "The female part of a flower, where seeds form.",
+   "root": "Latin pistillum, pestle",
+   "tier": "core"
+  },
+  {
+   "term": "pollen",
+   "say": null,
+   "meaning": "Dust-fine grains that carry a seed plant's sperm to the female parts.",
+   "root": "Latin pollen, fine flour",
+   "tier": "core"
+  },
+  {
+   "term": "seed",
+   "say": null,
+   "meaning": "A baby plant (embryo) with a food supply, wrapped in a protective coat.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "seed leaf",
+   "say": null,
+   "meaning": "The first leaf or leaves inside a seed, which feed the seedling as it sprouts. Botanists call it a cotyledon.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "sepal",
+   "say": "SEE-pul",
+   "meaning": "One of the outer parts of a flower, often green, that protect the bud.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "simple leaf",
+   "say": null,
+   "meaning": "A leaf with a single blade, even if that blade is deeply lobed.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "species",
+   "say": "SPEE-sheez",
+   "meaning": "One kind of plant, named with two words: genus plus species, like Quercus virginiana.",
+   "root": "Latin species, kind or appearance",
+   "tier": "core"
+  },
+  {
+   "term": "spore",
+   "say": null,
+   "meaning": "A single cell, far too small to see alone, that can grow into a new plant. Ferns and mosses spread by spores.",
+   "root": "Greek spora, seed or sowing",
+   "tier": "core"
+  },
+  {
+   "term": "stamen",
+   "say": "STAY-men",
+   "meaning": "The male part of a flower, which makes pollen.",
+   "root": "Latin stamen, thread",
+   "tier": "core"
+  },
+  {
+   "term": "toothed",
+   "say": null,
+   "meaning": "A leaf margin with small points along the edge.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "vascular",
+   "say": "VAS-kyuh-ler",
+   "meaning": "Having internal tubes that carry water and food. The veins in a leaf are bundles of them.",
+   "root": "Latin vasculum, little vessel",
+   "tier": "core"
+  },
+  {
+   "term": "whorled",
+   "say": "WURLD",
+   "meaning": "Three or more leaves attached at the same point, in a ring around the stem.",
+   "root": null,
+   "tier": "core"
+  },
+  {
+   "term": "bipinnate",
+   "say": "by-PIN-ate",
+   "meaning": "Divided twice: the rachis branches, and each branch carries its own leaflets.",
+   "root": "Latin bi, twice + pinna, feather",
+   "tier": "advanced"
+  },
+  {
+   "term": "cordate",
+   "say": "KOR-date",
+   "meaning": "Heart-shaped, with a notch at the base where the petiole attaches.",
+   "root": "Latin cor, heart",
+   "tier": "advanced"
+  },
+  {
+   "term": "crenate",
+   "say": "KREE-nate",
+   "meaning": "With rounded teeth, giving a scalloped edge.",
+   "root": "Latin crena, notch",
+   "tier": "advanced"
+  },
+  {
+   "term": "decussate",
+   "say": "dih-KUSS-ate",
+   "meaning": "Opposite pairs, each pair set at right angles to the pair below.",
+   "root": "Latin decussis, the numeral X",
+   "tier": "advanced"
+  },
+  {
+   "term": "deltoid",
+   "say": "DEL-toyd",
+   "meaning": "Triangular, like the Greek letter delta.",
+   "root": "Greek delta",
+   "tier": "advanced"
+  },
+  {
+   "term": "dentate",
+   "say": "DEN-tate",
+   "meaning": "With teeth that point straight out from the margin.",
+   "root": "Latin dens, tooth",
+   "tier": "advanced"
+  },
+  {
+   "term": "elliptic",
+   "say": "ih-LIP-tik",
+   "meaning": "Oval, widest at the middle, with both ends about equal.",
+   "root": "Greek elleipsis, ellipse",
+   "tier": "advanced"
+  },
+  {
+   "term": "entire",
+   "say": null,
+   "meaning": "A smooth margin with no teeth or lobes.",
+   "root": "Latin integer, whole",
+   "tier": "advanced"
+  },
+  {
+   "term": "even-pinnate",
+   "say": null,
+   "meaning": "A pinnate leaf ending in a pair of leaflets, with none at the tip.",
+   "root": null,
+   "tier": "advanced"
+  },
+  {
+   "term": "glabrous",
+   "say": "GLAY-brus",
+   "meaning": "Smooth, with no hairs.",
+   "root": "Latin glaber, bald",
+   "tier": "advanced"
+  },
+  {
+   "term": "glaucous",
+   "say": "GLAW-kus",
+   "meaning": "Covered with a whitish, waxy bloom that rubs off, like the dust on a grape.",
+   "root": "Greek glaukos, bluish-gray",
+   "tier": "advanced"
+  },
+  {
+   "term": "lanceolate",
+   "say": "LAN-see-oh-late",
+   "meaning": "Lance-shaped: several times longer than wide, widest below the middle, tapering to a point.",
+   "root": "Latin lanceola, little lance",
+   "tier": "advanced"
+  },
+  {
+   "term": "linear",
+   "say": "LIN-ee-er",
+   "meaning": "Long and narrow, with nearly parallel sides.",
+   "root": "Latin linea, line",
+   "tier": "advanced"
+  },
+  {
+   "term": "obovate",
+   "say": "ob-OH-vate",
+   "meaning": "Egg-shaped but upside down: widest above the middle.",
+   "root": "Latin ob, reversed + ovatus, egg-shaped",
+   "tier": "advanced"
+  },
+  {
+   "term": "odd-pinnate",
+   "say": null,
+   "meaning": "A pinnate leaf ending in a single leaflet at the tip.",
+   "root": null,
+   "tier": "advanced"
+  },
+  {
+   "term": "ovate",
+   "say": "OH-vate",
+   "meaning": "Egg-shaped, widest below the middle.",
+   "root": "Latin ovatus, egg-shaped",
+   "tier": "advanced"
+  },
+  {
+   "term": "palmate",
+   "say": "PAL-mate",
+   "meaning": "Spreading from one point, like fingers from the palm of a hand.",
+   "root": "Latin palma, palm of the hand",
+   "tier": "advanced"
+  },
+  {
+   "term": "pinnate",
+   "say": "PIN-ate",
+   "meaning": "Feather-like: arranged along both sides of a central stalk.",
+   "root": "Latin pinna, feather",
+   "tier": "advanced"
+  },
+  {
+   "term": "pubescent",
+   "say": "pyoo-BESS-ent",
+   "meaning": "Covered in short, soft hairs.",
+   "root": "Latin pubescere, to become downy",
+   "tier": "advanced"
+  },
+  {
+   "term": "rachis",
+   "say": "RAY-kis",
+   "meaning": "The central stalk of a compound leaf, carrying the leaflets.",
+   "root": "Greek rhachis, backbone",
+   "tier": "advanced"
+  },
+  {
+   "term": "serrate",
+   "say": "SAIR-ate",
+   "meaning": "With sharp teeth that point forward, like a saw.",
+   "root": "Latin serra, saw",
+   "tier": "advanced"
+  },
+  {
+   "term": "stipule",
+   "say": "STIP-yool",
+   "meaning": "A small growth at the base of a petiole, often like a tiny leaf or scale.",
+   "root": "Latin stipula, stalk",
+   "tier": "advanced"
+  },
+  {
+   "term": "tomentose",
+   "say": "toe-MEN-tose",
+   "meaning": "Covered in dense, matted, felt-like hairs.",
+   "root": "Latin tomentum, cushion stuffing",
+   "tier": "advanced"
+  },
+  {
+   "term": "trifoliolate",
+   "say": "try-FOE-lee-oh-late",
+   "meaning": "A compound leaf with exactly three leaflets. Often shortened to trifoliate.",
+   "root": "Latin tri, three + foliolum, leaflet",
+   "tier": "advanced"
+  },
+  {
+   "term": "undulate",
+   "say": "UN-juh-late",
+   "meaning": "A wavy margin that rises and falls, without teeth.",
+   "root": "Latin unda, wave",
+   "tier": "advanced"
+  }
+ ]
+}

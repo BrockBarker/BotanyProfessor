@@ -42,7 +42,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
     "build-decks": "node builder/build-decks.mjs",
-    "web-preview": "expo export --platform web --output-dir dist && node scripts/make-web-preview.mjs dist dist-preview/index.html"
+    "web-preview": "expo export --platform web --output-dir dist && node scripts/make-web-preview.mjs dist dist-preview/index.html",
+    "build-lessons": "node builder/build-lessons.mjs"
   },
   "private": true
 }

@@ -1,0 +1,14 @@
+{
+  "spine": {
+    "title": "The ID spine",
+    "blurb": "Five short steps down the plant family tree, from moss to family. Each one narrows down any plant you meet."
+  },
+  "topics": [
+    {
+      "id": "leaves",
+      "title": "Leaves",
+      "blurb": "The clues every plant carries most of the year."
+    }
+  ],
+  "comingSoon": ["Stems, twigs and bark", "Flowers", "Fruits and seeds", "Roots", "Plant families up close"]
+}

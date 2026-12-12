@@ -46,6 +46,8 @@ export default function RootLayout() {
           <Stack.Screen name="lesson/[id]" options={{ title: '' }} />
           <Stack.Screen name="progress" options={{ title: 'Progress and goals' }} />
           <Stack.Screen name="settings" options={{ title: 'Settings' }} />
+          <Stack.Screen name="topic/[id]" options={{ title: '' }} />
+          <Stack.Screen name="glossary" options={{ title: 'Glossary' }} />
         </Stack>
       </StoreProvider>
     </GestureHandlerRootView>
